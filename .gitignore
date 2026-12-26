@@ -6,3 +6,5 @@ secrets/
 var/
 *.db
 .claude/settings.local.json
+__pycache__/
+*.pyc
