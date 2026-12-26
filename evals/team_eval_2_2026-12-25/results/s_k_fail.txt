@@ -1,0 +1,2 @@
+PASS K5    8 customers, 12% of all AI calls fail (many worker failures) | expected: nothing lost or answered twice; what was not answered is with the owner | saw: retries=5 lost=[] unanswered=[] owner=[]
+== s_k_fail: 1 of 1

@@ -1,0 +1,71 @@
+round 1 done 14 s
+round 2 done 29 s
+{
+ "amy@aster.example": {
+  "contact": "held",
+  "waiting": 1,
+  "replies": 1,
+  "seconds": [
+   7.7,
+   3.1
+  ]
+ },
+ "ben@birch.example": {
+  "contact": null,
+  "waiting": 0,
+  "replies": 2,
+  "seconds": [
+   13.3,
+   7.0
+  ]
+ },
+ "cleo@cedar.example": {
+  "contact": null,
+  "waiting": 0,
+  "replies": 3,
+  "seconds": [
+   7.2,
+   14.7
+  ]
+ },
+ "cora@cedar.example": {
+  "contact": null,
+  "waiting": 0,
+  "replies": 3,
+  "seconds": [
+   14.3,
+   8.4
+  ]
+ },
+ "dev@dune.example": {
+  "contact": null,
+  "waiting": 0,
+  "replies": 2,
+  "seconds": [
+   6.9,
+   8.1
+  ]
+ },
+ "eli@elm.example": {
+  "contact": null,
+  "waiting": 0,
+  "replies": 2,
+  "seconds": [
+   8.4,
+   12.5
+  ]
+ }
+}
+mixed prompts [] leaks in replies []
+errors []
+orders [] cedar blocked: cora@cedar.example asked us to pause: "Hold the build"
+forms {'aster.example': {'need': 'refund requests', 'volume': '41 a week', 'tools': None}, 'birch.example': {'need': 'exchange requests', 'volume': '52 a week', 'tools': None}, 'cedar.example': {'need': 'return requests; return requests and invoice requests', 'volume': '63 a week', 'tools': None, 'timing': 'start pilot', 'approver': 'sole decision maker'}, 'dune.example': {'need': 'address-change requests', 'volume': '74 a week', 'tools': None}, 'elm.example': {'need': 'cancellation requests', 'volume': '85 per week', 'tools': None}}
+no_offers dune True
+--- amy@aster.example | We build one small app that handles customer requests, such as refunds, by your own rules. We learn these rules by asking your people, and for each rule they provide, we save their exact words so you can see where it came from. If one of your customers sends t
+--- ben@birch.example | We build one small app that handles customer requests by the customer's own rules.   We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We only release an app that passes 
+--- cleo@cedar.example | Thank you for your decision.  The work for your company is paused, because a colleague asked us to pause it. Nothing new will start. Only the colleague who asked for this, or our owner, can start it again. I have asked your colleague.  Beimnet's team
+--- cora@cedar.example | Hello,  A colleague of yours would like us to go on with the work. You asked us to stop, so we wait for you. Should we go on?  Beimnet's team
+--- dev@dune.example | We do not have a set timeline for how long a build takes. We only release an app that passes our hidden tests. If the build does not pass our tests, we tell you and we do not release it.  There is something here that I cannot confirm, so I will not promise it.
+--- eli@elm.example | There is something here that I cannot confirm, so I will not promise it.  I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app).  I am not sure I understood you. Could you tell me in other words wha
+tasks Counter({('conversation.reply', 'completed'): 17, ('conversation.reply', 'pending'): 1, ('lead.plan', 'pending'): 1, ('research.find', 'completed'): 1, ('lead.plan', 'completed'): 1})
+ai calls 43 errors Counter() backup Counter()

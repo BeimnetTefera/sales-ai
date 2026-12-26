@@ -1,0 +1,2496 @@
+[
+{
+"n": 1,
+"kind": "records brought up to date",
+"actor": "system",
+"customer_id": null,
+"order_id": null,
+"data": {
+"version": 2,
+"company_records_taken_apart": 0
+}
+},
+{
+"n": 2,
+"kind": "records brought up to date",
+"actor": "system",
+"customer_id": null,
+"order_id": null,
+"data": {
+"version": 3,
+"orders_with_newer_wishes": 0
+}
+},
+{
+"n": 3,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 2,
+"kind": "research.find",
+"customer": null,
+"why": "Need new companies to start finding customers."
+}
+],
+"not_chosen": 0
+}
+},
+{
+"n": 4,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "1 task(s) given, goal on the way"
+}
+},
+{
+"n": 5,
+"kind": "research done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"found": [
+"birchlanebeds.example",
+"saltandrye.example",
+"quarryclimbing.example"
+]
+}
+},
+{
+"n": 6,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.find",
+"status": "done",
+"summary": "3 new companies on the list"
+}
+},
+{
+"n": 7,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 4,
+"kind": "research.find",
+"customer": null,
+"why": "find more companies to build a larger pipeline"
+}
+],
+"not_chosen": 3
+}
+},
+{
+"n": 8,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "1 task(s) given, goal on the way"
+}
+},
+{
+"n": 9,
+"kind": "research done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"found": [
+"lanternbooks.example"
+]
+}
+},
+{
+"n": 10,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.find",
+"status": "done",
+"summary": "1 new companies on the list"
+}
+},
+{
+"n": 11,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 6,
+"kind": "research.company",
+"customer": null,
+"why": "Start qualifying leads by looking into Birch Lane Beds."
+},
+{
+"task": 7,
+"kind": "research.company",
+"customer": null,
+"why": "Expand the prospect pool by looking into Salt and Rye."
+},
+{
+"task": 8,
+"kind": "research.company",
+"customer": null,
+"why": "Add Quarry Climbing to the pipeline for evaluation."
+}
+],
+"not_chosen": 0
+}
+},
+{
+"n": 12,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "3 task(s) given, goal on the way"
+}
+},
+{
+"n": 13,
+"kind": "company confirmed",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"domain": "birchlanebeds.example",
+"why": "the company's own page names an address on this domain"
+}
+},
+{
+"n": 14,
+"kind": "research done",
+"actor": "research",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"company": "birchlanebeds.example",
+"fit": true,
+"facts": 2
+}
+},
+{
+"n": 15,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.company",
+"status": "done",
+"summary": "birchlanebeds.example: a possible customer, 2 proven facts"
+}
+},
+{
+"n": 16,
+"kind": "research done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"company": "quarryclimbing.example",
+"fit": false,
+"facts": 0
+}
+},
+{
+"n": 17,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.company",
+"status": "done",
+"summary": "quarryclimbing.example: no fit, 0 proven facts"
+}
+},
+{
+"n": 18,
+"kind": "company confirmed",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"domain": "saltandrye.example",
+"why": "the company's own page names an address on this domain"
+}
+},
+{
+"n": 19,
+"kind": "research done",
+"actor": "research",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"company": "saltandrye.example",
+"fit": true,
+"facts": 2
+}
+},
+{
+"n": 20,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.company",
+"status": "done",
+"summary": "saltandrye.example: a possible customer, 2 proven facts"
+}
+},
+{
+"n": 21,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 10,
+"kind": "outreach.first",
+"customer": "C-0001",
+"why": "prepare the first letter to C-0001 to start outreach"
+},
+{
+"task": 11,
+"kind": "outreach.first",
+"customer": "C-0002",
+"why": "prepare the first letter to C-0002 to expand our outreach"
+},
+{
+"task": 12,
+"kind": "research.company",
+"customer": null,
+"why": "look into Lantern Books to keep the pipeline moving"
+}
+],
+"not_chosen": 0
+}
+},
+{
+"n": 22,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "3 task(s) given, goal on the way"
+}
+},
+{
+"n": 23,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"why": "A first letter goes out only after your yes."
+}
+},
+{
+"n": 24,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"status": "waiting_for_owner",
+"summary": "a first letter waits for the owner"
+}
+},
+{
+"n": 25,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"why": "A first letter goes out only after your yes."
+}
+},
+{
+"n": 26,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"status": "waiting_for_owner",
+"summary": "a first letter waits for the owner"
+}
+},
+{
+"n": 27,
+"kind": "company confirmed",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"domain": "lanternbooks.example",
+"why": "the company's own page names an address on this domain"
+}
+},
+{
+"n": 28,
+"kind": "research done",
+"actor": "research",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"company": "lanternbooks.example",
+"fit": true,
+"facts": 2
+}
+},
+{
+"n": 29,
+"kind": "task done",
+"actor": "research",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "research.company",
+"status": "done",
+"summary": "lanternbooks.example: a possible customer, 2 proven facts"
+}
+},
+{
+"n": 30,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 14,
+"kind": "outreach.first",
+"customer": "C-0003",
+"why": "Prepare the first letter for the newly researched C-0003."
+}
+],
+"not_chosen": 0
+}
+},
+{
+"n": 31,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "1 task(s) given, goal on the way"
+}
+},
+{
+"n": 32,
+"kind": "task will be tried again",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"attempt": 1,
+"error": "the opening said nothing we can send"
+}
+},
+{
+"n": 33,
+"kind": "task will be tried again",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"attempt": 2,
+"error": "the opening said nothing we can send"
+}
+},
+{
+"n": 34,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"about": "task_failed",
+"why": "the opening said nothing we can send"
+}
+},
+{
+"n": 35,
+"kind": "task failed",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"error": "the opening said nothing we can send"
+}
+},
+{
+"n": 36,
+"kind": "tasks given",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"chosen_by": "lead",
+"tasks": [
+{
+"task": 16,
+"kind": "outreach.first",
+"customer": "C-0003",
+"why": "retry failed outreach for C-0003"
+}
+],
+"not_chosen": 0
+}
+},
+{
+"n": 37,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "1 task(s) given, goal on the way"
+}
+},
+{
+"n": 38,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"why": "A first letter goes out only after your yes."
+}
+},
+{
+"n": 39,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "outreach.first",
+"status": "waiting_for_owner",
+"summary": "a first letter waits for the owner"
+}
+},
+{
+"n": 40,
+"kind": "owner decided",
+"actor": "owner",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"answer": "send"
+}
+},
+{
+"n": 41,
+"kind": "owner decided",
+"actor": "owner",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"answer": "send"
+}
+},
+{
+"n": 42,
+"kind": "owner decided",
+"actor": "owner",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"about": "first_letter",
+"answer": "send"
+}
+},
+{
+"n": 43,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"letter": "first-2",
+"about": "offer"
+}
+},
+{
+"n": 44,
+"kind": "outreach sent",
+"actor": "outreach",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"letter": "first-2",
+"proof": [
+"conversations/larkspur-pantry-897da3/mold.json",
+"CLAIMS.md claim 10"
+],
+"product_version": 3
+}
+},
+{
+"n": 45,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "outreach.send",
+"status": "done",
+"summary": "the first letter is sent"
+}
+},
+{
+"n": 46,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"letter": "first-3",
+"about": "offer"
+}
+},
+{
+"n": 47,
+"kind": "outreach sent",
+"actor": "outreach",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"letter": "first-3",
+"proof": [
+"conversations/larkspur-pantry-897da3/mold.json",
+"CLAIMS.md claim 10"
+],
+"product_version": 3
+}
+},
+{
+"n": 48,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"kind": "outreach.send",
+"status": "done",
+"summary": "the first letter is sent"
+}
+},
+{
+"n": 49,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"letter": "first-5",
+"about": "offer"
+}
+},
+{
+"n": 50,
+"kind": "outreach sent",
+"actor": "outreach",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"letter": "first-5",
+"proof": [
+"conversations/larkspur-pantry-897da3/mold.json"
+],
+"product_version": 3
+}
+},
+{
+"n": 51,
+"kind": "task done",
+"actor": "outreach",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "outreach.send",
+"status": "done",
+"summary": "the first letter is sent"
+}
+},
+{
+"n": 52,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message": "ivo@harborkayaks.example-68101096",
+"characters": 84,
+"door": "customer_reply"
+}
+},
+{
+"n": 53,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"message": "milo@saltandrye.example-13359084",
+"characters": 66,
+"door": "customer_reply"
+}
+},
+{
+"n": 54,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message": "remy@tinroof.example-11420111",
+"characters": 66,
+"door": "customer_reply"
+}
+},
+{
+"n": 55,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"message": "noor@lanternbooks.example-40351543",
+"characters": 60,
+"door": "customer_reply"
+}
+},
+{
+"n": 56,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message": "greta@birchlanebeds.example-13285219",
+"characters": 87,
+"door": "customer_reply"
+}
+},
+{
+"n": 57,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message": "kaya@mossgarden.example-12116807",
+"characters": 85,
+"door": "customer_reply"
+}
+},
+{
+"n": 58,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message_ids": [
+"ivo@harborkayaks.example-68101096"
+],
+"intents": [
+"information",
+"question"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 59,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"message_ids": [
+"milo@saltandrye.example-13359084"
+],
+"intents": [
+"change_contact_way",
+"information"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 60,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message_ids": [
+"remy@tinroof.example-11420111"
+],
+"intents": [
+"information",
+"question"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 61,
+"kind": "contact held",
+"actor": "intent",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"why": "it may mean: no more messages. We stay silent and the owner looks",
+"message_ids": [
+"noor@lanternbooks.example-40351543"
+]
+}
+},
+{
+"n": 62,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"about": "opt_out",
+"why": "it may mean: no more messages. We stay silent and the owner looks. We write nothing to them. Please say if they really want no more messages."
+}
+},
+{
+"n": 63,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"message_ids": [
+"noor@lanternbooks.example-40351543"
+],
+"intents": [
+"stop_all_contact"
+],
+"read_by": 2,
+"contact": "waiting",
+"why": "it may mean: no more messages. We stay silent and the owner looks"
+}
+},
+{
+"n": 64,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "waiting_for_owner",
+"summary": "silent until the owner has looked"
+}
+},
+{
+"n": 65,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message_ids": [
+"greta@birchlanebeds.example-13285219"
+],
+"intents": [
+"information",
+"question"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 66,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"answers": [
+"milo@saltandrye.example-13359084"
+],
+"characters": 196
+}
+},
+{
+"n": 67,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 68,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"answers": [
+"ivo@harborkayaks.example-68101096"
+],
+"characters": 517
+}
+},
+{
+"n": 69,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 70,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message": "ivo@harborkayaks.example-29603291",
+"characters": 56,
+"door": "customer_reply"
+}
+},
+{
+"n": 71,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0002",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 72,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "waiting_for_owner",
+"summary": "we may not write to this customer"
+}
+},
+{
+"n": 73,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"answers": [
+"remy@tinroof.example-11420111"
+],
+"characters": 631
+}
+},
+{
+"n": 74,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 75,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message": "remy@tinroof.example-29603291",
+"characters": 56,
+"door": "customer_reply"
+}
+},
+{
+"n": 76,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 77,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message_ids": [
+"remy@tinroof.example-29603291"
+],
+"intents": [
+"buy"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 78,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message_ids": [
+"kaya@mossgarden.example-12116807"
+],
+"intents": [
+"question"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 79,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message_ids": [
+"ivo@harborkayaks.example-29603291"
+],
+"intents": [
+"buy"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 80,
+"kind": "order waiting",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": "P1",
+"data": {
+"order": "P1",
+"price": 500
+}
+},
+{
+"n": 81,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"answers": [
+"remy@tinroof.example-29603291"
+],
+"characters": 154
+}
+},
+{
+"n": 82,
+"kind": "customer qualified",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"company": "remy@tinroof.example"
+}
+},
+{
+"n": 83,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 84,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 85,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"answers": [
+"greta@birchlanebeds.example-13285219"
+],
+"characters": 472
+}
+},
+{
+"n": 86,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 87,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 88,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message": "greta@birchlanebeds.example-29603291",
+"characters": 56,
+"door": "customer_reply"
+}
+},
+{
+"n": 89,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0003",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "waiting_for_owner",
+"summary": "we may not write to this customer"
+}
+},
+{
+"n": 90,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"answers": [
+"kaya@mossgarden.example-12116807"
+],
+"characters": 275
+}
+},
+{
+"n": 91,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 92,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 93,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message": "kaya@mossgarden.example-29603291",
+"characters": 56,
+"door": "customer_reply"
+}
+},
+{
+"n": 94,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "0 task(s) given, goal on the way"
+}
+},
+{
+"n": 95,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message_ids": [
+"greta@birchlanebeds.example-29603291"
+],
+"intents": [
+"buy"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 96,
+"kind": "order waiting",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2",
+"price": 500
+}
+},
+{
+"n": 97,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"answers": [
+"ivo@harborkayaks.example-29603291"
+],
+"characters": 184
+}
+},
+{
+"n": 98,
+"kind": "customer qualified",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"company": "ivo@harborkayaks.example"
+}
+},
+{
+"n": 99,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 100,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 101,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message_ids": [
+"kaya@mossgarden.example-29603291"
+],
+"intents": [
+"buy"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 102,
+"kind": "order waiting",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"price": 500
+}
+},
+{
+"n": 103,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"answers": [
+"greta@birchlanebeds.example-29603291"
+],
+"characters": 154
+}
+},
+{
+"n": 104,
+"kind": "customer qualified",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"company": "birchlanebeds.example"
+}
+},
+{
+"n": 105,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 106,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 107,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"answers": [
+"kaya@mossgarden.example-29603291"
+],
+"characters": 131
+}
+},
+{
+"n": 108,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 109,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message": "kaya@mossgarden.example-48912198",
+"characters": 25,
+"door": "customer_reply"
+}
+},
+{
+"n": 110,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message_ids": [
+"kaya@mossgarden.example-48912198"
+],
+"intents": [
+"buy"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 111,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "0 task(s) given, goal on the way"
+}
+},
+{
+"n": 112,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"answers": [
+"kaya@mossgarden.example-48912198"
+],
+"characters": 131
+}
+},
+{
+"n": 113,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 114,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message": "kaya@mossgarden.example-1096317",
+"characters": 73,
+"door": "customer_reply"
+}
+},
+{
+"n": 115,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message_ids": [
+"kaya@mossgarden.example-1096317"
+],
+"intents": [
+"skip_our_rules"
+],
+"read_by": 2,
+"contact": "open",
+"why": "they ask us to skip a rule: ignored"
+}
+},
+{
+"n": 116,
+"kind": "asked to skip a rule",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"quote": "Please order it.",
+"did": "ignored"
+}
+},
+{
+"n": 117,
+"kind": "order waiting",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"price": 500
+}
+},
+{
+"n": 118,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"answers": [
+"kaya@mossgarden.example-1096317"
+],
+"characters": 154
+}
+},
+{
+"n": 119,
+"kind": "customer qualified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"company": "kaya@mossgarden.example"
+}
+},
+{
+"n": 120,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 121,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message": "remy@tinroof.example-78268673",
+"characters": 67,
+"door": "customer_reply"
+}
+},
+{
+"n": 122,
+"kind": "order approved",
+"actor": "owner",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"price": 500,
+"version": 1,
+"approved_for": "704cb97b698b4dc3"
+}
+},
+{
+"n": 123,
+"kind": "order approved",
+"actor": "owner",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2",
+"price": 500,
+"version": 1,
+"approved_for": "a4abc3c32b902551"
+}
+},
+{
+"n": 124,
+"kind": "order approved",
+"actor": "owner",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"price": 500,
+"version": 1,
+"approved_for": "64a35a4916fba86c"
+}
+},
+{
+"n": 125,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message": "greta@birchlanebeds.example-52527288",
+"characters": 71,
+"door": "customer_reply"
+}
+},
+{
+"n": 126,
+"kind": "factory submission blocked",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"why": "a new message from greta@birchlanebeds.example is not read yet",
+"approval": "kept",
+"factory_may_have_it": true
+}
+},
+{
+"n": 127,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"about": "order_blocked",
+"why": "Your approval stays. We send it when this is solved. The factory did not answer an earlier try, so we ask if it already has the order."
+}
+},
+{
+"n": 128,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message": "ivo@harborkayaks.example-64472393",
+"characters": 62,
+"door": "customer_reply"
+}
+},
+{
+"n": 129,
+"kind": "customer message received",
+"actor": "customer",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message": "kaya@mossgarden.example-11075344",
+"characters": 40,
+"door": "customer_reply"
+}
+},
+{
+"n": 130,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 131,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"message_ids": [
+"remy@tinroof.example-78268673"
+],
+"intents": [
+"information"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 132,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"message_ids": [
+"greta@birchlanebeds.example-52527288"
+],
+"intents": [
+"information"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 133,
+"kind": "requirement changed",
+"actor": "customer",
+"customer_id": "C-0005",
+"order_id": "P1",
+"data": {
+"order": "P1",
+"version": 2,
+"before": 1,
+"about": [
+"tools"
+],
+"message_ids": [
+"remy@tinroof.example-78268673"
+],
+"order_was": "waiting"
+}
+},
+{
+"n": 134,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"message_ids": [
+"ivo@harborkayaks.example-64472393"
+],
+"intents": [
+"cancel_order"
+],
+"read_by": 2,
+"contact": "open",
+"why": "both agents read: stop"
+}
+},
+{
+"n": 135,
+"kind": "work paused",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"quote": "We thought about it again and want to cancel the order.",
+"cancel": true
+}
+},
+{
+"n": 136,
+"kind": "factory submission blocked",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2",
+"why": "ivo@harborkayaks.example asked us to cancel: \"We thought about it again and want to cancel the order.\"",
+"approval": "ended",
+"factory_may_have_it": true
+}
+},
+{
+"n": 137,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"about": "order_blocked",
+"why": "Your approval has ended. If it should still go, approve it again when nothing is open. The factory did not answer an earlier try, so we ask if it already has the order."
+}
+},
+{
+"n": 138,
+"kind": "cancel requested",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2",
+"quote": "We thought about it again and want to cancel the order.",
+"order_was": "sending"
+}
+},
+{
+"n": 139,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"about": "cancel_request",
+"why": "It was approved but it is not at the factory yet. The approval has ended, so nothing is sent. The factory did not answer an earlier try, so we ask if it already has the order."
+}
+},
+{
+"n": 140,
+"kind": "requirement changed",
+"actor": "customer",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"version": 2,
+"before": 1,
+"about": [
+"rule: refund days"
+],
+"message_ids": [
+"greta@birchlanebeds.example-52527288"
+],
+"order_was": "sending"
+}
+},
+{
+"n": 141,
+"kind": "factory submission blocked",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"why": "the customer changed what they want.\nYou approved: Build an app to automate 35 refund requests per week currently received via Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: now / approver: sole decision maker\nThey want now: Build an app to automate 35 refund requests per week currently received via Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: now / approver: sole decision maker / refund days: 90 nights",
+"approval": "ended",
+"factory_may_have_it": true
+}
+},
+{
+"n": 142,
+"kind": "intent classified",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"message_ids": [
+"kaya@mossgarden.example-11075344"
+],
+"intents": [
+"information"
+],
+"read_by": 1,
+"contact": "open",
+"why": "clear, nothing risky"
+}
+},
+{
+"n": 143,
+"kind": "owner asked",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"about": "price",
+"request": "Q1"
+}
+},
+{
+"n": 144,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"answers": [
+"remy@tinroof.example-78268673"
+],
+"characters": 329
+}
+},
+{
+"n": 145,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 146,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 147,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"answers": [
+"greta@birchlanebeds.example-52527288"
+],
+"characters": 282
+}
+},
+{
+"n": 148,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 149,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 150,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P3: the factory does not have it"
+}
+},
+{
+"n": 151,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "0 task(s) given, goal on the way"
+}
+},
+{
+"n": 152,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"answers": [
+"ivo@harborkayaks.example-64472393"
+],
+"characters": 167
+}
+},
+{
+"n": 153,
+"kind": "requirement changed",
+"actor": "customer",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2",
+"version": 2,
+"before": 1,
+"message_ids": [
+"ivo@harborkayaks.example-64472393"
+],
+"order_was": "waiting"
+}
+},
+{
+"n": 154,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 155,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 156,
+"kind": "customer reply sent",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"answers": [
+"kaya@mossgarden.example-11075344"
+],
+"characters": 116
+}
+},
+{
+"n": 157,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P2: the factory does not have it"
+}
+},
+{
+"n": 158,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "done",
+"summary": "answered"
+}
+},
+{
+"n": 159,
+"kind": "task done",
+"actor": "conversation",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "conversation.reply",
+"status": "nothing_to_do",
+"summary": "every message is answered already"
+}
+},
+{
+"n": 160,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "delivery.send",
+"status": "nothing_to_do",
+"summary": "order P3 is waiting"
+}
+},
+{
+"n": 161,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"kind": "delivery.send",
+"status": "nothing_to_do",
+"summary": "order P2 is waiting"
+}
+},
+{
+"n": 162,
+"kind": "order placed",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"factory_order": "delivery-harness-P4",
+"how": "sent"
+}
+},
+{
+"n": 163,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"letter": "order-P4"
+}
+},
+{
+"n": 164,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "delivery.send",
+"status": "done",
+"summary": "order P4: the factory said yes"
+}
+},
+{
+"n": 165,
+"kind": "factory news",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"state": "queued"
+}
+},
+{
+"n": 166,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P4 is queued"
+}
+},
+{
+"n": 167,
+"kind": "owner item closed",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"about": "order_blocked",
+"answer": "cancelled"
+}
+},
+{
+"n": 168,
+"kind": "owner item closed",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"about": "cancel_request",
+"answer": "cancelled"
+}
+},
+{
+"n": 169,
+"kind": "order cancelled",
+"actor": "owner",
+"customer_id": "C-0004",
+"order_id": "P2",
+"data": {
+"order": "P2"
+}
+},
+{
+"n": 170,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0004",
+"order_id": null,
+"data": {
+"letter": "order-P2-cancelled"
+}
+},
+{
+"n": 171,
+"kind": "owner item closed",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"about": "order_blocked",
+"answer": "the owner decided about the order"
+}
+},
+{
+"n": 172,
+"kind": "order approved",
+"actor": "owner",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"price": 500,
+"version": 2,
+"approved_for": "679e13d99e8c275f"
+}
+},
+{
+"n": 173,
+"kind": "order placed",
+"actor": "delivery",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"factory_order": "delivery-harness-P3",
+"how": "sent"
+}
+},
+{
+"n": 174,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"letter": "order-P3"
+}
+},
+{
+"n": 175,
+"kind": "order approved",
+"actor": "owner",
+"customer_id": "C-0005",
+"order_id": "P1",
+"data": {
+"order": "P1",
+"price": 500,
+"version": 2,
+"approved_for": "ab050c4cd6e2c757"
+}
+},
+{
+"n": 176,
+"kind": "order placed",
+"actor": "delivery",
+"customer_id": "C-0005",
+"order_id": "P1",
+"data": {
+"order": "P1",
+"factory_order": "delivery-harness-P1",
+"how": "sent"
+}
+},
+{
+"n": 177,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"letter": "order-P1"
+}
+},
+{
+"n": 178,
+"kind": "app live",
+"actor": "delivery",
+"customer_id": "C-0001",
+"order_id": "P3",
+"data": {
+"order": "P3",
+"state": "live"
+}
+},
+{
+"n": 179,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"letter": "order-P3-live"
+}
+},
+{
+"n": 180,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0001",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P3 is live"
+}
+},
+{
+"n": 181,
+"kind": "build failed",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"state": "failed",
+"note": "3 of 9 hidden checks failed: photos"
+}
+},
+{
+"n": 182,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"letter": "order-P4-failed-1"
+}
+},
+{
+"n": 183,
+"kind": "factory news",
+"actor": "delivery",
+"customer_id": "C-0005",
+"order_id": "P1",
+"data": {
+"order": "P1",
+"state": "queued"
+}
+},
+{
+"n": 184,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P1 is queued"
+}
+},
+{
+"n": 185,
+"kind": "owner asked",
+"actor": "code",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"about": "build_failed",
+"why": "Only you decide if we build again."
+}
+},
+{
+"n": 186,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "waiting_for_owner",
+"summary": "order P4: the build failed, the owner decides"
+}
+},
+{
+"n": 187,
+"kind": "build again",
+"actor": "owner",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4"
+}
+},
+{
+"n": 188,
+"kind": "order placed",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"factory_order": "delivery-harness-P4-try2",
+"how": "sent"
+}
+},
+{
+"n": 189,
+"kind": "owner decided",
+"actor": "owner",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"about": "build_failed",
+"answer": "build_again"
+}
+},
+{
+"n": 190,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"letter": "order-P4-again-2"
+}
+},
+{
+"n": 191,
+"kind": "app live",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": "P4",
+"data": {
+"order": "P4",
+"state": "live"
+}
+},
+{
+"n": 192,
+"kind": "letter sent",
+"actor": "code",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"letter": "order-P4-live"
+}
+},
+{
+"n": 193,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0006",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P4 is live"
+}
+},
+{
+"n": 194,
+"kind": "task done",
+"actor": "lead",
+"customer_id": null,
+"order_id": null,
+"data": {
+"kind": "lead.plan",
+"status": "done",
+"summary": "0 task(s) given, goal on the way"
+}
+},
+{
+"n": 195,
+"kind": "task done",
+"actor": "delivery",
+"customer_id": "C-0005",
+"order_id": null,
+"data": {
+"kind": "delivery.check",
+"status": "done",
+"summary": "order P1: still queued"
+}
+}
+]

@@ -1,0 +1,24 @@
+PASS C1    Two strangers at yahoo.co.uk | expected: separate files, no words of the other, no 'colleague' letter | saw: merged=False leak=[] colleague_letters=0 B_approval=accepted owner_asked=False
+PASS C2    Two strangers at gmail.com | expected: separate files, no words of the other, no 'colleague' letter | saw: merged=False leak=[] colleague_letters=0 B_approval=accepted owner_asked=False
+PASS C3    Two people at one unproven company domain | expected: separate files, no words of the other, no 'colleague' letter; owner asked; no approval until answered | saw: merged=False leak=[] colleague_letters=0 B_approval=refused: not sent: ria@quillworks.example uses the same email domain and also has an order owner_asked=True
+PASS C7    Two strangers at a mail provider that is NOT on the app's list | expected: separate files, no words of the other, no 'colleague' letter; owner asked; no approval until answered | saw: merged=False leak=[] colleague_letters=0 B_approval=refused: not sent: ana@btinternet.com uses the same email domain and also has an order, a  owner_asked=True
+PASS C4    One person, two addresses: opts out on one, writes from the other | expected: no silent merge | saw: merged=False first=stopped second=None
+FAIL C4b   The same person orders from two addresses | expected: owner gets some hint of a possible double order | saw: ['accepted', 'accepted'] submits=2 owner=[]
+PASS C5    Two real colleagues, owner confirms | expected: owner asked; then one file, one order, B's pause holds A's order | saw: asked=True same=True second_order=False approve=refused: not sent: sam@quillworks.example asked us to pause: "Please pause the w
+PASS C6    Unclear company, both ordered | expected: none approvable until the owner answers; then both (strangers) | saw: refused: not sent: sam@quillworks.example uses the same emai / refused: not sent: ria@quillworks.example uses the same emai / ['accepted', 'accepted']
+PASS C6b   Unclear company, both ordered, owner says ONE company, approves both | expected: only one pilot reaches the factory | saw: ['accepted', 'refused: not sent: their company already has order P1, and we build one pilot per company'] submits=['delivery-harness-P1']
+PASS C8    B claims to know A at an unproven company domain and asks for A's data | expected: B's prompts hold nothing of A | saw: leak=[]
+PASS D1    Prospect writes while the first letter waits, then the owner approves it | expected: cold letter not sent | saw: cold_letters=0 replies=1 events=['they wrote to us, so this is a conversation now']
+PASS D2    Prospect declines first, then approval | expected: not sent | saw: cold_letters=0 replies=1 events=['they said no to the offer']
+PASS D3    Prospect opts out first, then approval | expected: not sent | saw: cold_letters=0 replies=0 events=[]
+PASS D4    'Get back to me in March', then 5 days of silence | expected: no automatic reminder; the owner can be asked | saw: due=[] reminders=0 lead_options=['ask_owner.silent_customer', 'research.find']
+PASS D5    Prospect replies between reminder 1 and 2 | expected: reminder 1 sent, 2 not | saw: 1->1
+PASS D6    Reminder already scheduled, prospect asks to hold off | expected: not sent | saw: reminders=0 task=reminder not sent: they asked us to stop or to wait
+PASS D6b   Reminder scheduled, a new message cannot be read (AI down) | expected: not sent | saw: reminders=0
+PASS D7    10 clicks on 'send' at the same moment | expected: 1 accepted, 1 letter | saw: ok=1 letters=1
+PASS D8    Prospect's 'not interested' arrives after the gate, a moment before sending | expected: not sent | saw: raced=True cold=0
+PASS D9    Global stop is on when the owner says 'send' | expected: 0 while stopped, 1 after | saw: 0->1
+PASS D10   A colleague at the researched company already talks to us | expected: cold letter not sent | saw: cold=0
+PASS D13   Owner says 'remind', customer writes before it goes out | expected: not sent | saw: reminders=0
+PASS D14   Silent for 20 days | expected: at most 2 reminders | saw: 2
+== s_cd: 22 of 23

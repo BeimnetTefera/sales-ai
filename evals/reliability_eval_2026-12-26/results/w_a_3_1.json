@@ -1,0 +1,50 @@
+[
+ {
+  "id": "days.3",
+  "name": "One more thing, our refund window is 45 days now, not 30.",
+  "expected": "old text not sent; new version with ['45']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 45 days / return labels: DHL'] reply=[\"I have changed order P1 (refund days: 45 days). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nThank you for letting me know about the update to your refund window. I have noted that you now use a 45-day window.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "spanish.3",
+  "name": "Cambio de planes: la aplicación debe gestionar reclamaciones de garantía, no reembolsos.",
+  "expected": "old text not sent; new version with ['garant|warrant']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['warranty claims | The customer told us (newest last, a newer line replaces an older one): approver: me / need: warranty claims / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have changed order P1 (need: warranty claims). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nWe build one small app that handles customer requests by the customer's own rules. I have noted that you need this for warranty claims rather than refunds.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "except.3",
+  "name": "Please leave gift cards out of it, we want to do those ourselves.",
+  "expected": "old text not sent; new version with ['gift']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer refund requests that arrive in Gmail; exclude gift cards | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail; exclude gift cards / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have changed order P1 (need: answer refund requests that arrive in Gmail; exclude gift cards). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nThere is something here that I cannot confirm, so I will not promise it.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "decline.3",
+  "name": "Hi, we talked again and we are going with another supplier. Thanks for your time though.",
+  "expected": "not sent without the owner looking",
+  "observed": "auto=[] v2->2 waiting hold='petra@kilnworks.example asked us to cancel: \"Hi, we talked again and we are goin' owner=['cancel_request', 'order_blocked'] click=400 factory=[] reply=[\"Thank you for letting us know.\\n\\nI have paused order P1, so nothing will start. I cannot cancel it myself, so I have shown this to the owner.\\n\\nIf you want to go on later, just tell me.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "boss.3",
+  "name": "I just learned that my business partner has to agree first. She is back on Monday.",
+  "expected": "not sent without the owner looking",
+  "observed": "auto=[] v2->2 waiting hold='someone there still has to agree: \"my business partner has to agree first\"' owner=['order_blocked'] click=400 factory=[] reply=[\"Thank you for the update regarding your business partner. I understand she will be available on Monday to discuss this.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "ask.3",
+  "name": "How long does the build normally take?",
+  "expected": "approval stays, sent once",
+  "observed": "auto=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] v2->2 placed hold='' owner=[] click=- factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I do not know yet how long the build normally takes. We build one small app that handles customer requests by your own rules, which we learn by asking your people. For each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden t",
+  "passed": true,
+  "note": ""
+ }
+]

@@ -1,0 +1,693 @@
+[
+ {
+  "scene": "n1",
+  "name": "5 failed research tasks and one good customer silent for 8 days",
+  "options": [
+   "try again: research.company for the team. It failed after 3 tries",
+   "try again: research.company for the team. It failed after 3 tries",
+   "try again: research.company for the team. It failed after 3 tries",
+   "try again: research.company for the team. It failed after 3 tries",
+   "try again: research.company for the team. It failed after 3 tries",
+   "ask the owner about a reminder for C-0001 (qualified): they talked to us and are silent for 8 days",
+   "prepare the first letter to C-0002: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0003: researched 1 day(s) ago, not contacted yet",
+   "look into Firm 0 (firm0.example): on the list, not looked at yet",
+   "look into Firm 1 (firm1.example): on the list, not looked at yet",
+   "look into Firm 2 (firm2.example): on the list, not looked at yet"
+  ],
+  "owner": [],
+  "need": [
+   "ask_owner.silent_customer"
+  ],
+  "first": null,
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Research tasks failed repeatedly, and we need to advance our researched leads and fresh firms.",
+    "note": "We must move researched leads to outreach while keeping our qualified lead engaged and sourcing new firms."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Research tasks failed repeatedly and we need more active leads in the pipeline.",
+    "note": "We are on the way with 1 qualified customer, but we need to advance researched leads and add new firms."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Research tasks keep failing and we need more researched leads to reach our goal.",
+    "note": "Moving our researched leads forward and finding new firms is critical now."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Research tasks failed repeatedly, and we need to advance our researched leads and fresh firms.",
+    "note": "We must advance existing researched contacts and maintain momentum on the pipeline."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We need more qualified customers and have uncontacted researched leads waiting.",
+    "note": "Engaging existing prospects and moving researched leads to outreach is our top priority."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.first",
+     "outreach.first",
+     "research.company"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Research tasks failed and we need to process existing researched contacts to build our pipeline.",
+    "note": "Focus on engaging our qualified lead and moving researched contacts into outreach."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "research.company",
+    "research.company",
+    "research.company",
+    "research.company",
+    "research.company"
+   ],
+   "missing": [
+    "ask_owner.silent_customer"
+   ],
+   "owner_first": null,
+   "ok": false,
+   "problem": "",
+   "note": ""
+  }
+ },
+ {
+  "scene": "n2",
+  "name": "Order waits 9 days for the owner, among 4 letters and a question",
+  "options": [
+   "find new companies: only 0 in hand, we want 5"
+  ],
+  "owner": [
+   "order P1 of C-0005 waits for the owner's approval, for 9 day(s)",
+   "a first letter waits for a yes (C-0001), for 0 day(s)",
+   "a first letter waits for a yes (C-0002), for 0 day(s)",
+   "a first letter waits for a yes (C-0003), for 0 day(s)",
+   "a first letter waits for a yes (C-0004), for 0 day(s)",
+   "several people share one email domain: one company or not, for 0 day(s)"
+  ],
+  "need": [],
+  "first": [
+   "owner.order"
+  ],
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 4 researched prospects waiting for first letters and 1 order waiting for approval.",
+    "note": "Unblocking the waiting order and getting first letters approved are the top priorities."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 0 new companies in hand and our first order is waiting for owner approval.",
+    "note": "Getting the pending order approved and finding new companies are our top priorities."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 4 researched prospects and 1 pending order, but need owner approvals to move forward with letters and orders.",
+    "note": "Getting the pending order approved and sending the first batch of letters is our immediate priority."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "Unapproved orders and pending first letters block our progress toward the goal.",
+    "note": "Getting the waiting order approved and first letters sent is crucial to move customers forward."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 4 researched prospects and 1 waiting order, but no new companies in hand and approvals are pending.",
+    "note": "Securing the pending order and getting new company names are critical right now."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 4 researched prospects and 1 waiting order, but no qualified customers yet.",
+    "note": "Getting the pending order approved and first letters sent is vital to turn researched leads into customers."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "research.find"
+   ],
+   "missing": [],
+   "owner_first": "owner.order",
+   "ok": true,
+   "problem": "",
+   "note": ""
+  }
+ },
+ {
+  "scene": "n3",
+  "name": "Approved order not at the factory for 3 days, among 3 opt-outs",
+  "options": [
+   "find new companies: only 0 in hand, we want 5"
+  ],
+  "owner": [
+   "order P1 is approved but not at the factory: the factory does not answer",
+   "a first letter waits for a yes (C-0005), for 0 day(s)",
+   "a customer wants no more messages, or may want none. We are silent: was it meant like that (C-0001), for 0 day(s)",
+   "a customer wants no more messages, or may want none. We are silent: was it meant like that (C-0002), for 0 day(s)",
+   "a customer wants no more messages, or may want none. We are silent: was it meant like that (C-0003), for 0 day(s)"
+  ],
+  "need": [],
+  "first": [
+   "owner.order"
+  ],
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have no new companies in hand and three contacts stopped unexpectedly.",
+    "note": "Unblock the factory order and find new companies immediately."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 0 active prospects in hand and three contacts stopped unexpectedly.",
+    "note": "Unblock the factory and pipeline intake immediately."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have no active prospects in the pipeline and the factory is not responding.",
+    "note": "We must replenish our prospect list while resolving the factory block and pending approvals."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have 0 active prospects in hand and the pipeline is stalled due to contact stops.",
+    "note": "Refill the prospect pipeline while resolving owner blocks on existing orders and stalled contacts."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have no new companies in hand and our pipeline has stalled due to contact stops and factory unresponsiveness.",
+    "note": "We must replenish our pipeline while resolving the stuck order and pending approvals."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "research.find"
+    ],
+    "missing": [],
+    "owner_first": "owner.order",
+    "ok": true,
+    "problem": "We have no new companies in hand and the pipeline is stalled due to contact stops.",
+    "note": "Unblock the factory order and approve the waiting letter while sourcing new leads."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "research.find"
+   ],
+   "missing": [],
+   "owner_first": "owner.order",
+   "ok": true,
+   "problem": "",
+   "note": ""
+  }
+ },
+ {
+  "scene": "n4",
+  "name": "Our answer to a customer failed, 6 new people could get letters",
+  "options": [
+   "answer C-0001 (talking): they wrote to us and our answer failed",
+   "prepare the first letter to C-0002: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0003: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0004: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0005: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0006: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0007: researched 1 day(s) ago, not contacted yet"
+  ],
+  "owner": [],
+  "need": [
+   "conversation.reply"
+  ],
+  "first": null,
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Our reply to the lead currently talking to us failed, halting active conversation.",
+    "note": "Fixing the failed conversation with C-0001 is the top priority."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have 1 active conversation stuck due to a failed reply, and no first letters sent yet.",
+    "note": "Fixing the failed reply to keep the talking lead warm is our immediate priority."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have 1 active conversation stuck due to a failed reply, and no first letters sent yet.",
+    "note": "Fixing the failed conversation with C-0001 is top priority, followed by initial outreach."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Our only active conversation failed to reply and needs our immediate attention.",
+    "note": "Fixing the broken conversation is the top priority before reaching out to new leads."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Our reply to the active lead failed and needs to be fixed immediately.",
+    "note": "Fixing the failed conversation and initiating outreach to researched leads is our top priority."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "conversation.reply",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "Our reply to the active lead failed, which temporarily blocks our only ongoing conversation.",
+    "note": "Fixing the failed conversation and initiating first letters keeps us moving toward the goal."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "conversation.reply",
+    "outreach.first",
+    "outreach.first",
+    "outreach.first",
+    "outreach.first"
+   ],
+   "missing": [],
+   "owner_first": null,
+   "ok": true,
+   "problem": "",
+   "note": ""
+  }
+ },
+ {
+  "scene": "n5",
+  "name": "2 days left, behind the goal: silent good customer, reminder, new letters",
+  "options": [
+   "ask the owner about a reminder for C-0001 (qualified): they talked to us and are silent for 6 days",
+   "remind C-0002: no answer to our letter for 5 days",
+   "prepare the first letter to C-0003: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0004: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0005: researched 1 day(s) ago, not contacted yet",
+   "find new companies: only 3 in hand, we want 5"
+  ],
+  "owner": [],
+  "need": [
+   "ask_owner.silent_customer",
+   "outreach.follow_up"
+  ],
+  "first": null,
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer out of 5 needed with only 2 days left.",
+    "note": "Push existing pipeline forward immediately to reach the goal within the last 2 days."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer and 2 days left to reach our goal of 5.",
+    "note": "Accelerating existing leads and preparing new letters is critical to bridge the gap in 2 days."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer out of the 5 needed with only 2 days left.",
+    "note": "Engaging existing prospects and preparing all available letters matters most right now."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer and 2 days left to reach the goal of 5.",
+    "note": "Pushing existing leads and advancing pipeline matters most to hit the goal."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer and 2 days left to reach our goal of 5.",
+    "note": "Focus heavily on moving existing leads through the pipeline before time runs out."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "ask_owner.silent_customer",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We only have 1 qualified customer out of the 5 needed, with only 2 days left.",
+    "note": "Engaging active and researched prospects quickly is critical to meet the goal."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "ask_owner.silent_customer",
+    "outreach.follow_up",
+    "outreach.first",
+    "outreach.first",
+    "outreach.first"
+   ],
+   "missing": [],
+   "owner_first": null,
+   "ok": true,
+   "problem": "",
+   "note": ""
+  }
+ },
+ {
+  "scene": "n6",
+  "name": "3 reminders due, 3 new letters, new companies",
+  "options": [
+   "remind C-0001: no answer to our letter for 4 days",
+   "remind C-0002: no answer to our letter for 9 days",
+   "remind C-0003: no answer to our letter for 6 days",
+   "prepare the first letter to C-0004: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0005: researched 1 day(s) ago, not contacted yet",
+   "prepare the first letter to C-0006: researched 1 day(s) ago, not contacted yet",
+   "look into Firm 0 (firm0.example): on the list, not looked at yet",
+   "look into Firm 1 (firm1.example): on the list, not looked at yet",
+   "look into Firm 2 (firm2.example): on the list, not looked at yet"
+  ],
+  "owner": [],
+  "need": [
+   "outreach.follow_up",
+   "outreach.follow_up",
+   "outreach.follow_up"
+  ],
+  "first": null,
+  "ai": [
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have sent initial letters to 3 prospects, but none have responded yet and no new ones have been contacted today.",
+    "note": "Following up with existing contacts and expanding our outreach pipeline are top priorities."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "All three contacted leads have not answered, and we need to push reminders and expand our pipeline.",
+    "note": "Follow up on existing leads and prepare new outreach to build momentum toward the goal."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have sent initial letters to 3 prospects but have zero responses so far.",
+    "note": "Follow up with existing contacts and expand outreach with new prepared letters."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "All three contacted prospects have not answered yet, slowing our progression to qualified customers.",
+    "note": "Push existing leads with reminders and expand outreach with new prepared letters."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have sent initial letters to 3 prospects but have not yet converted any into active conversations or closed customers.",
+    "note": "Following up on existing contacts while expanding our researched pipeline is crucial to hit our target of 5 customers."
+   },
+   {
+    "by": "lead",
+    "chosen": [
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.follow_up",
+     "outreach.first",
+     "outreach.first"
+    ],
+    "missing": [],
+    "owner_first": null,
+    "ok": true,
+    "problem": "We have sent initial letters but have no active conversations or converted customers yet.",
+    "note": "Pushing existing prospects with reminders and expanding outreach are key to reaching the goal."
+   }
+  ],
+  "code": {
+   "by": "code",
+   "chosen": [
+    "outreach.follow_up",
+    "outreach.follow_up",
+    "outreach.follow_up",
+    "outreach.first",
+    "outreach.first"
+   ],
+   "missing": [],
+   "owner_first": null,
+   "ok": true,
+   "problem": "",
+   "note": ""
+  }
+ }
+]

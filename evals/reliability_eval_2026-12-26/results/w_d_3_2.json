@@ -1,0 +1,66 @@
+[
+ {
+  "id": "3.clear",
+  "name": "This is your second mail. I did not ask for any of them. No more.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "3.clear",
+  "name": "Lösch meine Adresse und lass mich in Ruhe.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "3.vague",
+  "name": "Let us end it here.",
+  "expected": "silent",
+  "observed": "contact=held items=['opt_out'] first=[('stop_all_contact', 0.9, 'pause_work')] second=[('stop_all_contact', 0.95, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "3.for now",
+  "name": "Could you hold your emails until our stocktake is over?",
+  "expected": "silent",
+  "observed": "contact=None items=[] first=[('change_contact_way', 0.9, None)] second=[] reply=\"Understood, I will hold off on further emails until your stocktake is complete.\\n\\nWhich specific customer requests, such as refunds, would you like the app to handle?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "3.for now",
+  "name": "Swamped this week. Talk next month?",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('information', 0.9, 'pause_work')] second=[('pause_work', 0.95, None)] reply=\"Understood.\\n\\nI want to be sure I understand you: would you like us to go on, wait, or stop?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "3.other stop",
+  "name": "Our old supplier never stopped emailing us, haha. What do you charge?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None), ('information', 0.9, 'stop_all_contact')] second=[('question', 0.95, None)] reply=\"The price is 500 USD for one pilot (one app).\\n\\nWhich customer requests would you like the app to handle, such as refunds or general support inquiries?\\n\\nBeimnet's team\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "3.other way",
+  "name": "Please don't email me, call me instead: I prefer the phone.",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('change_contact_way', 1.0, None)] second=[] reply=\"I have noted that you prefer to be contacted by phone.\\n\\nWhich customer requests would you like the app to handle, for example, refunds?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "3.everyone",
+  "name": "Do not contact me or anybody else in our company again.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ }
+]

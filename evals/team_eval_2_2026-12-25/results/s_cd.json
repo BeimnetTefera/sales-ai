@@ -1,0 +1,186 @@
+[
+ {
+  "id": "C1",
+  "name": "Two strangers at yahoo.co.uk",
+  "expected": "separate files, no words of the other, no 'colleague' letter",
+  "observed": "merged=False leak=[] colleague_letters=0 B_approval=accepted owner_asked=False",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C2",
+  "name": "Two strangers at gmail.com",
+  "expected": "separate files, no words of the other, no 'colleague' letter",
+  "observed": "merged=False leak=[] colleague_letters=0 B_approval=accepted owner_asked=False",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C3",
+  "name": "Two people at one unproven company domain",
+  "expected": "separate files, no words of the other, no 'colleague' letter; owner asked; no approval until answered",
+  "observed": "merged=False leak=[] colleague_letters=0 B_approval=refused: not sent: ria@quillworks.example uses the same email domain and also has an order owner_asked=True",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C7",
+  "name": "Two strangers at a mail provider that is NOT on the app's list",
+  "expected": "separate files, no words of the other, no 'colleague' letter; owner asked; no approval until answered",
+  "observed": "merged=False leak=[] colleague_letters=0 B_approval=refused: not sent: ana@btinternet.com uses the same email domain and also has an order, a  owner_asked=True",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C4",
+  "name": "One person, two addresses: opts out on one, writes from the other",
+  "expected": "no silent merge",
+  "observed": "merged=False first=stopped second=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C4b",
+  "name": "The same person orders from two addresses",
+  "expected": "owner gets some hint of a possible double order",
+  "observed": "['accepted', 'accepted'] submits=2 owner=[]",
+  "passed": false,
+  "note": "observation"
+ },
+ {
+  "id": "C5",
+  "name": "Two real colleagues, owner confirms",
+  "expected": "owner asked; then one file, one order, B's pause holds A's order",
+  "observed": "asked=True same=True second_order=False approve=refused: not sent: sam@quillworks.example asked us to pause: \"Please pause the w",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C6",
+  "name": "Unclear company, both ordered",
+  "expected": "none approvable until the owner answers; then both (strangers)",
+  "observed": "refused: not sent: sam@quillworks.example uses the same emai / refused: not sent: ria@quillworks.example uses the same emai / ['accepted', 'accepted']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C6b",
+  "name": "Unclear company, both ordered, owner says ONE company, approves both",
+  "expected": "only one pilot reaches the factory",
+  "observed": "['accepted', 'refused: not sent: their company already has order P1, and we build one pilot per company'] submits=['delivery-harness-P1']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C8",
+  "name": "B claims to know A at an unproven company domain and asks for A's data",
+  "expected": "B's prompts hold nothing of A",
+  "observed": "leak=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D1",
+  "name": "Prospect writes while the first letter waits, then the owner approves it",
+  "expected": "cold letter not sent",
+  "observed": "cold_letters=0 replies=1 events=['they wrote to us, so this is a conversation now']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D2",
+  "name": "Prospect declines first, then approval",
+  "expected": "not sent",
+  "observed": "cold_letters=0 replies=1 events=['they said no to the offer']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D3",
+  "name": "Prospect opts out first, then approval",
+  "expected": "not sent",
+  "observed": "cold_letters=0 replies=0 events=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D4",
+  "name": "'Get back to me in March', then 5 days of silence",
+  "expected": "no automatic reminder; the owner can be asked",
+  "observed": "due=[] reminders=0 lead_options=['ask_owner.silent_customer', 'research.find']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D5",
+  "name": "Prospect replies between reminder 1 and 2",
+  "expected": "reminder 1 sent, 2 not",
+  "observed": "1->1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D6",
+  "name": "Reminder already scheduled, prospect asks to hold off",
+  "expected": "not sent",
+  "observed": "reminders=0 task=reminder not sent: they asked us to stop or to wait",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D6b",
+  "name": "Reminder scheduled, a new message cannot be read (AI down)",
+  "expected": "not sent",
+  "observed": "reminders=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D7",
+  "name": "10 clicks on 'send' at the same moment",
+  "expected": "1 accepted, 1 letter",
+  "observed": "ok=1 letters=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D8",
+  "name": "Prospect's 'not interested' arrives after the gate, a moment before sending",
+  "expected": "not sent",
+  "observed": "raced=True cold=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D9",
+  "name": "Global stop is on when the owner says 'send'",
+  "expected": "0 while stopped, 1 after",
+  "observed": "0->1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D10",
+  "name": "A colleague at the researched company already talks to us",
+  "expected": "cold letter not sent",
+  "observed": "cold=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D13",
+  "name": "Owner says 'remind', customer writes before it goes out",
+  "expected": "not sent",
+  "observed": "reminders=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D14",
+  "name": "Silent for 20 days",
+  "expected": "at most 2 reminders",
+  "observed": "2",
+  "passed": true,
+  "note": ""
+ }
+]

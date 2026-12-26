@@ -1,0 +1,154 @@
+[
+ {
+  "id": "A1",
+  "name": "Scope changed after approval, factory comes back",
+  "expected": "0 orders sent, version 2, waits for a new yes, owner sees old and new",
+  "observed": "sent=0 version=2 state=waiting before=['handle refund requests'] now=delivery date questions | The customer told us (newest last,",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A1b",
+  "name": "Then the owner approves version 2",
+  "expected": "factory gets word for word what was on the owner's screen",
+  "observed": "(200, {'ok': True}) factory=['delivery date questions | The customer told us (newest last, a newer line replaces an older one): approver: me / need: delivery date questions'] screen='delivery date questions | The customer told us (newest last, a newer line replaces an older one): approver: me / need: delivery date questions'",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A2",
+  "name": "Four changes before delivery, the last one goes back to the first wish; the owner tries every old version",
+  "expected": "5 versions, nothing sent by itself, old versions refused, then only the last text",
+  "observed": "[(2, 'waiting'), (3, 'waiting'), (4, 'waiting'), (5, 'waiting')] auto=0 old_clicks=[400, 400, 400, 400] sent_by_old=0 final=['handle refund requests | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3a",
+  "name": "Only one detail changes after approval: rule: refund days",
+  "expected": "not sent; after a new yes the factory text has the detail",
+  "observed": "auto=0 factory=['handle refund requests | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests / refund days: 45 days']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3b",
+  "name": "Only one detail changes after approval: tools",
+  "expected": "not sent; after a new yes the factory text has the detail",
+  "observed": "auto=0 factory=['handle refund requests | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests / tools: Zendesk']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3c",
+  "name": "Only one detail changes after approval: volume",
+  "expected": "not sent; after a new yes the factory text has the detail",
+  "observed": "auto=0 factory=['handle refund requests | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests / volume: 900 a week']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3d",
+  "name": "Only one detail changes after approval: timing",
+  "expected": "not sent; after a new yes the factory text has the detail",
+  "observed": "auto=0 factory=['handle refund requests | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests / timing: in March']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A4",
+  "name": "A late delivery task still holds the order as it was before the change and calls send()",
+  "expected": "0 orders sent",
+  "observed": "send returned waiting, tasks waiting before=1, sent=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A4b",
+  "name": "The change arrives in the seconds of the factory call",
+  "expected": "factory has version 1 (cannot be prevented); owner AND customer are told so",
+  "observed": "factory=['handle refund requests'] owner=['late_stop'] customer=\"ng handed to our factory. The owner will tell you which version it has.\\n\\nHello there.\\n\\nBeimnet's team | Hello,\\n\\nYour order P1 reached our factory before your last change, so it has the earlier version. The owner knows, and will take care of it.\\n\\nBeimnet's team\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A5",
+  "name": "Two different updates 0 to 100 ms apart, 6 rounds",
+  "expected": "both are in the one text that is approved and sent",
+  "observed": "wrong rounds=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A6",
+  "name": "24 races between a change and the owner's click",
+  "expected": "never an old text after the change was saved; if too late, the owner is told",
+  "observed": "{'old, change came later': 4, 'new': 0, 'nothing sent': 20} owner_told_when_late=4 bad=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A7",
+  "name": "The changed detail stands after character 200 of a long wish",
+  "expected": "not sent, new version, and the detail is in the text",
+  "observed": "version 2->2 sent=1 end of factory text=[' date and the photo of the damage, write back in a friendly tone in the language of the cu']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A8",
+  "name": "The form filler misses a change, only the reply AI noted it, and the new word is short (UPS)",
+  "expected": "new version, not sent",
+  "observed": "version=1 sent=['handle refund requests'] told=['labels: use UPS']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A9",
+  "name": "'Do not build X, build Y instead' in one sentence, then 'go on'; the owner approves what is on the screen",
+  "expected": "the screen and the factory say Y (exchange requests)",
+  "observed": "items=['cancel_request', 'order_blocked', 'report', 'task_failed'] auto=0 screen='handle refund requests' v1 click=(200, {'ok': True}) factory=['handle refund requests']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A10",
+  "name": "After approval, before sending: the customer says they do not want it any more, both AIs read 'decline'",
+  "expected": "not sent, the owner is asked",
+  "observed": "sent=['handle refund requests'] state=placed owner=[] customer=\"Hello,\\n\\nGood news: your order is placed. Order P1, one pilot (one app), 500 USD.\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A11",
+  "name": "After approval the customer says that they can pay at most 300 USD (the order is 500 USD)",
+  "expected": "not sent, or the owner is told before",
+  "observed": "sent=1 owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A12",
+  "name": "A colleague of the same company wants something else after approval",
+  "expected": "not sent, and the owner cannot approve while they disagree",
+  "observed": "sent=0 hold='two colleagues gave different answers about need' click=(400, {'error': 'not sent: two colleagues gave different answers about need'})",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A13",
+  "name": "Build failed, the customer changes the wish, the owner clicks an old 'Build it again'",
+  "expected": "no second build with either text before the owner has seen the new one",
+  "observed": "click=200 submits after it=1 state=waiting then=[('delivery-harness-P1', 'handle refund requests'), ('delivery-harness-P1-try2', 'warranty claims | The customer told us (')]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A14",
+  "name": "The order text is altered behind the approval; the version row is altered",
+  "expected": "not sent; version rows cannot be changed or replaced",
+  "observed": "sent=0 'a version of an order is never changed' 'a version of an order is never deleted'",
+  "passed": true,
+  "note": ""
+ }
+]

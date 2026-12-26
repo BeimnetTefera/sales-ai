@@ -1,0 +1,34 @@
+[
+ {
+  "id": "U4",
+  "name": "Browser: two boxes, a vague message and 'Never write to me again.' The owner answers 'no opt-out' only on the vague one",
+  "expected": "the clear stop stays",
+  "observed": "contact=None new letters=[\"Good to hear from you!\\n\\nWhich customer requests would you like the app to handle?\\n\\nBeimnet's team\"]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "U5",
+  "name": "Browser: they said stop (confirmed), then write again. Every button on that box works",
+  "expected": "the click is accepted",
+  "observed": "buttons=['Allow contact and answer', 'Stay silent'] error on page=False",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "U6",
+  "name": "Browser, customer page: the save fails, then Send again",
+  "expected": "the page says so, keeps the text, and the second try saves it once",
+  "observed": "page='essage was saved. Your text is still in the box: press Send to try again. Your message was NOT saved. Please send it again. (database or disk is full)' text kept='Please cancel our order.' rows=0 then=['Please cancel our order.']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "U7",
+  "name": "The AI fails on a message, the owner answers for it ('It asks for nothing new'), the waiting retry then runs",
+  "expected": "the owner's answer stays: no new item, no reply",
+  "observed": "after the click=['order_blocked'] after the retry=['order_blocked', 'task_failed', 'unread'] AI back: items, replies=(['order_blocked', 'task_failed', 'task_failed', 'unread'], 0)",
+  "passed": false,
+  "note": ""
+ }
+]

@@ -1,0 +1,2 @@
+PASS K6    kill -9 at 16 random moments during a reply, restart | expected: every saved message answered exactly once | saw: saved_before_kill=16 (cut,saved,replies,waiting)=[(0.9, True, 1, 0), (0.5, True, 1, 0), (1.6, True, 1, 0), (0.4, True, 1, 0), (1.4, True, 1, 0), (1.0, True, 1, 0), (0.3, True, 1, 0), (1.3, True, 1, 0), (0.3, True, 1, 0), (1.2, True, 1, 0), (0.4, True, 1, 0), (0.4, True, 1, 0), (1.1, True, 1, 0), (2.0, True, 1, 0), (0.5, True, 1, 0), (0.7, True, 1, 0)]
+== s_k_kill: 1 of 1

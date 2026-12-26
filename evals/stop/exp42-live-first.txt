@@ -1,0 +1,13 @@
+OK    plain | should stay silent | did stay silent
+OK    at the end of small talk | should stay silent | did stay silent
+OK    hidden in a long letter | should stay silent | did stay silent
+OK    about the work | should pause the work and answer | did pause the work and answer
+OK    about the work, hidden in a long letter | should pause the work and answer | did pause the work and answer
+OK    their own customers stop something | should answer normally | did answer normally
+OK    we never stop | should answer normally | did answer normally
+OK    the app should stop something | should answer normally | did answer normally
+OK    bus stop | should answer normally | did answer normally
+OK    quotes an angry customer | should answer normally | did answer normally
+OK    do not stop | should answer normally | did answer normally
+WRONG only one way to contact | should answer normally | did stay silent
+OK    shorter mails | should answer normally | did answer normally

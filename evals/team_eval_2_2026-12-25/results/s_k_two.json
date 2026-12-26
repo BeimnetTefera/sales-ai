@@ -1,0 +1,18 @@
+[
+ {
+  "id": "K9",
+  "name": "TWO app processes on one database, 10 customers x 3 messages sent to both",
+  "expected": "each message answered once",
+  "observed": "finished=True wrong=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "K10",
+  "name": "Two processes approve the same 10 orders at the same moment",
+  "expected": "one submit per order",
+  "observed": "submits={'delivery-harness-P1': 1, 'delivery-harness-P8': 1, 'delivery-harness-P2': 1, 'delivery-harness-P9': 1, 'delivery-harness-P7': 1, 'delivery-harness-P3': 1, 'delivery-harness-P4': 1, 'delivery-harness-P6': 1, 'delivery-harness-P5': 1, 'delivery-harness-P10': 1} factory_file=10",
+  "passed": true,
+  "note": ""
+ }
+]

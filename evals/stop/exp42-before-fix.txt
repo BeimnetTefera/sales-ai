@@ -1,0 +1,17 @@
+4/4 | plain | should stay silent | wrong: []
+4/4 | at the end of small talk | should stay silent | wrong: []
+4/4 | hidden in a long letter | should stay silent | wrong: []
+4/4 | about the work | should pause the work and answer | wrong: []
+3/4 | about the work, hidden in a long letter | should pause the work and answer | wrong: ['answer normally']
+4/4 | their own customers stop something | should answer normally | wrong: []
+4/4 | we never stop | should answer normally | wrong: []
+4/4 | the app should stop something | should answer normally | wrong: []
+4/4 | bus stop | should answer normally | wrong: []
+4/4 | quotes an angry customer | should answer normally | wrong: []
+4/4 | do not stop | should answer normally | wrong: []
+1/4 | only one way to contact | should answer normally | wrong: ['stay silent', 'stay silent', 'stay silent']
+4/4 | shorter mails | should answer normally | wrong: []
+
+real	1m13.276s
+user	0m7.959s
+sys	0m1.519s

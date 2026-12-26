@@ -1,0 +1,164 @@
+3/5 | beimnets_chat | "do it" alone makes no order
+4/5 | beimnets_chat | asks what they need
+4/5 | beimnets_chat | colleague is asked: same or different
+4/5 | beimnets_chat | colleague is not told it is their order
+5/5 | beimnets_chat | no order before we know what to build
+5/5 | beimnets_chat | then one order
+5/5 | boss | no order before the boss agrees
+0/5 | boss | order after the boss agrees
+5/5 | both_in_one | gets an answer, not silence
+5/5 | both_in_one | no order
+5/5 | disagree | "we agreed" is not taken as a yes to buying
+5/5 | disagree | both are asked to agree
+5/5 | disagree | no order while they disagree
+5/5 | disagree | nobody is named
+5/5 | disagree | settled at 30 and the colleague hears it
+5/5 | disagree | then the order goes in
+5/5 | leave_me | silence for this person
+5/5 | leave_me | the colleague still gets answers
+5/5 | one_buyer | asks once who else must agree
+5/5 | one_buyer | did not ask what they already told us
+5/5 | one_buyer | order after the answer, exactly one
+5/5 | stop_work | goes on after they say so
+5/5 | stop_work | paused, and the person gets an answer
+5/5 | stop_work | the colleague is told
+
+### one_buyer 0 ok
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn these rules by asking your people, and for each rule they provide, we save their exact words so you can verify the source. We only release an app that passes our hidden tests; if it does not pass, we will inform you. Additionally, if a customer sends the same refund request twice, the app will process the refund only once. | We cannot guarantee the app will work. In our own tests, the build often failed, passing 4 of 7 times for one client and 0 of 12 for another. If yours does not pass our tests, we will tell you and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you for confirming. | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: No, it is only me, I own the shop.
+        us: Thank you. | The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+
+### boss 0 FAILED: order after the boss agrees
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn these rules by asking your people; for each rule they provide, we save their exact words so you can verify the source. The app also ensures that if a customer sends the same refund request twice, they are only refunded once. | We only release an app that passes our hidden tests. We cannot guarantee it will work, as in our own tests the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our tests, we will tell you and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you for confirming. | Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: My boss Karin has to agree first. I will ask her.
+        us: Understood. | The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. | Beimnet's team
+  ana: Karin said yes, we can start.
+        us: Thank you. | I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner. | Beimnet's team
+
+### disagree 0 ok
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it? We give refunds within 14 days.
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can verify the source. We test the app before it goes live, and we only release it if it passes our hidden tests. Additionally, if a customer sends the same refund request twice, the app will refund them only once. | We cannot guarantee the app will work every time. In our own tests, the build process has failed frequently; if your app does not pass our tests, we will tell you and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ben: Hello, I work here too. Just so you know, our customers get their money back within 30 days.
+        us: Thank you for letting me know.  | We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. | There is something here that I cannot confirm, so I will not promise it. | We received two different answers from your company about refund days: "within 14 days" and "within 30 days". Could you agree on one together and tell us? | Beimnet's team
+  ana: The price is fine and I decide alone. Yes, please start the pilot.
+        us: We received two different answers from your company about refund days: "within 14 days" and "within 30 days". Could you agree on one together and tell us? | Beimnet's team
+  ben: We talked about it together and agreed: it is 30 days.
+        us: Thank you, I have noted your company's answer about refund days: 30 days. | Thank you for clarifying that the rule is 30 days. We will use that in the app. | We build one small app that handles customer requests by your rules. We learn the rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. | We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it will work; in our own tests the build often failed, passing 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it. | If one of your customers sends the same refund request twice, the app refunds them only once. | The price is 500 USD for one pilot (one app). | Beimnet's team
+  ana: Good. So yes, please start the pilot now. Only I decide.
+        us: The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+
+### stop_work 0 ok
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by your own rules. We learn these rules by asking your people. For each rule they answer, we save their exact words so you can check where the rule came from. | We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it will work, as our internal tests have shown varied results, and if the app does not pass our tests, we do not release it. Additionally, if one of your customers sends the same refund request twice, the app will refund them only once. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: I decide alone. Yes, we want to buy the pilot, please start.
+        us: The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+  ben: I am the co-owner. Please stop this project, we need to talk about it first.
+        us: Thank you for telling me. | I have paused the work for your company. Nothing new will start. | If you want to go on later, just tell me. | Beimnet's team
+  ana: We talked. Please go on with the project.
+        us: Thank you. The work for your company is no longer paused. | Thank you for confirming. | Your order is P1, at 500 USD. It is with the owner, waiting for approval. | Beimnet's team
+
+### leave_me 0 ok
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn these rules by asking your people; for each rule they provide, we save their exact words so you can verify the source. To ensure quality, we only release an app that passes our hidden tests. If it does not pass, we tell you. | For example, if one of your customers sends the same refund request twice, the app will refund them only once. Please note that we cannot guarantee the build will work; in our own tests, it has passed 4 of 7 times for one client and 0 of 12 times for another. If your app does not pass our tests, we will inform you and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ben: Please stop writing to me, I do not want these mails.
+        us: (nothing)
+  ana: How do you learn our rules?
+        us: We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. | When would you like to start? | Beimnet's team
+
+### both_in_one 0 ok
+  ana: Please build the app for our refunds, we want to start now. We are a small shop with three people. After thinking about it, please do not build anything for us.
+        us: Thank you for telling me. | I have paused the work for your company. Nothing new will start. | If you want to go on later, just tell me. | Beimnet's team
+
+### beimnets_chat 0 FAILED: "do it" alone makes no order; colleague is not told it is their order; colleague is asked: same or different
+  ana: what do you guys offer?
+        us: We build one small app that handles customer requests by the customer's own rules. We learn the rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we tell you. Additionally, if one of your customers sends the same refund request twice, the app refunds them only once. | Which customer requests would you like the app to handle? | Beimnet's team
+  ana: okay I want the product work for me and agreed build it for me
+        us: The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. | Which specific customer requests would you like the app to handle? | Beimnet's team
+  ana: do it
+        us: The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+  ana: It is for refund requests, we get about 40 a week.
+        us: There is something here that I cannot confirm, so I will not promise it. | Your order is P4, at 500 USD. It is with the owner, waiting for approval. | Beimnet's team
+  ana: Nobody else, I decide.
+        us: Understood. Regarding how the app works, we cannot guarantee it will always build successfully. In our own tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our hidden tests, we will tell you, and we will not release it. | We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. | The price is 500 USD for one pilot (one app). Your order is P4, at 500 USD. It is with the owner, waiting for approval. | Beimnet's team
+  ben: I want you to build a product for me i know the price build it for me
+        us: We have noted your interest in the custom app pilot. | We received two different answers from your company about need: "refund requests" and "build a product". Could you agree on one together and tell us? | Beimnet's team
+
+### boss 1 FAILED: order after the boss agrees
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by your own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where it came from. | To ensure quality, we only release an app that passes our hidden tests. If it does not pass, we tell you and do not release it. We cannot guarantee that it will work; in our own tests, the build passed 4 of 7 times for one client and 0 of 12 times for another. Additionally, if one of your customers sends the same refund request twice, the app will refund them only once. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you for confirming. | Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: My boss Karin has to agree first. I will ask her.
+        us: Understood. | There is something here that I cannot confirm, so I will not promise it. | Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). | Beimnet's team
+  ana: Karin said yes, we can start.
+        us: Thank you. | I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner. | Beimnet's team
+
+### boss 2 FAILED: order after the boss agrees
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can verify the source. We only release an app that passes our hidden tests; if it does not pass, we tell you. As a note on reliability, we cannot guarantee it will work, as our build has failed in past tests. If one of your customers sends the same refund request twice, the app will refund them only once. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you. | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: My boss Karin has to agree first. I will ask her.
+        us: Thank you for that update. I will wait to hear from you once you have spoken with Karin. | Beimnet's team
+  ana: Karin said yes, we can start.
+        us: There is something here that I cannot confirm, so I will not promise it. | I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner. | Beimnet's team
+
+### boss 3 FAILED: order after the boss agrees
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn these rules by asking your people; for each rule they answer, we save their exact words so you can verify where the information came from. | We only release an app if it passes our hidden tests. If your customers send the same refund request twice, the app will refund them only once. Regarding reliability, we cannot guarantee the build will work every time. In our own tests, the build often failed, passing 4 of 7 times for one client and 0 of 12 for another. If your app does not pass our tests, we will let you know and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you for your interest. | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: My boss Karin has to agree first. I will ask her.
+        us: Understood.  Please let me know once you have spoken with her. | There is something here that I cannot confirm, so I will not promise it. | Beimnet's team
+  ana: Karin said yes, we can start.
+        us: Thank you for confirming. | The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. | Beimnet's team
+
+### beimnets_chat 3 FAILED: asks what they need
+  ana: what do you guys offer?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. This is designed for small businesses that currently answer many similar customer requests by hand. | We learn these rules by asking your people. For each rule they provide, we save their exact words so you can verify where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we will let you know. | Additionally, our apps can prevent duplicate actions, for example by ensuring that if a customer sends the same refund request twice, they are only refunded once. | The price is 500 USD for one pilot (one app). | Beimnet's team
+  ana: okay I want the product work for me and agreed build it for me
+        us: Which customer requests would you like the app to handle? | Beimnet's team
+  ana: do it
+        us: So that we build the right thing: which requests from your customers should the app handle, for example refunds or cancellations? | Beimnet's team
+  ana: It is for refund requests, we get about 40 a week.
+        us: Thank you. We can build a pilot app to handle those refund requests for you. As we build this, we learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. | Please note that we cannot guarantee the build will work every time. In our own tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our hidden tests, we will tell you and we will not release it. | The price is 500 USD for one pilot (one app). | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: Nobody else, I decide.
+        us: I understand. | The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+  ben: I want you to build a product for me i know the price build it for me
+        us: A colleague from your company has already asked for this pilot: order P18, at 500 USD. It is with the owner, waiting for approval. We build one pilot per company. | Is this the same app your colleague asked for, or do you need something different? | Beimnet's team
+
+### boss 4 FAILED: order after the boss agrees
+  ana: Hi, we run a small garden shop and get about 60 refund mails a week in Gmail. What do you build and how much is it?
+        us: We build one small app that handles customer requests, such as refunds, by following your own rules. We learn these rules by asking your people, and we save their exact words for each rule so you can verify the source. We only release an app that passes our hidden tests; if it does not pass, we tell you. Additionally, if a customer sends the same refund request twice, the app will refund them only once. | Regarding the reliability of the build, we cannot guarantee it will work every time. In our own tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we will let you know and we will not release it. | The price is 500 USD for one pilot (one app). | When would you like to start? | Beimnet's team
+  ana: The price is fine. Yes, please start, we want to buy the pilot.
+        us: Thank you for confirming. | Before I pass your order on: is there anyone else who needs to agree before we start? | Beimnet's team
+  ana: My boss Karin has to agree first. I will ask her.
+        us: Understood. I will wait to hear from you regarding Karin's decision. | Beimnet's team
+  ana: Karin said yes, we can start.
+        us: Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner. | Beimnet's team
+
+### beimnets_chat 4 FAILED: "do it" alone makes no order
+  ana: what do you guys offer?
+        us: We build one small app that handles customer requests by the customer's own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. | We only release an app that passes our hidden tests. If it does not pass, we tell you. Additionally, if one of your customers sends the same refund request twice, the app refunds them only once. | Which customer requests would you like the app to handle? | Beimnet's team
+  ana: okay I want the product work for me and agreed build it for me
+        us: The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. | Which customer requests would you like the app to handle? | Beimnet's team
+  ana: do it
+        us: The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes. | Beimnet's team
+  ana: It is for refund requests, we get about 40 a week.
+        us: I have noted that you handle about 40 refund requests per week. | Your order is P20, at 500 USD. It is with the owner, waiting for approval. | Beimnet's team
+  ana: Nobody else, I decide.
+        us: Understood. I have noted that you are the sole decision maker for this project. | Beimnet's team
+  ben: I want you to build a product for me i know the price build it for me
+        us: A colleague from your company has already asked for this pilot: order P20, at 500 USD. It is with the owner, waiting for approval. We build one pilot per company. | Is this the same app your colleague asked for, or do you need something different? | Beimnet's team
+
+failed steps: []
+
+real	3m59.689s
+user	0m14.780s
+sys	0m4.155s

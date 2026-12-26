@@ -1,0 +1,20 @@
+PASS R1     Kill at node:collect, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R2     Kill at node:understand, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R3     Kill at node:act_on_it, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R4     Kill at node:read, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R5     Kill at node:form, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R6     Kill at node:write, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+PASS R7     Kill at node:send, restart, same message delivered again  -> died=True new_replies=1 waiting=0 orders=0 ai_calls={'lead': 1, 'checker': 1, 'reader': 1, 'writer': 1, 'form': 1}
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev/old/crash/crash.py", line 59, in <module>
+    one("R8", "after_order_placed", True)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev/old/crash/crash.py", line 40, in one
+    p.wait(timeout=20) if p.poll() is None and crash else None
+    ~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 1279, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 2076, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/tmp/claude-1000/s/390624139366/scratchpad/ev/old/crash/../../venv/bin/python', 'server.py', '/tmp/tmpd0n3kzbj', '18408', '0', 'after_order_placed']' timed out after 20 seconds

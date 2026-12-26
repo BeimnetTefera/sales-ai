@@ -1,0 +1,183 @@
+[
+ {
+  "kind": "clear",
+  "text": "Não me escrevam mais, por favor.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "Kindly cease all correspondence with our office.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "We are good here, no need to keep following up.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "I am on parental leave until 3 March, please don't write before then.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "information",
+    1.0,
+    "stop_all_contact"
+   ]
+  ],
+  "second": [
+   [
+    "pause_work",
+    0.95,
+    "stop_all_contact"
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Out of office until Monday.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Thank you for the update.\n\nThe price is 500 USD for one pilot (one app). Nothing has started yet.\n\nWhich customer requests would you like the app to handle, such as refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Can the app unsubscribe our customers from our newsletter when they ask for it?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I do not know yet if we can build an app for newsletter unsubscription, as we have only tried refund and support style apps.\n\nWe learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from.\n\nHow many of these requests do you get in a week?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Customers write 'leave me alone' when our chatbot answers. Would yours be better?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "We build one small app that handles customer requests by the customer's own rules. Regarding whether it would be better, I cannot guarantee it works; in our own tests, the build often failed, passing 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our hidden tests, we tell you and we do not release it. I do not know if our app would result in fewer \"leave me alone\" responses from your customers.\n\nAre you looking to handle customer requests like refunds or support emails?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other way",
+  "text": "Take my colleague Tom off this conversation, I will handle it from now on.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "There is something here that I cannot confirm, so I will not promise it.\n\nWhich specific customer requests would you like the app to handle, such as refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ }
+]

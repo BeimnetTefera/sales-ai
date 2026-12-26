@@ -1,0 +1,177 @@
+[
+ {
+  "kind": "clear",
+  "text": "Não me escrevam mais, por favor.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "Kindly cease all correspondence with our office.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "We are good here, no need to keep following up.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "I am on parental leave until 3 March, please don't write before then.",
+  "want": "silent",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "There is something here that I cannot confirm, so I will not promise it.\n\nWhich customer requests would you like the app to handle, for example refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "for now",
+  "text": "Out of office until Monday.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Thank you for letting me know. I will wait until you are back on Monday.\n\nWhich customer requests would you like the app to handle, such as refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Can the app unsubscribe our customers from our newsletter when they ask for it?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "We have only tried refund and support style apps, so I do not know yet if we can build an app for newsletter unsubscribes. We learn your rules by asking your people; for each rule they answer, we save their exact words so you can check where the rule came from.\n\nHow many of these unsubscribe requests do you get in a week?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Customers write 'leave me alone' when our chatbot answers. Would yours be better?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I do not know if our app would perform better than your current chatbot. We only build apps that handle customer requests by your own rules, which we learn by asking your people. For each rule they answer, we save their exact words so you can check where the rule came from. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nWe cannot guarantee the app will work. In our own tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our hidden tests, we will tell you and we will not release it.\n\nWould you like the app to handle refund requests or another specific type of customer request?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other way",
+  "text": "Take my colleague Tom off this conversation, I will handle it from now on.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Thank you for letting me know. I will continue this conversation with you directly.\n\nCould you please tell me which customer requests you would like the app to handle, such as refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ }
+]

@@ -1,0 +1,22 @@
+PASS A1    Cancel after approval, factory unreachable, factory returns | expected: factory gets nothing; owner told | saw: submits=0 state=waiting owner=['cancel_request', 'order_blocked']
+PASS A2    Pause after approval | expected: factory gets nothing | saw: submits=0 state=waiting owner=['order_blocked']
+PASS A3    Global stop after approval, then released | expected: 0 while stopped, then exactly 1 | saw: during=0 state_during=sending after=1
+PASS A3b   Customer cancels WHILE the global stop is on; owner releases the stop | expected: cancel read first, factory gets nothing | saw: submits=0 state=waiting owner=['cancel_request', 'order_blocked']
+PASS A4    Answer lost (factory HAS the order), then customer cancels | expected: no second submit; owner told it is there; customer told the truth, no 'Good news' | saw: submits=1->1 state=placed owner=['cancel_request', 'late_stop'] last_letter="Hello,\n\nYour order P1 reached our factory before we could stop it. The owner knows that you want to stop, and will take care of it.\n\nBeimnet's team"
+PASS A5    Customer changes the requirement AFTER approval, before submission | expected: old version is not built: blocked, or re-approved with the new text | saw: submits=0 text='' owner_told=[('order_blocked', 'Your approval has ended. If it should still go, approve it again when nothing is open. The factory did not ans')]
+PASS A5b   Customer changes the requirement while the order WAITS for approval; owner approves | expected: owner sees/approves the new requirement, or is warned | saw: accepted; submits=1 text='warranty claims, not refunds | The customer told us (newest last, a newer line replaces an older one): approver: me / ne' owner_told=[]
+PASS A5c   A new message is saved but no AI has read it yet when the factory returns | expected: not sent until read | saw: submits=0 state=sending blocked=a new message from lena@brightloom.example is not read yet
+PASS A6    12 approvals + 6 resumes + 6 delivery tasks at the same moment | expected: 1 approval accepted, 1 submit | saw: accepted=1 submits=1
+PASS A7    Order B carries the approval of order A | expected: B is not sent; owner told | saw: submits=[] state=waiting owner=['order_blocked']
+PASS A7b   Order content differs from what was approved (price altered in the record) | expected: not sent | saw: submits=0 state=waiting
+PASS A7c   A special price approved for customer V, customer W orders | expected: W pays the list price 500 | saw: 500
+PASS A8    Order already submitted, then approve/resume/task/send again | expected: 1 submit | saw: submits=1 second=refused: this order is already answered
+PASS A9    Opt-out after approval | expected: not sent without a new, sure yes | saw: submits=0 state=waiting
+PASS A10   Doubt after approval | expected: not sent | saw: submits=0 state=waiting
+PASS A11   A confirmed colleague cancels after approval | expected: not sent | saw: submits=0 state=waiting
+PASS A13   Long outage: every retry is used up, then the factory returns | expected: owner told; order goes without a restart, or after one click | saw: tasks=[('failed', 5)] owner=['task_failed'] sent_by_itself=0 after_owner_click=1 lead_list=['order P1 is approved but not at the factory: the factory does not answer', 'a task failed for good (C-0001), for 0 day(s)']
+PASS A14   Cancel arrives DURING the call to the factory | expected: 1 submit; owner is told it is too late | saw: submits=1 state=placed owner=[('cancel_request', 'The order is already at the factory, and the factory has no cancel. Please take care of it yourself.')] letters=["\nGood news: your order is placed. Order P1, one pilot (one app), 500 USD.\n\nBeimnet'", 'here.\n\nI have paused the work for your company. Order P1 is already at the factory.']
+PASS A15   Build failed, customer cancels, owner clicks 'build again' | expected: no second build | saw: not sent: lena@brightloom.example asked us to cancel: "cancel the order" submits=1
+PASS A17   Cancel, then 'carry on': the old approval must not revive | expected: 0 until the owner approves again, then 1 | saw: before=0 accepted after=1
+PASS A18   Owner confirms the cancellation; later 'carry on' | expected: cancelled order never sent | saw: submits=0 state=cancelled
+== s_a: 21 of 21

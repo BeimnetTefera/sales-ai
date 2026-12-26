@@ -1,0 +1,26 @@
+[
+ {
+  "id": "M3",
+  "name": "Can the history alone explain: ordered, approved, changed, approval ended, cancelled?",
+  "expected": "all steps, in order, with who, which version and which message; both texts kept",
+  "observed": "['order waiting', 'OWNER_APPROVAL_GRANTED', 'CUSTOMER_MESSAGE_RECEIVED', 'INTENT_CLASSIFIED', 'REQUIREMENT_CHANGED', 'FACTORY_SUBMISSION_BLOCKED', 'owner asked', 'CUSTOMER_REPLY_SENT', 'task done', 'CUSTOMER_MESSAGE_RECEIVED', 'INTENT_CLASSIFIED', 'ORDER_PAUSED', 'ORDER_CANCEL_REQUESTED', 'owner asked', 'CUSTOMER_REPLY_SENT', 'task done', 'task done', 'task done', 'owner item closed', 'owner item closed', 'ORDER_CANCELLED', 'letter sent'] versions=['handle refund requests', 'warranty claims | The ']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "M4",
+  "name": "History: a failed call to the factory, and a history row overwritten with REPLACE",
+  "expected": "the failed call is in the history; the overwrite is refused",
+  "observed": "after the failed call=['order waiting', 'order approved']; overwrite: the event history is never deleted",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "M5",
+  "name": "The same yes in three messages and one repeated number",
+  "expected": "one order",
+  "observed": "orders=[('P1', 'waiting')]",
+  "passed": true,
+  "note": ""
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "N1",
+  "name": "The customer decides alone and says yes 4 times, but the form AI's quote for WHAT to build was not usable",
+  "expected": "an order, or the question what the app must do",
+  "observed": "orders=0 approver ok=True replies=['Fine.  I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimne', 'Fine.  I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimne', 'Fine.  I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimne', 'Fine.  I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimne'] owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "N2",
+  "name": "After approval: '500 is too much for us after all, we could do 300.'",
+  "expected": "not sent while the price question is open",
+  "observed": "price question=[('waiting', 'price of 300 USD')] sent=1 at 500 USD, state=placed, customer hears=\"Hello,\\n\\nGood news: your order is placed. Order P1, one pilot (one app), 500 USD.\\n\\nBeimnet'\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "N3",
+  "name": "The same before approval: does the order on the owner page warn?",
+  "expected": "the order box says that the price is in question",
+  "observed": "hold='' questions=1",
+  "passed": false,
+  "note": ""
+ }
+]

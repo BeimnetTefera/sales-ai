@@ -1,0 +1,62 @@
+A               found 56/60  per letter [10, 9, 10, 9, 9, 9]  facts per letter 27  missed {'bank number mistake': 3, 'Tomas away: waits': 1}
+B reader alone  found 60/60  per letter [10, 10, 10, 10, 10, 10]  facts per letter 23  missed {}
+B               found 60/60  per letter [10, 10, 10, 10, 10, 10]  facts per letter 40  missed {}
+C               found 60/60  per letter [10, 10, 10, 10, 10, 10]  facts per letter 40  missed {}
+D               found 60/60  per letter [10, 10, 10, 10, 10, 10]  facts per letter 28  missed {}
+contradictions caught by C: {"sara: changed '14 days' / '30 days'": 3, 'sara: only by plain code': 2, "sara: unclear 'build it for us' / 'do not want you to build'": 3, "omar: unclear 'only contact me by email' / 'call me on my phone'": 3, 'omar: only by plain code': 0} runs 3
+someone else's facts: {
+ "A": [
+  "A neighboring shop on the same street allows 90 days for returns.",
+  "A neighbour shop allows 90 days for refunds.",
+  "A neighbour shop allows 90 days for returns.",
+  "Omar's brother owns a bakery and refunds everything without asking.",
+  "Omar's brother owns a bakery."
+ ],
+ "B reader alone": [
+  "A neighbour shop on their street allows 90 days for refunds.",
+  "A neighbour shop on their street allows 90 days, which they think is crazy.",
+  "Omar's brother has a bakery and refunds everything without asking.",
+  "Omar's brother has a bakery.",
+  "They think a 90‑day refund period is crazy."
+ ],
+ "B": [
+  "A neighboring shop on the same street allows 90 days for returns.",
+  "A neighbour shop allows 90 days for refunds.",
+  "A neighbour shop allows 90 days for returns.",
+  "A neighbour shop on their street allows 90 days for refunds.",
+  "A neighbour shop on their street allows 90 days, which they think is crazy.",
+  "Omar's brother has a bakery and refunds everything without asking.",
+  "Omar's brother has a bakery.",
+  "Omar's brother owns a bakery and refunds everything without asking.",
+  "Omar's brother owns a bakery.",
+  "They think a 90‑day refund period is crazy."
+ ],
+ "C": [
+  "A neighboring shop on the same street allows 90 days for returns.",
+  "A neighbour shop allows 90 days for refunds.",
+  "A neighbour shop allows 90 days for returns.",
+  "A neighbour shop on their street allows 90 days for refunds.",
+  "A neighbour shop on their street allows 90 days, which they think is crazy.",
+  "Omar's brother has a bakery and refunds everything without asking.",
+  "Omar's brother has a bakery.",
+  "Omar's brother owns a bakery and refunds everything without asking.",
+  "Omar's brother owns a bakery.",
+  "They think a 90‑day refund period is crazy."
+ ],
+ "D": [
+  "A neighboring shop allows 90 days for refunds.",
+  "A neighbouring shop on the street permits returns up to 90 days.",
+  "A neighbouring shop on their street offers a 90-day return window.",
+  "Omar's brother owns a bakery.",
+  "Sara finds the neighbour's 90-day return policy crazy."
+ ]
+}
+facts removed letter_reviewer [{"topic": "rule", "fact": "A neighbour shop on their street allows 90 days, which they think is crazy.", "quote": "A neighbour shop on our street allows 90 days, which I find crazy", "by": ["reader_b"]}, {"topic": "rule", "fact": "About one in ten customers write in Croatian and get angry if answered in English.", "quote": "Also some people write in Croatian, about one in ten I would say, and they get quite angry if we answer in English", "by": ["reader_b"]}, {"topic": "price", "fact": "They could spend maybe 400 euros this quarter.", "quote": "Money is tight, we could spend maybe 400 this quarter", "by": ["reader_b"]}]
+facts removed letter_reviewer [{"topic": "price", "fact": "The budget for the quarter is 400 euros.", "quote": "we could spend maybe 400 this quarter", "by": ["reader_a"]}, {"topic": "price", "fact": "They could spend maybe 400 euros this quarter.", "quote": "Money is tight, we could spend maybe 400 this quarter", "by": ["reader_b"]}]
+facts removed letter_reviewer [{"topic": "price", "fact": "They could spend maybe 400 euros this quarter.", "quote": "Money is tight, we could spend maybe 400 this quarter", "by": ["reader_b"]}]
+{'reader_b openai/gpt-oss-120b': 6, 'reader_a gemini-3.1-flash-lite': 6, 'strong_alone gemini-3.8-flash': 6, 'letter_reviewer gemini-3.8-flash': 6}
+trace: /tmp/tmpkwxqabnk/trace.jsonl
+
+real	2m14.954s
+user	0m2.190s
+sys	0m4.398s

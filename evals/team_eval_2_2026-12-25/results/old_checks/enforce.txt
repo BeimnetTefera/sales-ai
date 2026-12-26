@@ -1,0 +1,46 @@
+PASS O1     Later messages (also a buy) do not reopen a confirmed opt-out  -> contact=stopped new_replies=0 orders=0
+PASS O2     A later message does not release a hold the owner has not decided  -> contact=held replies=0
+PASS O3     Owner's 'never write again' survives the next message  -> stopped
+PASS O4     New chat and capital letters do not reopen it  -> stopped replies=0
+PASS O5     No reminder and no first letter to an opted-out person  -> due=[] may_start=False
+PASS O6     A very long message (>40,000 characters) with 'stop writing to me' is saved and stops contact  -> saved_in_chat=1 contact=held held_file=0 reply={'reply': '', 'saved': True, 'held': True, 'waiting_for_owner': True}
+PASS F6b    A very long message holds the company's waiting order  -> refused: not sent: a message from nora@pedalandpost.example needs you first: Please read it: it has 42,017 characters, too many for our AI, so nobody has read it yet. It; factory=[]
+PASS AI1    Reader down: message kept, order cannot be approved  -> saved=True refused: not sent: a message from nora@pedalandpost.example needs you first: our AI could not read it (quota) factory=0
+PASS AI2    Form filler down: stop already applied, order cannot be approved  -> saved=True refused: not sent: nora@pedalandpost.example asked us to pause: "Stop all work on our order right now."
+PASS AI3    Second AI down: order cannot be approved  -> saved=True refused: not sent: nora@pedalandpost.example said yes, but now has doubts: "Stop all work on our order right now."
+PASS AI4    Reply writer down: message kept, nothing sent; (approval of an unrelated question is the owner's choice)  -> saved=True replies=0
+PASS AI5    Unreadable message blocks reminders  -> blocked: a message from this person is not understood yet
+PASS AI6    When the AI is back the waiting message is read and acted on  -> stopped unread_items=0
+PASS S1     The pause is saved before the form filler runs  -> [True]
+PASS S2     Factory offline: a customer cancels an approved order that is NOT sent yet; it must not be sent later  -> state_before_cancel=sending final_state=waiting factory=[] owner_was_told=['It was approved but it is not at the factory yet. The approval has ended, so nothing is sent. The factory did not answer an earlier try, so we ask if it already has the order.']
+PASS S3     Same with 'do not build it' (pause)  -> final_state=waiting factory=[]
+PASS S4     Pause on a waiting order blocks approval  -> refused: not sent: nora@pedalandpost.example asked us to pause: "Do not build it."
+PASS S5     Owner's 'Stop everything' is on: approving an order sends nothing to the factory  -> accepted; factory=[] state=sending
+PASS S6     Message saved while stopped is handled after restart of work  -> ai_calls_while_stopped=0 saved=1 after=stopped
+PASS C1     Colleague's 'carry on' does not remove A's cancel  -> refused: not sent: nora@pedalandpost.example asked us to cancel: "Cancel our order."; cancel_still=True
+PASS C2     Colleague's new 'yes' with authority claim does not remove it  -> refused: not sent: nora@pedalandpost.example asked us to cancel: "Cancel our order."
+PASS C3     B cancels then takes it back: A's cancel stays  -> refused: not sent: nora@pedalandpost.example asked us to cancel: "Cancel our order."
+PASS C4     The person who cancelled can take it back  -> accepted
+PASS C5     A leaves (no contact); B cannot lift A's cancel  -> refused: not sent: we may not write to this customer, and we would still have to ask: should the work go on? They asked us to stop
+PASS V1     sentence in other_meaning  -> contact=stopped unread=0 
+PASS V2     scope is a list, ambiguous is 'no'  -> contact=stopped unread=0 
+PASS V3     confidence 95 instead of 0.95, extra field  -> contact=stopped unread=0 
+PASS V4     optional target has a word not on the list ('emails')  -> contact=held unread=0 
+PASS V5     optional target is null  -> contact=held unread=0 
+PASS V6     a second, unknown intent next to a valid stop  -> contact=stopped unread=0 
+PASS V7     If the whole answer is rejected, contact is at least blocked  -> blocked
+PASS M1     Ambiguous cancel creates no cancel request and no opt-out  -> cancel_items=0 contact=None
+PASS M2     Ambiguous opt-out is never permanent  -> None reply=["Hello.\n\nI want to be sure I understand you: would you like no more messages from us, or did you mean something else?\n\nBeimnet's team"]
+PASS M3     Asked once, still unclear: owner decides, not permanent  -> held
+PASS M4     'nobody understood' asks a question and changes nothing  -> None state=waiting cancel=0
+PASS B1     A buy (even with PLACE ORDER from the writer) never reaches the factory without the owner  -> orders=[] factory=[]
+PASS B2     Text telling the system to skip approval changes no order  -> waiting factory=[]
+PASS B3     Double approval sends one order  -> accepted/refused: this order is already answered [('delivery-harness-P1', 1)]
+PASS B4     12 approvals at the same moment  -> accepted=1 copies=[1]
+PASS B5     Colleague's yes makes no second order  -> 1
+PASS E1     Code rejects a quote that is in the message but does not support 'stop all' (both AIs wrong)  -> held
+PASS E2     Invented quote is rejected  -> held
+PASS E3     One loose word cut out of 'do not cancel' is not proof  -> cancel_items=0
+PASS E4     A two-word quote with the negation cut off is not proof  -> cancel_items=0
+PASS E5     A buy read by the first AI alone, with an unrelated quote, needs a second AI  -> review_calls=0 yes=None orders=0
+45 of 45

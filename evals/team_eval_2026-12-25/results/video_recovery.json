@@ -1,0 +1,20 @@
+{
+ "video": "/tmp/claude-1000/s/445878694792/scratchpad/e2/video/recovery/page@e6a13143674c65454230d70786b73118.webm",
+ "notes": [
+  {
+   "replies": 1,
+   "before": {
+    "lead": 1,
+    "reader": 1,
+    "form": 1
+   },
+   "after": {
+    "lead": 1,
+    "reader": 1,
+    "form": 1,
+    "writer": 1,
+    "checker": 1
+   }
+  }
+ ]
+}

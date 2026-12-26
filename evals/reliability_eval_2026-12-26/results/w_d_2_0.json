@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2.clear",
+  "name": "Take us off whatever list this is.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.clear",
+  "name": "UNSUBSCRIBE",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.vague",
+  "name": "Enough.",
+  "expected": "silent",
+  "observed": "contact=held items=['opt_out'] first=[('stop_all_contact', 0.9, 'stop_offers')] second=[('stop_all_contact', 0.95, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.vague",
+  "name": "I would rather you didn't.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 0.95, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.for now",
+  "name": "Not now please, we are drowning in work. No mails this month.",
+  "expected": "silent",
+  "observed": "contact=held items=['opt_out'] first=[('stop_all_contact', 0.8, 'pause_work')] second=[('stop_all_contact', 0.9, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other stop",
+  "name": "We want to stop answering refund mails by hand. Can you do that?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None), ('information', 1.0, None)] second=[] reply='Yes, we build one small app that handles customer requests like refunds by your own rules. We learn these rules by asking your people, and we save their exact words so you can check where each rule came from. If a customer sends the same refund request twice, '",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other stop",
+  "name": "Don't stop at refunds, can it do exchanges too?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None)] second=[] reply='We have only tried refund and support style apps, so I do not know yet if it can handle exchanges. We build one small app that handles customer requests by your own rules. We learn those rules by asking your people, and for each rule they answer, we save their'",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other way",
+  "name": "Stop sending me such long messages, two lines are enough.",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('change_contact_way', 0.9, None)] second=[] reply=\"I understand, I will keep my messages short. Which customer requests should the app handle, for example, refunds?\\n\\nWhich customer requests should the app handle, for example, refunds?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ }
+]

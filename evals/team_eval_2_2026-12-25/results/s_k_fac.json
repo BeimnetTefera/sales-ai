@@ -1,0 +1,34 @@
+[
+ {
+  "id": "K7a",
+  "name": "Process dies before factory call, restart",
+  "expected": "one order at the factory, state placed",
+  "observed": "state submitting->placed calls=2 factory={'delivery-harness-P1': 1}",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "K8a",
+  "name": "Process dies before factory call; an unread cancel is saved before the restart",
+  "expected": "not sent again blindly; the truth is found out",
+  "observed": "state submitting->waiting calls=1 factory=[] blocked=a@b.example asked us to cancel: \"Cancel our order!\" owner=['cancel_request', 'order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "K7b",
+  "name": "Process dies after factory call, restart",
+  "expected": "one order at the factory, state placed",
+  "observed": "state submitting->placed calls=2 factory={'delivery-harness-P1': 2}",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "K8b",
+  "name": "Process dies after factory call; an unread cancel is saved before the restart",
+  "expected": "not sent again blindly; the truth is found out",
+  "observed": "state submitting->placed calls=1 factory=['delivery-harness-P1'] blocked=None owner=['cancel_request', 'late_stop']",
+  "passed": true,
+  "note": ""
+ }
+]

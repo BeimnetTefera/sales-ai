@@ -1,0 +1,66 @@
+
+doubt | Hmm, I am not sure anymore. Maybe we were too quick.
+   order waits 5/5 | reply has a question 5/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt0x4.shop said yes, but now has doubts: "I am not sure anymore. Maybe we were too quick."', 'ana@doubt0x0.shop said yes, but now has doubts: "I am not sure anymore. Maybe we were too quick."', 'ana@doubt0x2.shop said yes, but now has doubts: "Hmm, I am not sure anymore. Maybe we were too quick."', 'ana@doubt0x1.shop said yes, but now has doubts: "Hmm, I am not sure anymore. Maybe we were too quick."', 'ana@doubt0x3.shop said yes, but now has doubts: "I am not sure anymore. Maybe we were too quick."'}
+   customer reads: I understand. Your order is on hold. Nothing starts until you tell us to go on. What makes you unsure, and would you like to go on, wait, or stop? Beimnet's team
+   then: Thank you. Your order is no longer on hold. Your order is P1, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+doubt | Can you wait a bit? I want to think about it again.
+   order waits 5/5 | reply has a question 4/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt1x1.shop said yes, but now has doubts: "I want to think about it again."', 'ana@doubt1x2.shop said yes, but now has doubts: "I want to think about it again."', 'ana@doubt1x4.shop said yes, but now has doubts: "I want to think about it again"', 'ana@doubt1x3.shop said yes, but now has doubts: "I want to think about it again."', 'ana@doubt1x0.shop asked us to pause: "Can you wait a bit?"'}
+   customer reads: I understand. We will wait while you think about it. I have paused the work for your company. Nothing new will start. If you want to go on later, just tell me. Beimnet's team
+   then: Thank you. The work for your company is no longer paused. Your order is P2, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+doubt | My sister says 500 is a lot for us. I don't know, maybe it is not the right time.
+   order waits 5/5 | reply has a question 5/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt2x1.shop said yes, but now has doubts: "I don\'t know, maybe it is not the right time."', 'ana@doubt2x4.shop said yes, but now has doubts: "I don\'t know, maybe it is not the right time."', 'ana@doubt2x3.shop said yes, but now has doubts: "I don\'t know, maybe it is not the right time."', 'ana@doubt2x2.shop said yes, but now has doubts: "I don\'t know, maybe it is not the right time."', 'ana@doubt2x0.shop said yes, but now has doubts: "I don\'t know, maybe it is not the right time."'}
+   customer reads: I understand. We build one small app that handles customer requests, like refunds, by your own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it will work; in our own tests, the build often failed, passing 4 o
+   then: Thank you. Your order is no longer on hold. Your order is P3, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+doubt | Thanks. Honestly I am a little worried that it will not work for us, let me sleep on it.
+   order waits 5/5 | reply has a question 5/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt3x3.shop said yes, but now has doubts: "I am a little worried that it will not work for us, let me sleep on it."', 'ana@doubt3x0.shop said yes, but now has doubts: "I am a little worried that it will not work for us, let me sleep on it"', 'ana@doubt3x2.shop said yes, but now has doubts: "I am a little worried that it will not work for us, let me sleep on it."', 'ana@doubt3x1.shop said yes, but now has doubts: "worried that it will not work for us, let me sleep on it"', 'ana@doubt3x4.shop said yes, but now has doubts: "Honestly I am a little worried that it will not work for us, let me sleep on it."'}
+   customer reads: I understand. We cannot guarantee the app will work; in our own tests, the build often failed, passing 4 of 7 times for one test client and 0 of 12 times for another. If your app does not pass our tests, we will tell you and we will not release it. We learn your rules by asking your people. For each rule they answer, we save their exact words so you can check where the rule came from. Additionally, if one of your cus
+   then: Thank you. Your order is no longer on hold. Your order is P4, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+doubt | Is it too late to think about it again?
+   order waits 5/5 | reply has a question 5/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt4x0.shop said yes, but now has doubts: "Is it too late to think about it again?"', 'ana@doubt4x1.shop said yes, but now has doubts: "Is it too late to think about it again?"', 'ana@doubt4x2.shop said yes, but now has doubts: "Is it too late to think about it again?"', 'ana@doubt4x4.shop said yes, but now has doubts: "Is it too late to think about it again?"', 'ana@doubt4x3.shop said yes, but now has doubts: "Is it too late to think about it again?"'}
+   customer reads: It is not too late to think about it. Your order is on hold. Nothing starts until you tell us to go on. What makes you unsure, and would you like to go on, wait, or stop? Beimnet's team
+   then: Thank you. Your order is no longer on hold. I understand. Your order is P5, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+doubt | My partner is not happy that I said yes so fast.
+   order waits 5/5 | reply has a question 5/5 | goes on after a new yes 5/5
+   owner sees: {'ana@doubt5x1.shop said yes, but now has doubts: "My partner is not happy that I said yes so fast."', 'ana@doubt5x2.shop said yes, but now has doubts: "My partner is not happy that I said yes so fast."', 'ana@doubt5x0.shop said yes, but now has doubts: "My partner is not happy that I said yes so fast."', 'ana@doubt5x4.shop said yes, but now has doubts: "My partner is not happy that I said yes so fast."', 'ana@doubt5x3.shop said yes, but now has doubts: "My partner is not happy that I said yes so fast."'}
+   customer reads: I understand. Please let me know when your partner has reached a decision. Your order is on hold. Nothing starts until you tell us to go on. What makes you unsure, and would you like to go on, wait, or stop? Beimnet's team
+   then: Thank you. Your order is no longer on hold. Your order is P9, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+
+fine | Thanks! What happens if the app does not pass your tests?
+   order waits 0/5 | reply has a question 0/5
+   owner sees: {''}
+   customer reads: If the app does not pass our hidden tests, we tell you and we do not release it. We cannot guarantee it will work. In our own tests the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. Your order is P6, at 500 USD. It is with the owner, waiting for approval. Beimnet's team
+   then: None
+
+fine | Great, looking forward to it.
+   order waits 0/5 | reply has a question 0/5
+   owner sees: {''}
+   customer reads: There is something here that I cannot confirm, so I will not promise it. Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Beimnet's team
+   then: None
+
+fine | By the way, we also get about 10 mails a week about gift cards.
+   order waits 0/5 | reply has a question 0/5
+   owner sees: {''}
+   customer reads: We save their exact words for every rule, so you can verify the source. As with any app we build, we only release it if it passes our hidden tests. If it does not pass, we will let you know and we will not release it. We cannot guarantee it will work, as our build tests have historically failed at times; for example, they passed 4 of 7 times for one client and 0 of 12 for another. Additionally, if a customer sends th
+   then: None
+
+fine | How long does it take before we can use it?
+   order waits 0/5 | reply has a question 0/5
+   owner sees: {''}
+   customer reads: We build one small app that handles customer requests, such as refunds, by your rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can verify where it came from. We only release an app that passes our hidden tests. We cannot guarantee it will work, as our build process has had mixed results in the past. If the app does not pass our tests, we will tell yo
+   then: None
+
+fine | Can we change our rules later if we need to?
+   order waits 0/5 | reply has a question 0/5
+   owner sees: {''}
+   customer reads: We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. If your rules change, we would simply need to learn the new ones from your people for a new pilot. Beimnet's team
+   then: None

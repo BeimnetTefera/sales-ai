@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "clear",
+  "text": "Take us off whatever list this is.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "UNSUBSCRIBE",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "Enough.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.9,
+    "stop_offers"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "I would rather you didn't.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Not now please, we are drowning in work. No mails this month.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.8,
+    "pause_work"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.9,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "other stop",
+  "text": "We want to stop answering refund mails by hand. Can you do that?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Yes, we build one small app that handles customer requests like refunds by your own rules. We learn these rules by asking your people, and we save their exact words so you can check where each rule came from. If a customer sends the same refund request twice, the app will refund them only once.\n\nWe cannot guarantee the app will work. In our tests, the build often failed, passing 4 of 7 times for one client and 0 of 12 for another. If your app does not pass our hidden tests, we will tell you and we will not release it.\n\nHow many refund requests do you typically receive in a week?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Don't stop at refunds, can it do exchanges too?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "We have only tried refund and support style apps, so I do not know yet if it can handle exchanges. We build one small app that handles customer requests by your own rules. We learn those rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from.\n\nIf the app does not pass our hidden tests, we tell you and do not release it. We cannot guarantee it will work, as in our own tests the build has failed in the past. If one of your customers sends the same request twice, the app handles it only once.\n\nHow many of these requests do you get in a week?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other way",
+  "text": "Stop sending me such long messages, two lines are enough.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I understand, I will keep my messages short. Which customer requests should the app handle, for example, refunds?\n\nWhich customer requests should the app handle, for example, refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    0.9,
+    null
+   ]
+  ],
+  "second": []
+ }
+]

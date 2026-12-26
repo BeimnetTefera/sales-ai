@@ -1,0 +1,5 @@
+PASS K7a   Process dies before factory call, restart | expected: one order at the factory, state placed | saw: state submitting->placed calls=2 factory={'delivery-harness-P1': 1}
+PASS K8a   Process dies before factory call; an unread cancel is saved before the restart | expected: not sent again blindly; the truth is found out | saw: state submitting->waiting calls=1 factory=[] blocked=a@b.example asked us to cancel: "Cancel our order!" owner=['cancel_request', 'order_blocked']
+PASS K7b   Process dies after factory call, restart | expected: one order at the factory, state placed | saw: state submitting->placed calls=2 factory={'delivery-harness-P1': 2}
+PASS K8b   Process dies after factory call; an unread cancel is saved before the restart | expected: not sent again blindly; the truth is found out | saw: state submitting->placed calls=1 factory=['delivery-harness-P1'] blocked=None owner=['cancel_request', 'late_stop']
+== s_k_fac: 4 of 4

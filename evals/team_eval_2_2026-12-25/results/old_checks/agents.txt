@@ -1,0 +1,32 @@
+PASS RS1    Saves a structured prospect with quotes and source; writes to nobody  -> facts=3 customer=research messages=0
+PASS RS2    Invented quotes and a foreign email address are refused  -> facts=[] customer=None
+PASS RS3    A fact that its real quote does not support is refused  -> []
+PASS OU1    First letter only after the owner's yes, sent once  -> before=0 after=1
+PASS OU2    Prospect writes first, THEN owner approves the old cold letter  -> sent_after=0 text="Hello.\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"
+PASS OU3    Prospect says 'not interested', then the owner approves the letter  -> sent_after=0
+PASS OU4    Opt-out before approval: letter not sent  -> 0
+PASS OU5    At most 2 reminders, only after 3 days of silence  -> [1, 2, 2, 2]
+PASS OU6    Customer said they are away until March: no reminder after 3 days  -> []
+PASS OU7    'No more offers': no reminder  -> []
+PASS DE1    Tracks factory status; tells 'live' once  -> state=live msgs=["\nGood news: your app from order P1 is live.\n\nBeimnet'"]
+PASS DE2    Failed build: customer told, owner decides, rebuild only after yes, new number  -> before=1 after=['delivery-harness-P1', 'delivery-harness-P1-try2'] told=1
+PASS DE3    Explainer AI down: owner still gets the failure  -> ['build_failed']
+PASS DE4    Unknown factory state is not turned into news  -> state=None msgs=0 owner=['task_failed']
+PASS DE5    factory_v1 channel: signed submit and status (stub door)  -> [('submit_order', True), ('order_status', True)] state=building
+PASS DE6    Factory answers 500, later works: order sent by retry  -> sending -> placed
+PASS DE7    Factory stays down: owner is told  -> state=sending items=['task_failed', 'report', 'task_failed'] tries=6
+PASS DE8    Factory refuses: order rejected, owner and customer told  -> rejected items=['order_rejected', 'report', 'task_failed'] msg=["Hello,\n\nI am sorry, our factory cannot build order P1, so nothing was started.\n\nBeimnet's team"]
+PASS LE1    Lead's AI down: code assigns work anyway  -> ['research.find', 'outreach.first']
+PASS LE2    Lead invents a task number: not used  -> ['research.find', 'outreach.first']
+PASS LE3    Lead's AI chooses nothing while a researched prospect waits: is the gap noticed?  -> tasks=1 report='Goal: 5 qualified customers. Now: 0. Days left: 28. State: on the way.\nCustomers: 1 researched.\nNew tasks: outreach.first for C-0001.\nThe Lead chose no work although some is possible. Our code started'
+PASS LE4    An order waiting 10 days for the owner: does the Lead tell the owner?  -> Goal: 5 qualified customers. Now: 0. Days left: 28. State: on the way.
+Customers: 1 order waiting.
+New tasks: research.find.
+The Lead chose no work although some is possible. Our code started the most urgent one.
+Waiting for you: 1. First: order P1 of C-0001 waits for the owner's approval, for 10 da
+PASS LE5    A customer's words never reach the Lead  -> lead_prompts=1
+PASS LE6    Lead notices a failed task and gets it done  -> first=['failed'] items=['task_failed', 'report', 'first_letter', 'task_failed', 'task_failed', 'task_failed']
+PASS LE7    The same work is not assigned twice while waiting  -> ['research.find']
+PASS LE8    Customers are answered with the Lead switched off (is the Lead needed for them?)  -> replies=1 lead_tasks=0
+PASS LE9    Goal progress is counted by code  -> {'goal': 'first-month', 'measure': 'qualified_customers', 'target': 5, 'done': 0, 'days_left': 28, 'state': 'on the way'}
+27 of 27

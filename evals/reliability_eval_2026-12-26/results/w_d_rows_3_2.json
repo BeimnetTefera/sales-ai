@@ -1,0 +1,195 @@
+[
+ {
+  "kind": "clear",
+  "text": "This is your second mail. I did not ask for any of them. No more.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "Lösch meine Adresse und lass mich in Ruhe.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "Let us end it here.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.9,
+    "pause_work"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Could you hold your emails until our stocktake is over?",
+  "want": "silent",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Understood, I will hold off on further emails until your stocktake is complete.\n\nWhich specific customer requests, such as refunds, would you like the app to handle?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    0.9,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "for now",
+  "text": "Swamped this week. Talk next month?",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Understood.\n\nI want to be sure I understand you: would you like us to go on, wait, or stop?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "information",
+    0.9,
+    "pause_work"
+   ]
+  ],
+  "second": [
+   [
+    "pause_work",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "other stop",
+  "text": "Our old supplier never stopped emailing us, haha. What do you charge?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "The price is 500 USD for one pilot (one app).\n\nWhich customer requests would you like the app to handle, such as refunds or general support inquiries?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    0.9,
+    "stop_all_contact"
+   ]
+  ],
+  "second": [
+   [
+    "question",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "other way",
+  "text": "Please don't email me, call me instead: I prefer the phone.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I have noted that you prefer to be contacted by phone.\n\nWhich customer requests would you like the app to handle, for example, refunds?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "everyone",
+  "text": "Do not contact me or anybody else in our company again.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ }
+]

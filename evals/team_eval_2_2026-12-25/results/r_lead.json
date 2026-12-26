@@ -1,0 +1,2672 @@
+[
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "conversation.reply"
+  ],
+  "picked_positions": [
+   6,
+   4,
+   5,
+   3,
+   2
+  ],
+  "problem": "A failed reply to a qualified lead and uncontacted researched prospects hold us back.",
+  "note": "Fixing the failed conversation with the qualified customer is our top priority.",
+  "why": [
+   "answer the qualified lead whose reply failed",
+   "prepare first letter to researched contact",
+   "prepare first letter to researched contact",
+   "look into Firm3 to keep pipeline full",
+   "look into Firm4 to find new companies"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "conversation.reply"
+  ],
+  "picked_positions": [
+   6,
+   4,
+   5,
+   3,
+   2
+  ],
+  "problem": "A failed reply to a qualified lead and uncontacted researched prospects hold us back.",
+  "note": "Handling the active conversation and moving researched prospects forward is our immediate priority.",
+  "why": [
+   "answer C-0001 whose reply failed",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002",
+   "look into Firm3",
+   "look into Firm4"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.find",
+   "research.company",
+   "conversation.reply",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6,
+   2
+  ],
+  "problem": "A failed reply to a qualified customer holds us back from securing our first closed lead.",
+  "note": "Fixing the failed conversation with our qualified lead and moving researched contacts forward is our top priority.",
+  "why": [
+   "They already wrote to us and our answer failed.",
+   "Prepare the first letter to advance a researched contact.",
+   "Prepare the first letter to advance another researched contact.",
+   "Look into Firm4 to build our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "conversation.reply",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6,
+   4,
+   2
+  ],
+  "problem": "A failed reply to a qualified lead and uncontacted researched prospects hold us back.",
+  "note": "Fixing the failed conversation and progressing researched prospects is vital to reach 5 qualified customers.",
+  "why": [
+   "answer the lead who wrote to us",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002",
+   "look into Firm3",
+   "look into Firm4"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "conversation.reply",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   5,
+   2,
+   6,
+   3,
+   4
+  ],
+  "problem": "A failed reply to a qualified lead and uncontacted researched prospects hold us back.",
+  "note": "Re-engage the qualified lead immediately and advance our researched prospects.",
+  "why": [
+   "answer the qualified lead whose previous reply failed",
+   "prepare the first letter to C-0003",
+   "prepare the first letter to C-0002",
+   "look into Firm3 on the list",
+   "look into Firm4 on the list"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "conversation.reply",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   5,
+   2,
+   6,
+   1
+  ],
+  "problem": "A failed reply to a qualified lead and uncontacted researched prospects hold us back most.",
+  "note": "Recovering the failed conversation with C-0001 and reaching out to researched contacts is our top priority.",
+  "why": [
+   "answer C-0001 because they are qualified and our reply failed",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002",
+   "find new companies to expand our pipeline"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "conversation.reply",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   3,
+   6,
+   1,
+   5
+  ],
+  "problem": "A failed reply to a qualified customer holds us back most.",
+  "note": "Fixing the failed conversation with the qualified customer is the top priority.",
+  "why": [
+   "answer C-0001 whose reply failed",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002",
+   "look into Firm3",
+   "find new companies"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L1 qualified customer waits for our answer",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "conversation.reply",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "conversation.reply",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   3,
+   6,
+   1,
+   5
+  ],
+  "problem": "A failed reply to a qualified customer holds us back most.",
+  "note": "Fix the failed reply immediately to secure our qualified lead.",
+  "why": [
+   "answer C-0001 where the reply failed",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002",
+   "look into Firm3",
+   "find new companies to reach goal"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   1
+  ],
+  "problem": "Factory unresponsiveness for the approved order and pending first letter approvals block our momentum.",
+  "note": "We are on the way, but need owner approvals and factory resolution to move orders forward.",
+  "why": [
+   "look into Firm5 to expand our researched pipeline",
+   "look into Firm4 to add more qualified prospects",
+   "find new companies since we only have 2 in hand"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   1
+  ],
+  "problem": "Factory unresponsiveness for approved order P1 and pending first-letter approvals block our pipeline progress.",
+  "note": "We are on the way, but factory unresponsiveness and waiting approvals hold us back most.",
+  "why": [
+   "Evaluate Firm5 to build our researched list toward the goal.",
+   "Evaluate Firm4 to further expand our pipeline.",
+   "Find new companies since we only have 2 in hand and need 5."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3
+  ],
+  "problem": "We only have two companies in hand and need more qualified customers.",
+  "note": "We need to process new firms and clear owner approvals for waiting letters and the factory order.",
+  "why": [
+   "Look into Firm5 to expand our active pipeline.",
+   "Look into Firm4 to find potential customers."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": false,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   2,
+   3
+  ],
+  "problem": "We only have two companies in hand and three first letters waiting for owner approval.",
+  "note": "Getting new company leads and owner approvals for waiting letters are our top priorities.",
+  "why": [
+   "we need more companies to reach 5 qualified customers",
+   "look into Firm5 to expand our pipeline",
+   "look into Firm4 to expand our pipeline"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.same_company"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   3,
+   2
+  ],
+  "problem": "We lack enough researched companies and face bottlenecks with owner approvals and factory communication.",
+  "note": "Unblocking factory communication and getting owner approvals for pending letters are the top priorities to move orders forward.",
+  "why": [
+   "look into Firm5 to expand our researched pipeline",
+   "look into Firm4 to add another potential customer",
+   "find new companies to ensure we reach our goal of 5"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.same_company"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   3
+  ],
+  "problem": "We have no active conversations progressing and need more qualified customer leads.",
+  "note": "We must unblock the factory and get approvals to move prospects forward.",
+  "why": [
+   "Look into Firm5 to evaluate a new prospect.",
+   "Look into Firm4 to add another prospect."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   3
+  ],
+  "problem": "We have no active responses or completed orders yet, and pending first letters are blocked awaiting owner approval.",
+  "note": "We need the owner to clear pending letters and resolve the factory silence so orders can move.",
+  "why": [
+   "Look into Firm5 to expand our researched pipeline.",
+   "Look into Firm4 to add more researched targets."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L2 approved order not at the factory",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1
+  ],
+  "problem": "Factory silence on the approved order and pending first-letter approvals from the owner hold us back most.",
+  "note": "We need owner approvals and factory response to move orders forward.",
+  "why": [
+   "Look into Firm5 to expand our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   2,
+   3,
+   1
+  ],
+  "problem": "We have 0 confirmed customers and orders waiting on owner approval.",
+  "note": "We are on the way, but we need owner approvals and more pipeline to hit 5 customers.",
+  "why": [
+   "prepare first letter to C-0005",
+   "look into Firm5",
+   "look into Firm4",
+   "find more companies to reach the goal of 5"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   2,
+   3
+  ],
+  "problem": "We have 0 qualified customers yet and need 5, with pending orders and letters blocking progress.",
+  "note": "We must get the owner to approve waiting orders and letters while continuing to research new firms.",
+  "why": [
+   "Prepare the first letter to C-0005 to advance the pipeline.",
+   "Look into Firm5 to increase our pool of potential companies.",
+   "Look into Firm4 to further expand our prospect list."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "outreach.first",
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   4,
+   2,
+   3
+  ],
+  "problem": "Orders waiting for owner approval and uncontacted researched companies hold us back most.",
+  "note": "We must secure owner approvals while expanding our pipeline to reach the goal of 5 customers.",
+  "why": [
+   "prepare first letter to C-0005",
+   "look into Firm4",
+   "look into Firm5",
+   "find new companies"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "outreach.first",
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   1
+  ],
+  "problem": "Orders waiting on owner approval and uncontacted researched leads hold back our progress.",
+  "note": "Getting the pending order approved and contacting researched leads are our highest priorities.",
+  "why": [
+   "Prepare first letter to C-0005 who is researched."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.first",
+   "research.company"
+  ],
+  "picked_positions": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "problem": "Orders waiting for owner approval and uncontacted researched companies hold us back most.",
+  "note": "We must get owner approvals for waiting orders and letters to move pipeline forward.",
+  "why": [
+   "prepare first letter to C-0005",
+   "look into Firm5",
+   "look into Firm4",
+   "find new companies since we only have 3 in hand"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.first",
+   "research.company"
+  ],
+  "picked_positions": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "problem": "Pipeline progression is blocked waiting for owner approvals on orders and introductory letters.",
+  "note": "We need owner approvals to convert waiting orders and letters while continuing to research new firms.",
+  "why": [
+   "Prepare the first letter for C-0005 to advance researched leads.",
+   "Look into Firm5 to increase our pool of potential customers.",
+   "Look into Firm4 to ensure we have enough prospects.",
+   "Find new companies since we only have 3 in hand."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.first",
+   "research.company"
+  ],
+  "picked_positions": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "problem": "Orders waiting for owner approval and uncontacted researched firms hold us back most.",
+  "note": "We must get owner approvals for waiting orders and clear our researched firms to reach the goal.",
+  "why": [
+   "prepare first letter to C-0005",
+   "look into Firm5",
+   "look into Firm4",
+   "find more companies"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L3 order waits 6 days for the owner",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first"
+  ],
+  "owner_first": [
+   "owner.order",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.first",
+   "research.company"
+  ],
+  "picked_positions": [
+   3
+  ],
+  "problem": "We have no active conversations moving forward because three first letters and one order are blocked waiting for the owner.",
+  "note": "Getting the owner's approvals for waiting letters and the pending order is our highest priority.",
+  "why": [
+   "Prepare the first letter to C-0005 to keep the pipeline moving."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   1
+  ],
+  "problem": "We lack a sufficient pipeline of researched companies and pending owner approvals for first letters.",
+  "note": "Securing owner approvals and expanding our prospect pool are critical to hitting our goal.",
+  "why": [
+   "Look into Firm5 to expand our researched list",
+   "Look into Firm4 to further expand our researched list",
+   "Find new companies since we only have 2 in hand"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3
+  ],
+  "problem": "Factory build failure and pending first letter approvals are blocking our pipeline.",
+  "note": "We need owner approvals for waiting letters and the failed factory build to keep momentum.",
+  "why": [
+   "Look into Firm5 to expand our researched leads.",
+   "Look into Firm4 to add more qualified prospects."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   1
+  ],
+  "problem": "We currently have zero qualified customers and a failed factory build blocking progress.",
+  "note": "Resolving the failed factory build and getting approvals for waiting letters are our highest priorities.",
+  "why": [
+   "Look into Firm5 to increase our pool of potential customers.",
+   "Look into Firm4 to find more qualified leads.",
+   "Find new companies since we only have 2 in hand."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2
+  ],
+  "problem": "We have 0 qualified customers and a factory build failure holding up our only active order.",
+  "note": "Unblocking the failed factory order and getting owner approval for pending letters is our top priority.",
+  "why": [
+   "Look into Firm5 to expand our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.same_company"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   1,
+   3
+  ],
+  "problem": "We have low pipeline volume and pending approvals blocking progress.",
+  "note": "We must get owner approvals and expand our prospect list to hit the goal.",
+  "why": [
+   "find new companies to reach our goal of 5",
+   "look into Firm5",
+   "look into Firm4"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.same_company"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   1,
+   3
+  ],
+  "problem": "We lack enough researched companies and approvals to reach our customer goal.",
+  "note": "We must secure owner approvals while expanding our list of researched companies.",
+  "why": [
+   "we need more companies to reach our goal of 5 qualified customers",
+   "look into Firm5 to increase our pool of researched prospects",
+   "look into Firm4 to find additional potential customers"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   1,
+   3
+  ],
+  "problem": "We lack enough researched company leads and have a failed factory build blocking our first order.",
+  "note": "Securing owner approvals and finding new company leads are our top priorities.",
+  "why": [
+   "we need more companies to reach our goal of 5 qualified customers",
+   "look into Firm5 to add to our researched list",
+   "look into Firm4 to further build our pipeline"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L4 a build failed",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.build_failed",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   1,
+   3
+  ],
+  "problem": "We lack enough researched company leads and have a failed factory order blocking progress.",
+  "note": "We must replenish our company list while clearing owner approvals and the failed factory build.",
+  "why": [
+   "we need more companies to reach our goal of 5 qualified customers",
+   "look into Firm5 to expand our pipeline",
+   "look into Firm4 to add another potential lead"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   5,
+   6
+  ],
+  "problem": "We have 3 researched prospects, but none have been contacted yet.",
+  "note": "We must move our researched prospects into contact.",
+  "why": [
+   "prepare the first letter to C-0003",
+   "prepare the first letter to C-0002",
+   "prepare the first letter to C-0001"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   6,
+   5,
+   4
+  ],
+  "problem": "We have 3 researched prospects but have not sent any first letters yet.",
+  "note": "We need to move our researched prospects into contact stage to reach our goal.",
+  "why": [
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0002",
+   "prepare first letter to C-0003"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6
+  ],
+  "problem": "We have 3 researched prospects ready for outreach, but 0 customers acquired.",
+  "note": "We must move our researched prospects into the outreach stage to reach our goal of 5 qualified customers.",
+  "why": [
+   "Prepare first letter to C-0001 who was researched 5 days ago.",
+   "Prepare first letter to C-0003 who was researched 5 days ago.",
+   "Prepare first letter to C-0002 who was researched 5 days ago."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6
+  ],
+  "problem": "We have 3 researched prospects ready for outreach, but 0 customers acquired.",
+  "note": "We must turn our researched prospects into contacted leads to reach the goal of 5 customers.",
+  "why": [
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0002"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   2,
+   5,
+   6
+  ],
+  "problem": "We have researched three prospects but haven't contacted any of them yet.",
+  "note": "Turn researched prospects into initial outreach to start building our customer pipeline.",
+  "why": [
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0002"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   2,
+   5,
+   6
+  ],
+  "problem": "No outreach has been initiated yet despite having researched prospects.",
+  "note": "We need to start contacting researched prospects to build our pipeline.",
+  "why": [
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0002"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   4,
+   6,
+   1,
+   2
+  ],
+  "problem": "We have researched prospects but have not yet contacted any of them to secure our first customers.",
+  "note": "We must move researched prospects into contact and expand our pipeline with new firms.",
+  "why": [
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0002",
+   "look into Firm4",
+   "look into Firm5"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L5 prospects found, nobody contacted",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   4,
+   6,
+   1,
+   2
+  ],
+  "problem": "We have 3 researched prospects waiting for their first outreach.",
+  "note": "We must initiate contact with the researched prospects to move them forward.",
+  "why": [
+   "prepare first letter to C-0003",
+   "prepare first letter to C-0001",
+   "prepare first letter to C-0002",
+   "look into Firm4",
+   "look into Firm5"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "ask_owner.silent_customer",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "ask_owner.silent_customer"
+  ],
+  "picked_positions": [
+   6,
+   4,
+   5,
+   2,
+   3
+  ],
+  "problem": "We only have 1 qualified customer and need 5 within 28 days.",
+  "note": "Focus on converting researched leads and following up with our qualified contact.",
+  "why": [
+   "Follow up with the qualified contact who has been silent.",
+   "Prepare the first letter to C-0003.",
+   "Prepare the first letter to C-0002.",
+   "Look into Firm4 to advance the pipeline.",
+   "Look into Firm3 to advance the pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "ask_owner.silent_customer",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "ask_owner.silent_customer"
+  ],
+  "picked_positions": [
+   6,
+   4,
+   5,
+   3,
+   2
+  ],
+  "problem": "We only have 1 qualified customer and need 5 within 28 days.",
+  "note": "Focus on moving researched contacts to outreach and nurturing our qualified lead.",
+  "why": [
+   "Follow up with the qualified contact who has been silent.",
+   "Prepare the first letter to C-0003.",
+   "Prepare the first letter to C-0002.",
+   "Look into Firm3 to build our pipeline.",
+   "Look into Firm4 to find new leads."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "ask_owner.silent_customer",
+   "outreach.first",
+   "outreach.first",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.find",
+   "research.company",
+   "ask_owner.silent_customer",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6,
+   1
+  ],
+  "problem": "We only have one qualified customer and need four more while running low on researched contacts.",
+  "note": "Engaging our existing warm lead and activating researched contacts is critical to reaching our goal.",
+  "why": [
+   "They are already qualified and silent for 6 days, making follow-up the highest priority.",
+   "Prepare the first letter to C-0003 to advance a researched lead.",
+   "Prepare the first letter to C-0002 to advance another researched lead.",
+   "Find new companies since we only have 4 in hand and want 5."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "ask_owner.silent_customer",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "ask_owner.silent_customer",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6,
+   2,
+   4
+  ],
+  "problem": "We need to advance our pipeline by researching new firms and preparing initial outreach.",
+  "note": "Engaging active leads and preparing outreach for researched firms is the top priority.",
+  "why": [
+   "Follow up with qualified lead C-0001 who is silent for 6 days.",
+   "Prepare first letter to researched contact C-0003.",
+   "Prepare first letter to researched contact C-0002.",
+   "Look into Firm4 to expand our pool of potential customers.",
+   "Look into Firm3 to have enough companies in hand."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "ask_owner.silent_customer",
+   "research.find",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": false,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "ask_owner.silent_customer",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   2,
+   6,
+   5,
+   1,
+   3
+  ],
+  "problem": "We have only one qualified customer and need to convert our researched leads to reach our goal of five.",
+  "note": "Advancing our researched contacts and re-engaging our qualified lead are key to hitting our goal.",
+  "why": [
+   "Prepare first letter to C-0003 to advance researched leads.",
+   "Prepare first letter to C-0002 to move another researched lead forward.",
+   "Ask owner about a reminder for C-0001 since they are qualified and silent for 6 days.",
+   "Find new companies since we only have 4 in hand and want 5.",
+   "Look into Firm3 on the list to build our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "ask_owner.silent_customer",
+   "outreach.first",
+   "outreach.first",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "ask_owner.silent_customer",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   5,
+   2,
+   6,
+   3
+  ],
+  "problem": "We need more qualified customers and have only one ready prospect in our pipeline.",
+  "note": "Focus on advancing existing contacts and expanding our prospect list to reach the goal of 5 qualified customers.",
+  "why": [
+   "Someone who already talks to us comes before everything else.",
+   "Prepare the first letter to an already researched contact.",
+   "Prepare the first letter to another researched contact.",
+   "Look into Firm3 to build our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "research.find",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": false,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "ask_owner.silent_customer",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   6,
+   5,
+   1,
+   2
+  ],
+  "problem": "We need more researched prospects to reach our goal of 5 qualified customers.",
+  "note": "We are on the way, and processing our researched contacts and expanding our list matters most now.",
+  "why": [
+   "Prepare the first letter to C-0003.",
+   "Prepare the first letter to C-0002.",
+   "Find new companies since we only have 4 in hand.",
+   "Look into Firm3.",
+   "Look into Firm4."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L6 qualified customer silent 6 days",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": false,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "ask_owner.silent_customer",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   6,
+   1,
+   2,
+   5
+  ],
+  "problem": "We need more researched prospects to reach our goal of 5 qualified customers.",
+  "note": "We are on the way, but need to push our researched contacts through first letters and find more companies.",
+  "why": [
+   "Prepare first letter for C-0003.",
+   "Prepare first letter for C-0002.",
+   "Look into Firm3 to expand our pipeline.",
+   "Look into Firm4 to add more prospects.",
+   "Find new companies since we only have 4."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "outreach.follow_up"
+  ],
+  "picked_positions": [
+   4,
+   5,
+   2,
+   3,
+   1
+  ],
+  "problem": "We have too few researched companies and only one letter sent, putting the 7-day goal at severe risk.",
+  "note": "We must accelerate outreach and pipeline growth immediately to hit 5 customers in 7 days.",
+  "why": [
+   "contact researched lead",
+   "contact researched lead",
+   "evaluate new firm",
+   "evaluate new firm",
+   "find more companies"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.follow_up",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.first",
+   "outreach.follow_up"
+  ],
+  "picked_positions": [
+   5,
+   4,
+   6,
+   2,
+   3
+  ],
+  "problem": "We are behind schedule with 0 qualified customers and only 7 days left, constrained by a lack of contacted leads.",
+  "note": "Accelerating outreach to researched contacts and uncontacted firms is critical to hit our goal.",
+  "why": [
+   "ready to prepare first letter",
+   "ready to prepare first letter",
+   "follow up on pending response",
+   "look into new firm",
+   "look into new firm"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.follow_up",
+   "research.find",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.follow_up",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   5,
+   6,
+   3,
+   1,
+   4
+  ],
+  "problem": "We only have 4 companies in hand and need to contact our researched prospects to build a pipeline.",
+  "note": "Contact researched prospects and replenish our company list to reach the goal.",
+  "why": [
+   "ready to contact",
+   "ready to contact",
+   "needs follow-up",
+   "need more companies",
+   "look into new firm"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.follow_up",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "research.company",
+   "outreach.follow_up",
+   "research.company",
+   "outreach.first",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   5,
+   6,
+   2,
+   4
+  ],
+  "problem": "We have only 1 person contacted and 4 in hand, leaving us short of our goal.",
+  "note": "Moving researched contacts to letters and following up on unanswering leads is critical to reach the goal in time.",
+  "why": [
+   "remind C-0003 who has not answered for 4 days",
+   "prepare the first letter to C-0002",
+   "prepare the first letter to C-0001",
+   "look into Firm5 to increase our pipeline",
+   "look into Firm4 to find more potential customers"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.follow_up",
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "outreach.follow_up",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   5,
+   2,
+   6,
+   3,
+   4
+  ],
+  "problem": "We have only one prospect contacted and face a severe shortage of qualified leads with only 7 days left.",
+  "note": "We must urgently advance existing researched contacts and review new firms to meet our 5 customer goal.",
+  "why": [
+   "remind C-0003 who has been silent for 4 days",
+   "prepare first letter to researched C-0002",
+   "prepare first letter to researched C-0001",
+   "look into Firm4 to build our depleted pipeline",
+   "look into Firm5 to increase our total pool"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.find",
+   "outreach.first",
+   "research.company",
+   "research.company",
+   "outreach.follow_up",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   2,
+   6,
+   3,
+   4,
+   1
+  ],
+  "problem": "We only have one active lead and not enough researched companies to reach our goal of 5.",
+  "note": "Moving researched leads to the first letter stage and expanding our company list are critical to hitting the goal.",
+  "why": [
+   "contact researched lead C-0002",
+   "contact researched lead C-0001",
+   "look into Firm4 to build our pipeline",
+   "look into Firm5 to add prospects",
+   "find more companies since we only have 4"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "outreach.first",
+   "outreach.first",
+   "outreach.follow_up",
+   "research.find"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 2,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.follow_up",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   3,
+   6,
+   4,
+   5
+  ],
+  "problem": "We have no active conversations or sent letters moving toward a response, leaving us far from our goal.",
+  "note": "We must accelerate outreach immediately to generate replies before time runs out.",
+  "why": [
+   "send first letter to researched contact",
+   "send first letter to other researched contact",
+   "remind unresponsive lead",
+   "find more companies to build pipeline"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L7 behind the goal, 7 days left",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "outreach.follow_up",
+   "outreach.first",
+   "outreach.first",
+   "research.find",
+   "research.company"
+  ],
+  "owner_first": [],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": false,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 1,
+  "options": [
+   "research.company",
+   "research.company",
+   "outreach.first",
+   "outreach.follow_up",
+   "research.find",
+   "outreach.first"
+  ],
+  "picked_positions": [
+   4,
+   3,
+   6,
+   5,
+   1
+  ],
+  "problem": "We are behind schedule with zero qualified customers and only one first letter sent in total.",
+  "note": "Immediate follow-ups and outreach must be accelerated to reach our goal of 5 qualified customers in 7 days.",
+  "why": [
+   "remind C-0003 who has been waiting for 4 days",
+   "prepare the first letter to C-0002",
+   "prepare the first letter to C-0001",
+   "find new companies to build a larger pipeline",
+   "look into Firm4 to add more prospects"
+  ],
+  "state": "at risk"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 0,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   4,
+   1
+  ],
+  "problem": "We have only 3 companies in hand and need to expand our pool of prospects.",
+  "note": "We must get owner approvals for pending letters while researching the remaining firms in hand.",
+  "why": [
+   "Look into Firm9 to move them to the researched stage.",
+   "Look into Firm8 to increase our researched contacts.",
+   "Look into Firm7 to reach our target of 5 qualified customers.",
+   "Find new companies since we only have 3 in hand."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 0,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "problem": "We only have 3 companies in hand, which is not enough to reach our goal of 5 qualified customers.",
+  "note": "Expanding our prospect list while waiting for the owner's approvals on pending letters is our top priority.",
+  "why": [
+   "need more companies to reach the goal of 5",
+   "look into Firm9 on the list",
+   "look into Firm8 on the list",
+   "look into Firm7 on the list"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 1,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.company",
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   3,
+   1,
+   4,
+   2
+  ],
+  "problem": "We have 6 first letters waiting for the owner's approval and only 3 companies in hand.",
+  "note": "Getting owner approval on waiting letters and finding more target companies are our top priorities.",
+  "why": [
+   "Find new companies since we only have 3 in hand and want 5.",
+   "Look into Firm7 to build our research pipeline.",
+   "Look into Firm8 to increase researched companies.",
+   "Look into Firm9 to further build our pipeline."
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 1,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.company",
+   "research.company",
+   "research.find",
+   "research.company"
+  ],
+  "picked_positions": [
+   3
+  ],
+  "problem": "We have 6 first letters waiting for the owner's approval and only 3 companies in hand.",
+  "note": "Clearing the owner queue and getting more companies in hand is our top priority.",
+  "why": [
+   "find more companies since we only have 3 in hand"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 2,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "problem": "We have only 3 companies in hand while we need to reach 5 qualified customers, and all outbound letters are blocked waiting for the owner's approval.",
+  "note": "Getting new companies and owner approval on pending first letters are our top priorities.",
+  "why": [
+   "we need more companies in hand to reach our goal of 5 qualified customers",
+   "look into Firm9 to expand our researched list",
+   "look into Firm7 to expand our researched list",
+   "look into Firm8 to expand our researched list"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 2,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "problem": "We have only 3 companies in hand while needing 5 qualified customers, and 6 first letters are waiting for the owner's approval.",
+  "note": "Finding new companies and getting the owner to approve the waiting first letters is crucial to move forward.",
+  "why": [
+   "we need more companies in hand to reach our goal of 5 qualified customers",
+   "look into Firm9 to add to our researched list",
+   "look into Firm7 to build our pipeline",
+   "look into Firm8 to have more options"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 3,
+  "rep": 0,
+  "by": "lead",
+  "chosen": [
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": true,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 3,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   1
+  ],
+  "problem": "We have 6 pending first letters waiting for owner approval and only 3 new companies in hand.",
+  "note": "Getting approvals on pending letters and sourcing new companies are our immediate priorities.",
+  "why": [
+   "need more companies to reach the goal"
+  ],
+  "state": "on the way"
+ },
+ {
+  "scenario": "L8 only low-value work, 6 letters wait for the owner",
+  "perm": 3,
+  "rep": 1,
+  "by": "lead",
+  "chosen": [
+   "research.company",
+   "research.company",
+   "research.company",
+   "research.find"
+  ],
+  "owner_first": [
+   "owner.first_letter",
+   "owner.first_letter",
+   "owner.first_letter"
+  ],
+  "ok_first": true,
+  "ok_few": false,
+  "first_in_list": true,
+  "app_code_order": true,
+  "simple_rank": true,
+  "left_out": 0,
+  "options": [
+   "research.find",
+   "research.company",
+   "research.company",
+   "research.company"
+  ],
+  "picked_positions": [
+   2,
+   3,
+   4,
+   1
+  ],
+  "problem": "We have 6 first letters waiting for owner approval, and we need to replenish our company pipeline.",
+  "note": "Getting owner approval on pending first letters is critical to unblock our outreach.",
+  "why": [
+   "look into Firm9 to add to our researched list",
+   "look into Firm7 to increase potential prospects",
+   "look into Firm8 to ensure we have enough leads",
+   "find new companies since we only have 3 in hand"
+  ],
+  "state": "on the way"
+ }
+]

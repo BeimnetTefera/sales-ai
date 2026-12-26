@@ -1,0 +1,4 @@
+PASS P1     A new process remembers facts, chat, order and ID; no other customer's facts  -> {'told_in_prompt': True, 'history': 4, 'orders': [['P1', 'waiting']], 'id': 'C-0001', 'other_in_prompt': False}
+PASS P2     History keeps the order's life and cannot be deleted  -> ['order waiting', 'order approved', 'order placed'] delete=refused
+PASS P3     History records that a customer wrote and that we replied  -> kinds=['customer message received', 'customer reply sent', 'intent classified', 'letter sent', 'order approved', 'order placed', 'order waiting', 'records brought up to date', 'task done']
+PASS P4     The project's own old JSON records come into the database  -> customers=4 msgs 60->60 orders 3->3 closed 0->0

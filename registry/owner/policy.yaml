@@ -1,0 +1,29 @@
+# What each action needs before it runs. Only the owner changes this file.
+# go = the agent does it. tell = it does it and the owner sees it. owner = it waits for the owner's yes. never = no agent, no customer and no Lead can do it.
+actions:
+  give_task: go
+  report: go
+  read_company: go
+  save_prospect: go
+  write_reply: go
+  pass_order_to_owner: go
+  first_letter: owner
+  follow_up: tell
+  send_order: owner
+  check_order: go
+  tell_order_news: tell
+  build_again: owner
+  give_discount: never      # a customer's price question goes to the owner page
+  lift_no_contact: never    # only the button on the owner page
+numbers:
+  workers: 4                  # tasks at the same time, for all customers together
+  heartbeat_seconds: 10
+  factory_check_seconds: 60
+  follow_up_after_days: 3
+  max_follow_ups: 2
+  first_letters_per_day: 10
+  first_letter_valid_days: 14 # an approved first letter that is older than this is not sent
+  lead_every_hours: 24        # the Lead also wakes up for important events
+  prospects_in_hand: 5        # Research looks for more when fewer than this many wait
+  lead_tasks_per_run: 5
+team_works_alone: true        # false: the Lead, Research and Outreach do nothing by themselves. Customers and orders still work

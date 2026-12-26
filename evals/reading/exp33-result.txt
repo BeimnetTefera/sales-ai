@@ -1,0 +1,77 @@
+reviewer failed: sara0 Expecting ',' delimiter: line 27 column 6 (char 737)
+reviewer failed: sara1 'NoneType' object has no attribute 'group'
+reviewer failed: sara2 Expecting ',' delimiter: line 27 column 6 (char 728)
+reviewer failed: sara3 Expecting ',' delimiter: line 27 column 6 (char 714)
+reviewer failed: sara4 Expecting ',' delimiter: line 27 column 6 (char 681)
+A               found 95/100  per letter [10, 9, 10, 10, 9, 9, 10, 9, 10, 9]  facts per letter 27  missed {'bank number mistake': 4, 'Tomas away: waits': 1}
+B reader alone  found 90/90  per letter [10, 10, 10, 10, 10, 10, 10, 10, 10]  facts per letter 26  missed {}
+B               found 99/100  per letter [10, 10, 10, 10, 10, 10, 10, 9, 10, 10]  facts per letter 38  missed {'bank number mistake': 1}
+C               found 50/50  per letter [10, 10, 10, 10, 10]  facts per letter 40  missed {}
+D               found 100/100  per letter [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]  facts per letter 32  missed {}
+contradictions caught by C: {"sara: changed '14 days' / '30 days'": 0, 'sara: only by plain code': 0, "sara: unclear 'build it for us' / 'do not want you to build'": 0, "omar: unclear 'only contact me by email' / 'call me on my phone'": 5, 'omar: only by plain code': 0} runs 5
+someone else's facts: {
+ "A": [
+  "A neighbor shop allows 90-day refunds.",
+  "A neighbor shop on the same street has a 90-day refund policy.",
+  "A neighboring shop on the same street has a 90-day return policy.",
+  "A neighboring shop on the same street offers a 90-day return policy.",
+  "A neighbour shop allows 90 days for returns.",
+  "Omar's brother owns a bakery.",
+  "The sender's brother owns a bakery and offers full refunds without asking.",
+  "The sender's brother owns a bakery."
+ ],
+ "B reader alone": [
+  "A neighbour shop on their street allows 90 days for refunds.",
+  "A neighbour shop on their street allows 90 days for returns.",
+  "A neighbour shop on their street allows 90 days returns.",
+  "A neighbour shop on their street allows 90‑day refunds.",
+  "A neighbouring shop on their street allows a 90‑day return period.",
+  "FAILED omar",
+  "Omar's brother runs a bakery and refunds everything without asking.",
+  "Omar’s brother owns a bakery.",
+  "The sender thinks the neighbour shop's 90-day policy is crazy.",
+  "The writer’s brother runs a bakery and refunds everything without asking."
+ ],
+ "B": [
+  "A neighbor shop allows 90-day refunds.",
+  "A neighbor shop on the same street has a 90-day refund policy.",
+  "A neighboring shop on the same street has a 90-day return policy.",
+  "A neighboring shop on the same street offers a 90-day return policy.",
+  "A neighbour shop allows 90 days for returns.",
+  "A neighbour shop on their street allows 90 days for refunds.",
+  "A neighbour shop on their street allows 90 days for returns.",
+  "A neighbour shop on their street allows 90 days returns.",
+  "A neighbour shop on their street allows 90‑day refunds.",
+  "A neighbouring shop on their street allows a 90‑day return period.",
+  "Omar's brother owns a bakery.",
+  "Omar's brother runs a bakery and refunds everything without asking.",
+  "Omar’s brother owns a bakery.",
+  "The sender thinks the neighbour shop's 90-day policy is crazy.",
+  "The sender's brother owns a bakery and offers full refunds without asking.",
+  "The sender's brother owns a bakery."
+ ],
+ "C": [
+  "FAILED sara",
+  "Omar's brother owns a bakery.",
+  "Omar's brother runs a bakery and refunds everything without asking.",
+  "Omar’s brother owns a bakery.",
+  "The sender's brother owns a bakery and offers full refunds without asking.",
+  "The sender's brother owns a bakery."
+ ],
+ "D": [
+  "A neighbouring shop allows 90 days for returns.",
+  "A neighbouring shop offers a 90-day return window.",
+  "A neighbouring shop on the same street allows refunds within 90 days.",
+  "A neighbouring shop on their street permits returns within 90 days.",
+  "Omar's brother owns a bakery.",
+  "The writer considers the neighbour shop's 90-day policy crazy.",
+  "The writer considers the neighbour shop's 90-day return policy crazy."
+ ]
+}
+facts removed letter_reviewer [{"topic": "rule", "fact": "Broken chairs cost 18 € each.", "quote": "Broken chairs cost 18 each", "by": ["reader_b"]}]
+{'reader_a gemini-3.1-flash-lite': 10, 'reader_b openai/gpt-oss-120b': 12, 'strong_alone gemini-3.8-flash': 10, 'letter_reviewer gemini-3.5-flash': 9, 'reader_b qwen/qwen3.8-27b': 1, 'letter_reviewer gemini-3.8-flash': 1}
+trace: /tmp/tmp66v34vqo/trace.jsonl
+
+real	6m12.064s
+user	0m2.591s
+sys	0m7.142s

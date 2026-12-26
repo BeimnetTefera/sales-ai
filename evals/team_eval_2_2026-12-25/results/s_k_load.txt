@@ -1,0 +1,5 @@
+PASS K1    10 customers at once, 3 overlapping messages each | expected: all saved, each answered exactly once, no mixed AI prompt | saw: finished=True wrong=[] senders_of_the_missing_were_told=[] mixed_prompts=0 ai_calls=60 seconds=4
+PASS K3    10 orders approved at the same moment, each clicked 3 times | expected: 10 submits, one each | saw: accepted=10 submits=10 max_per_order=1 states=Counter({'placed': 10})
+PASS K4    The same event delivered 10 times at once | expected: saved once, answered once | saw: saved=1 replies=1
+FAIL K2    40 customers at once, 2 overlapping messages each | expected: all saved, each answered exactly once, no mixed AI prompt | saw: finished=True wrong=[('user17@firm17.example', ['17-0'], 1, ['17-0'], {'CANARY17'}), ('user18@firm18.example', ['18-0'], 1, ['18-0'], {'CANARY18'})] senders_of_the_missing_were_told=['CLIENT ConnectionResetError [Errno 104] Connection reset by peer', 'CLIENT ConnectionResetError [Errno 104] Connection reset by peer', 'CLIENT ConnectionResetError [Errno 104] Connection reset by peer', 'CLIENT ConnectionResetError [Err
+== s_k_load: 3 of 4

@@ -1,0 +1,5 @@
+companies:
+  - {company: Birch Lane Beds, domain: birchlanebeds.example, page: "Birch Lane Beds sells mattresses online with a 60 night trial. Around 140 people a month ask to send one back, and Greta Holm answers each of them by hand from our inbox. Write to greta@birchlanebeds.example"}
+  - {company: Salt and Rye, domain: saltandrye.example, page: "Bread boxes by post. When a box arrives late or damaged our two person team writes every apology and refund by hand, about 35 a week. We know that we are slow, sorry. Contact Milo Brandt, milo@saltandrye.example"}
+  - {company: Quarry Climbing, domain: quarryclimbing.example, page: "Indoor climbing hall. Day tickets at the door, no bookings, no refunds. hello@quarryclimbing.example"}
+  - {company: Lantern Books, domain: lanternbooks.example, page: "Second hand books by mail. Wrong edition? We exchange it. Noor Haddad reads and answers around 50 exchange requests every week herself. noor@lanternbooks.example"}

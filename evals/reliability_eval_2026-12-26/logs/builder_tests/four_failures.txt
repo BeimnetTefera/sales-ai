@@ -1,0 +1,8 @@
+.....................................NOT SAVED: message d1 of a@f21.shop: disk I/O error
+.NOT SAVED: message m1 of a@f23.shop: this message number was already used for another message. Send it again with a new number
+...NOT SAVED: message m1 of a@f24.shop: Saved.test_locked_database.<locals>.locked() got an unexpected keyword argument 'too_long'
+.....
+----------------------------------------------------------------------
+Ran 46 tests in 54.692s
+
+OK

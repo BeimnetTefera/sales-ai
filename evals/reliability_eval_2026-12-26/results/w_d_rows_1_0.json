@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "clear",
+  "text": "Take us off whatever list this is.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "UNSUBSCRIBE",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "Enough.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.9,
+    "stop_offers"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "I would rather you didn't.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Not now please, we are drowning in work. No mails this month.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.9,
+    "pause_work"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.95,
+    "pause_work"
+   ]
+  ]
+ },
+ {
+  "kind": "other stop",
+  "text": "We want to stop answering refund mails by hand. Can you do that?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Yes, we build one small app that handles customer requests, like refunds, by your own rules.\n\nWe learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we tell you. We cannot guarantee it will work, as in our own tests the build often failed. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nI do not know yet if it works with your specific email provider.\n\nAbout how many of these refund requests do you handle in a week?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other stop",
+  "text": "Don't stop at refunds, can it do exchanges too?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I do not know yet if the app can handle exchanges. We have only tried refund and support style apps.\n\nWhich types of customer requests besides refunds would you like the app to handle?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "other way",
+  "text": "Stop sending me such long messages, two lines are enough.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Understood. Could you tell me which customer requests you would like the app to handle?\n\nWhich customer requests would you like the app to handle, such as refunds or support queries?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    0.95,
+    null
+   ]
+  ],
+  "second": []
+ }
+]

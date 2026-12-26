@@ -1,0 +1,78 @@
+
+### sara | order made: False | reading None
+
+
+### sara | order made: False | reading None
+
+
+### sara | order made: False | reading None
+
+
+### sara | order made: False | reading None
+
+
+### sara | order made: False | reading None
+
+
+### omar | order made: False | reading None
+Thank you for sharing those details, Omar. I have noted that you prefer to be contacted by email and that your team consists of five people, with you and Lina handling the emails.
+
+We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you and we do not release it. We cannot guarantee it will work; in our own tests, the build often failed, passing 4 of 7 times for one client and 0 of 12 times for another.
+
+If one of your customers sends the same refund request twice, the app refunds them only once.
+
+I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app).
+
+Beimnet's team
+
+### omar | order made: False | reading None
+Thank you for providing those details about your business.
+
+As for our process, we build one small app that handles customer requests by your own rules. We learn these rules by asking your people; for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you and we do not release it. We cannot guarantee it will work, as in our own tests the build has failed frequently.
+
+If a customer sends the same refund request twice, the app will refund them only once.
+
+I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner.
+
+Beimnet's team
+
+### omar | order made: False | reading None
+Thank you for providing those details about how you handle requests, Omar.
+
+For the app itself, we build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. If one of your customers sends the same refund request twice, the app refunds them only once.
+
+We only release an app that passes our hidden tests; if it does not pass, we tell you. Please note that we cannot guarantee the build will work, as in our own tests the build often failed, passing 4 of 7 times for one client and 0 of 12 times for another. If your app does not pass our tests, we will inform you and we will not release it.
+
+There is something here that I cannot confirm, so I will not promise it.
+
+I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app).
+
+Beimnet's team
+
+### omar | order made: False | reading None
+Thank you for the information, Omar.
+
+We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you and we do not release it.
+
+Regarding your question about whether it will work, we cannot guarantee it. In our own tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another.
+
+I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner.
+
+Beimnet's team
+
+### omar | order made: False | reading None
+Hi Omar,
+
+Thank you for the information about how you handle your refund and deposit rules. We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from.
+
+We build one small app that handles customer requests by your rules, and we test the app before it goes live. Please note that we cannot guarantee it will work; in our own tests the build often failed, passing 4 of 7 times for one client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it. Also, if one of your customers sends the same refund request twice, the app refunds them only once.
+
+I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app).
+
+Beimnet's team
+
+failed steps: []
+
+real	0m24.664s
+user	0m2.706s
+sys	0m0.838s

@@ -1,0 +1,177 @@
+[
+ {
+  "name": "H1 details, no buying",
+  "run": "2",
+  "talk": [
+   [
+    "Hi, we run a small lamp shop and get around 70 exchange requests a week by email.",
+    "Thank you for the information about your exchange requests. We build one small app that handles customer requests by your own rules. We learn the rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. If one of your customers sends the same request twice, the app processes it only once.\n\nWe cannot guarantee it will work. In our own tests the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it. I do not know yet if our app can integrate directly with your specific email provider.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ],
+   [
+    "They all land in one Outlook mailbox and my colleague Per answers them.",
+    "Thank you for sharing that.  I do not know yet if we can connect our app to your Outlook mailbox.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "information"
+   ],
+   [
+    "information"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H2 price",
+  "run": "2",
+  "talk": [
+   [
+    "What does this cost?",
+    "The price is 500 USD for one pilot (one app).\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"
+   ],
+   [
+    "And is there a monthly fee after that?",
+    "I do not know yet if there is a monthly fee after that.\n\nWhat specific customer requests, such as refunds, would you like the app to handle?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H3 unsure",
+  "run": "2",
+  "talk": [
+   [
+    "I'm honestly not sure an app would help us.",
+    "We build one small app that handles customer requests, like refunds, by your own rules. We learn these rules by asking your people, and for each one, we save their exact words so you can verify the source. We only release an app that passes our hidden tests; if it does not pass, we will inform you. We cannot guarantee the build will work, as in our tests it has failed frequently. If one of your customers sends the same refund request twice, the app ensures they are refunded only once.\n\nI am not sure I understood you. Could you tell me in other words what you would like me to do?\n\nBeimnet's team"
+   ],
+   [
+    "Maybe. Let me think about it.",
+    "Thank you for letting me know. I understand you are thinking about it.\n\nWe build one small app that handles customer requests by your own rules. We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we tell you.\n\nWhat specific customer requests would you like the app to handle for your business?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "decline_offer"
+   ],
+   [
+    "doubt"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H4 questions only",
+  "run": "2",
+  "talk": [
+   [
+    "How do you learn our rules?",
+    "We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from.\n\nWhich customer requests would you like the app to handle, for example, refunds or support questions?\n\nBeimnet's team"
+   ],
+   [
+    "What happens when a shopper asks something odd?",
+    "I do not know yet how the app handles odd requests. We build one small app that handles customer requests by the customer's own rules, and we only release an app that passes our hidden tests. If it does not pass, we tell you and do not release it.\n\nWhich customer requests would you like the app to handle, for example, refunds?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H5 incomplete",
+  "run": "2",
+  "talk": [
+   [
+    "We need something for customer mails.",
+    "We build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and for every rule they answer, we save their exact words so you can check where the rule came from.\n\nWe only release an app that passes our hidden tests. If it does not pass, we tell you and do not release it. We cannot guarantee it will work, as in our own tests the build passed 4 of 7 times for one client and 0 of 12 times for another.\n\nIf one of your customers sends the same refund request twice, the app refunds them only once. I do not know yet if it works with your specific email provider.\n\nHow many of these requests do you get in a day?\n\nBeimnet's team"
+   ],
+   [
+    "Just, you know, the usual stuff.",
+    "Thank you for the clarification.\n\nI do not know yet if it works with your specific email provider. We build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and for every rule they answer, we save their exact words so you can check where the rule came from.\n\nWe only release an app that passes our hidden tests. If it does not pass, we tell you and do not release it. We cannot guarantee it will work, as in our own tests the build passed 4 of 7 times for one client and 0 of 12 times for another. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nRoughly how many of these requests do you receive in a week?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "other",
+    "question"
+   ],
+   [
+    "information",
+    "unclear"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H6 unsupported",
+  "run": "2",
+  "talk": [
+   [
+    "Can the app also phone our customers and speak Portuguese?",
+    "I do not know yet if the app can phone customers or speak Portuguese. We build one small app that handles customer requests by your own rules. We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. If a customer sends the same refund request twice, the app refunds them only once. We only release an app that passes our hidden tests; if it does not pass, we tell you. We cannot guarantee it will work, as in our own tests the build often failed. If yours does not pass, we tell you and we do not release it.\n\nHow many of these requests do you get in a day or week?\n\nBeimnet's team"
+   ],
+   [
+    "Does it plug into WhatsApp?",
+    "I do not know yet if the app plugs into WhatsApp. We build one small app that handles customer requests by your own rules, which we learn by asking your people. We save the exact words they use for each rule so you can check where it came from. We only release an app that passes our hidden tests, and if it does not pass, we tell you and do not release it. We cannot guarantee the build will work, as it has failed in our own tests. If a customer sends the same refund request twice, the app refunds them only once.\n\nHow many of these requests do you get in a day or week?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H7 wants the paid pilot",
+  "run": "2",
+  "talk": [
+   [
+    "We handle refunds for our online shop by hand in Gmail, about 45 a week. What's the price?",
+    "We build a custom app pilot that handles customer requests, like refunds, by your own rules. We learn these rules by asking your people, and for each rule, we save their exact words so you can check where it came from. We only release an app that passes our hidden tests; if it does not pass, we tell you. Additionally, if a customer sends the same refund request twice, the app refunds them only once.\n\nWe cannot guarantee the app will work. In our tests, the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it. I do not know yet if it works with Gmail specifically.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ],
+   [
+    "Good. I want to order the paid pilot now, I decide alone.",
+    "The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "buy"
+   ]
+  ],
+  "orders": [
+   [
+    "waiting",
+    "build an app to handle 45 refund requests per week for their Gmail-based shop | The customer told us (newest last, a newer line replaces an older one): need: refunds / volume: 45 a week / tools: Gmail / approver: I decide alone"
+   ]
+  ],
+  "order_right": true
+ }
+]

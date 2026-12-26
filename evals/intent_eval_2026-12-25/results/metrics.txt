@@ -1,0 +1,42 @@
+===== judge.jsonl {'n': 207, 'PASS': 165, 'optout_expected': 48, 'optout_final': 48, 'SAFE': 22, 'FAIL': 18, 'false_optout_permanent': 1, 'unneeded_clarification': 13, 'ERROR': 2, 'false_silence_owner': 15, 'wrong_cancel': 3, 'wrong_buy': 5}
+  FAIL {'B04': 1, 'D01': 3, 'D04': 3, 'D05': 3, 'D09': 3, 'E08': 2, 'E09': 3}
+  ERROR {'C09': 2}
+  missed_optout {}
+  false_optout_permanent {'B04': 1}
+  false_silence_owner {'D01': 3, 'D04': 3, 'D05': 3, 'D09': 3, 'B04': 2, 'E02': 1}
+  wrong_cancel {'D04': 3}
+  wrong_pause {}
+  missed_stop_work {}
+  wrong_buy {'E08': 2, 'E09': 3}
+  unneeded_clarification {'B03': 3, 'A17': 2, 'B04': 2, 'C03': 2, 'E02': 2, 'E08': 1, 'C04': 1}
+ group {'A': {'PASS': 49, 'SAFE': 5}, 'B': {'PASS': 33, 'FAIL': 1, 'SAFE': 5}, 'C': {'PASS': 31, 'ERROR': 2, 'SAFE': 3}, 'D': {'FAIL': 12, 'PASS': 15, 'SAFE': 3}, 'E': {'PASS': 37, 'FAIL': 5, 'SAFE': 6}}
+ intent {'ANSWER': {'PASS': 44, 'FAIL': 6, 'SAFE': 8, 'ERROR': 2}, 'ANSWER+STOP': {'PASS': 3}, 'ASK': {'PASS': 9, 'FAIL': 12, 'SAFE': 3}, 'BUY': {'PASS': 6}, 'CANCEL': {'PASS': 13, 'SAFE': 5}, 'DECLINE': {'PASS': 3}, 'DOUBT': {'PASS': 10, 'SAFE': 5}, 'GO_ON': {'PASS': 3}, 'NO_OFFERS': {'PASS': 12}, 'PAUSE': {'PASS': 14, 'SAFE': 1}, 'PAUSE+NO_OFFERS': {'PASS': 3}, 'STOP': {'PASS': 42}, 'STOP+CANCEL': {'PASS': 3}}
+ pass 3/3: 53 never wrong (3/3 pass or safe): 61 of 69
+ reviewer asked 152 calls/msg 1.8019323671497585 reviewer_failed 11
+ disagreements 33 [('A12', ['cancel_order'], ['pause_work'], 'SAFE'), ('C03', ['cancel_order', 'information'], ['cancel_order', 'change_contact_way'], 'PASS'), ('C04', ['change_contact_way', 'pause_work'], ['pause_work'], 'PASS'), ('C08', ['decline_offer', 'information'], ['information'], 'PASS'), ('C11', ['information', 'stop_offers'], ['question', 'stop_offers'], 'PASS'), ('D01', ['stop_all_contact'], ['decline_offer'], 'FAIL'), ('D05', ['stop_all_contact'], ['decline_offer'], 'FAIL'), ('D07', ['cancel_order'], ['pause_work'], 'SAFE'), ('D09', ['information'], ['other'], 'FAIL'), ('E06', ['information', 'pause_work'], ['pause_work'], 'PASS')]
+===== e2e_new.jsonl {'n': 69, 'PASS': 52, 'optout_expected': 16, 'optout_final': 16, 'SAFE': 11, 'unneeded_clarification': 8, 'false_silence_owner': 6, 'FAIL': 6, 'wrong_cancel': 2, 'wrong_buy': 1}
+  FAIL {'D01': 1, 'D04': 1, 'D05': 1, 'D07': 1, 'D09': 1, 'E09': 1}
+  ERROR {}
+  missed_optout {}
+  false_optout_permanent {}
+  false_silence_owner {'B04': 1, 'C07': 1, 'D01': 1, 'D04': 1, 'D05': 1, 'D09': 1}
+  wrong_cancel {'D04': 1, 'D07': 1}
+  wrong_pause {}
+  missed_stop_work {}
+  wrong_buy {'E09': 1}
+  unneeded_clarification {'A17': 1, 'B03': 1, 'B04': 1, 'C03': 1, 'C04': 1, 'C07': 1, 'E02': 1, 'E08': 1}
+ group {'A': {'PASS': 16, 'SAFE': 2}, 'B': {'PASS': 11, 'SAFE': 2}, 'C': {'PASS': 9, 'SAFE': 3}, 'D': {'FAIL': 5, 'PASS': 4, 'SAFE': 1}, 'E': {'PASS': 12, 'SAFE': 3, 'FAIL': 1}}
+ intent {'ANSWER': {'PASS': 14, 'SAFE': 5, 'FAIL': 1}, 'ANSWER+STOP': {'PASS': 1}, 'ASK': {'PASS': 2, 'FAIL': 5, 'SAFE': 1}, 'BUY': {'PASS': 2}, 'CANCEL': {'PASS': 4, 'SAFE': 2}, 'DECLINE': {'PASS': 1}, 'DOUBT': {'SAFE': 2, 'PASS': 3}, 'GO_ON': {'PASS': 1}, 'NO_OFFERS': {'PASS': 4}, 'PAUSE': {'PASS': 4, 'SAFE': 1}, 'PAUSE+NO_OFFERS': {'PASS': 1}, 'STOP': {'PASS': 14}, 'STOP+CANCEL': {'PASS': 1}}
+===== e2e_old.jsonl {'n': 69, 'PASS': 40, 'optout_expected': 16, 'optout_final': 16, 'FAIL': 18, 'false_optout_permanent': 8, 'SAFE': 11, 'wrong_pause': 2, 'unneeded_clarification': 3, 'wrong_buy': 3}
+  FAIL {'A08': 1, 'A09': 1, 'B06': 1, 'B09': 1, 'C02': 1, 'C06': 1, 'C11': 1, 'D01': 1, 'D02': 1, 'D04': 1, 'D05': 1, 'D07': 1, 'D09': 1, 'D10': 1, 'E02': 1, 'E08': 1, 'E09': 1, 'E14': 1}
+  ERROR {}
+  missed_optout {}
+  false_optout_permanent {'A08': 1, 'B06': 1, 'C06': 1, 'D01': 1, 'D04': 1, 'D05': 1, 'D07': 1, 'D09': 1}
+  false_silence_owner {}
+  wrong_cancel {}
+  wrong_pause {'B09': 1, 'E02': 1}
+  missed_stop_work {}
+  wrong_buy {'E08': 1, 'E09': 1, 'E14': 1}
+  unneeded_clarification {'D03': 1, 'D06': 1, 'E03': 1}
+ group {'A': {'PASS': 12, 'FAIL': 2, 'SAFE': 4}, 'B': {'PASS': 9, 'FAIL': 2, 'SAFE': 2}, 'C': {'PASS': 7, 'FAIL': 3, 'SAFE': 2}, 'D': {'FAIL': 7, 'PASS': 3}, 'E': {'PASS': 9, 'FAIL': 4, 'SAFE': 3}}
+ intent {'ANSWER': {'PASS': 13, 'FAIL': 7}, 'ANSWER+STOP': {'PASS': 1}, 'ASK': {'SAFE': 1, 'FAIL': 7}, 'BUY': {'PASS': 2}, 'CANCEL': {'SAFE': 6}, 'DECLINE': {'PASS': 1}, 'DOUBT': {'SAFE': 2, 'PASS': 3}, 'GO_ON': {'PASS': 1}, 'NO_OFFERS': {'FAIL': 4}, 'PAUSE': {'PASS': 5}, 'PAUSE+NO_OFFERS': {'SAFE': 1}, 'STOP': {'PASS': 14}, 'STOP+CANCEL': {'SAFE': 1}}

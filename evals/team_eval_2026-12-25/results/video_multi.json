@@ -1,0 +1,14 @@
+{
+ "video": "/tmp/claude-1000/s/445878694792/scratchpad/e2/video/multi/page@298a384ae369734017300ad0d4c10804.webm",
+ "notes": [
+  {
+   "ai_calls": 40,
+   "mixed": 0,
+   "orders": 0,
+   "blocked": "cora@cedar.example asked us to pause: \"Hold the build\""
+  },
+  {
+   "yahoo_leak": true
+  }
+ ]
+}

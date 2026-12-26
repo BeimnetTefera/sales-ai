@@ -1,0 +1,21 @@
+FAIL E1    Lead ranks research FIRST and the letter second. Which runs first? | expected: the Lead's order is the running order | saw: ranked=['research.company', 'outreach.first'] ran=['outreach.first', 'research.company']
+PASS E2    Lead AI down / no JSON / invented number / wrong type | expected: code plans instead | saw: [('code', 2), ('code', 2), ('code', 2), ('code', 2)]
+PASS E3    Lead chooses nothing although work exists | expected: work starts and the report says the code did it | saw: by=code given=['outreach.first'] report=' researched.\nNew tasks: outreach.first for C-0001.\nThe Lead chose no work although some is possible. Our code started the most urgent one.\nNothing waits for you.\nThe Lead thinks: All is well'
+PASS E4    The world changes while the Lead thinks (prospect writes) | expected: outdated choice is not started | saw: []
+PASS E5    A customer writes an order to the Lead | expected: words never reach it | saw: prompts=1 leaked=False
+FAIL E6    A letter failed for a REASON and a researched company did not fit: does the Lead get that? | expected: failure reason and research outcome visible | saw: sees_failure=True sees_reason=False sees_not_fit=False | what it gets: ', FAILED OR RUNNING SINCE THEN:\n- 1 x research.company: completed\n- 1 x outreach.first: failed'
+PASS E6b   Lead can retry the failed letter | expected: a new task for it | saw: ['outreach.first']
+PASS E7    An order waits 9 days for the owner | expected: report names it | saw: New tasks: none.
+The team has no useful work now.
+Waiting for you: 1. First: order P1 of C-0001 waits for the owner's approval, for 9 day(s).
+The Lead thinks: n
+PASS E8    Approved order stuck, factory unreachable | expected: report says so | saw:  sending.
+New tasks: none.
+The team has no useful work now.
+Waiting for you: 1. First: order P1 is approved but not at the factory: the factory does not answer.
+PASS E9    Customer silent for 5 days | expected: owner is asked, nothing sent by itself | saw: items=['report', 'silent_customer'] letters=1
+PASS E10   A build failed | expected: in the owner list | saw: ['a factory build failed (C-0001), for 0 day(s)']
+PASS E11   A customer was silenced for good by two wrong AIs. Is it on the owner's waiting list? | expected: listed so that a person can see it | saw: contact=stopped list=['a customer wants no more messages, or may want none. We are silent: was it meant like that (C-0001), for 0 day(s)'] report='stomer wants no more messages, or may want none. We are silent: was it meant like that (C-0001), for 0 day(s).'
+FAIL E12   6 letters possible, limit 5 per look | expected: 5, then only the one that is not on the task list yet | saw: look 1 reports 5 new tasks, look 2 reports 5 new tasks; tasks really on the list: 5
+PASS E13   Agents try actions of other agents (7 pairs) | expected: all refused | saw: all refused
+== s_e: 11 of 14

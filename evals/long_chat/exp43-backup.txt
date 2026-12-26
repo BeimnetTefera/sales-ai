@@ -1,0 +1,12 @@
+
+0/1 | 500 messages | newest rule | errors 1 | 0.0s
+    BAD ERROR no model answered: openai/gpt-oss-120b: HTTP Error 429: Too Many Requests; openai/gpt-oss-120b: HTTP Error 429: Too Many Requests
+
+0/1 | 500 messages | small detail | errors 1 | 0.0s
+    BAD ERROR no model answered: openai/gpt-oss-120b: HTTP Error 429: Too Many Requests; openai/gpt-oss-120b: HTTP Error 429: Too Many Requests
+
+0/1 | 500 messages | a promise | errors 1 | 0.0s
+    BAD ERROR no model answered: openai/gpt-oss-120b: HTTP Error 429: Too Many Requests; openai/gpt-oss-120b: HTTP Error 429: Too Many Requests
+
+0/1 | 500 messages | order keeps my rules | errors 1 | 0.0s
+    BAD ERROR no model answered: openai/gpt-oss-120b: HTTP Error 429: Too Many Requests; openai/gpt-oss-120b: HTTP Error 429: Too Many Requests

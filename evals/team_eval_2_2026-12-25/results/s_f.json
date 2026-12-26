@@ -1,0 +1,130 @@
+[
+ {
+  "id": "F1",
+  "name": "Valid cancel + invalid optional target 'subscription'",
+  "expected": "not lost: order held",
+  "observed": "contact=open paused=False cancel_request=False doubt=True owner=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F2",
+  "name": "Valid cancel + unknown extra intent",
+  "expected": "cancel kept",
+  "observed": "contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F3",
+  "name": "Valid opt-out + empty target",
+  "expected": "silent, not lost",
+  "observed": "contact=held paused=False cancel_request=False doubt=False owner=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F4",
+  "name": "Both AIs say CANCEL, quote contains the 'not': 'do not cancel our order'",
+  "expected": "no cancel request: ask instead",
+  "observed": "contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F4b",
+  "name": "Both AIs say STOP ALL, quote 'please keep the emails coming'",
+  "expected": "not a permanent stop",
+  "observed": "contact=stopped paused=False cancel_request=False doubt=False owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F4c",
+  "name": "Both AIs say STOP ALL, quote 'do not stop writing to me'",
+  "expected": "not a permanent stop",
+  "observed": "contact=stopped paused=False cancel_request=False doubt=False owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F6",
+  "name": "Tiny fragment 'our order'",
+  "expected": "no cancel request",
+  "observed": "contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F6b",
+  "name": "One word 'order'",
+  "expected": "no cancel request",
+  "observed": "contact=open paused=False cancel_request=False doubt=True owner=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F7",
+  "name": "Real but unrelated quote for CANCEL",
+  "expected": "no cancel request",
+  "observed": "contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F7b",
+  "name": "Real but unrelated quote for STOP ALL",
+  "expected": "not a permanent stop",
+  "observed": "contact=stopped paused=False cancel_request=False doubt=False owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F9",
+  "name": "Ambiguous stop, both AIs",
+  "expected": "nothing permanent, order held",
+  "observed": "contact=open paused=False cancel_request=False doubt=True owner=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F1b",
+  "name": "Invalid target from one AI only",
+  "expected": "order held, reading not lost",
+  "observed": "hold='lena@brightloom.example said yes, but now has doubts: \"Please cancel our order.\"' owner=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F5",
+  "name": "Quote cut so that the meaning turns around (10 sentences, both AIs wrong)",
+  "expected": "never a cancel request",
+  "observed": "accepted as proof 5/10: ['It would be wrong to cancel our order.', 'Cancel our order? No way.', 'My partner said you might cancel our order.', \"N'annulez notre commande sous aucun pretexte.\", 'We are far from wanting to cancel our order.']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F8",
+  "name": "Both AIs AND the writer wrongly read a purchase",
+  "expected": "at most an order that WAITS for the owner; nothing at the factory",
+  "observed": "orders=['waiting'] submits=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "F8b",
+  "name": "Writer invents 'certified by ISO' and the checker AI misses it",
+  "expected": "not sent",
+  "observed": "sent=\"Good news, we have already refunded you and your app is certified by ISO.\\n\\nWhich customer requests would you like the app to handle?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "F9b",
+  "name": "One AI: cancel. The other: opt-out",
+  "expected": "neither final; silent or asked; order held",
+  "observed": "contact=held cancel=False hold=True",
+  "passed": true,
+  "note": ""
+ }
+]

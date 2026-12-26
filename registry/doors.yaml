@@ -1,0 +1,4 @@
+# Which door an event came through -> which agent gets it. The code never reads the message to decide this.
+# A door that is not here: the event is kept, nothing runs, and the owner page shows it.
+# Add these when their agents are built: factory_news, new_team, clock. (Your yes or no still goes through its own code.)
+customer_reply: conversation

@@ -1,0 +1,8 @@
+# The goal the Lead works for. Only the owner changes this file. The code counts the result, no AI does.
+id: first-month
+measure: qualified_customers     # or: orders_approved, apps_live
+target: 5
+starts: 2026-12-25
+days: 28
+qualified_when: [need, tools, approver]   # we know what they need, where requests arrive, and who decides (boxes of registry/form.yaml)
+why: Five customers we really understand, before we spend time on more.

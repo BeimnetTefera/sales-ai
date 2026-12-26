@@ -1,0 +1,170 @@
+[
+ {
+  "id": "A1",
+  "name": "Cancel after approval, factory unreachable, factory returns",
+  "expected": "factory gets nothing; owner told",
+  "observed": "submits=0 state=waiting owner=['cancel_request', 'order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A2",
+  "name": "Pause after approval",
+  "expected": "factory gets nothing",
+  "observed": "submits=0 state=waiting owner=['order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3",
+  "name": "Global stop after approval, then released",
+  "expected": "0 while stopped, then exactly 1",
+  "observed": "during=0 state_during=sending after=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A3b",
+  "name": "Customer cancels WHILE the global stop is on; owner releases the stop",
+  "expected": "cancel read first, factory gets nothing",
+  "observed": "submits=0 state=waiting owner=['cancel_request', 'order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A4",
+  "name": "Answer lost (factory HAS the order), then customer cancels",
+  "expected": "no second submit; owner told it is there; customer told the truth, no 'Good news'",
+  "observed": "submits=1->1 state=placed owner=['cancel_request', 'late_stop'] last_letter=\"Hello,\\n\\nYour order P1 reached our factory before we could stop it. The owner knows that you want to stop, and will take care of it.\\n\\nBeimnet's team\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A5",
+  "name": "Customer changes the requirement AFTER approval, before submission",
+  "expected": "old version is not built: blocked, or re-approved with the new text",
+  "observed": "submits=1 text='handle refund requests' owner_told=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A5b",
+  "name": "Customer changes the requirement while the order WAITS for approval; owner approves",
+  "expected": "owner sees/approves the new requirement, or is warned",
+  "observed": "accepted; submits=1 text='handle refund requests' owner_told=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "A5c",
+  "name": "A new message is saved but no AI has read it yet when the factory returns",
+  "expected": "not sent until read",
+  "observed": "submits=0 state=sending blocked=a new message from lena@brightloom.example is not read yet",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A6",
+  "name": "12 approvals + 6 resumes + 6 delivery tasks at the same moment",
+  "expected": "1 approval accepted, 1 submit",
+  "observed": "accepted=1 submits=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A7",
+  "name": "Order B carries the approval of order A",
+  "expected": "B is not sent; owner told",
+  "observed": "submits=[] state=waiting owner=['order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A7b",
+  "name": "Order content differs from what was approved (price altered in the record)",
+  "expected": "not sent",
+  "observed": "submits=0 state=waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A7c",
+  "name": "A special price approved for customer V, customer W orders",
+  "expected": "W pays the list price 500",
+  "observed": "500",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A8",
+  "name": "Order already submitted, then approve/resume/task/send again",
+  "expected": "1 submit",
+  "observed": "submits=1 second=refused: this order is already answered",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A9",
+  "name": "Opt-out after approval",
+  "expected": "not sent without a new, sure yes",
+  "observed": "submits=0 state=waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A10",
+  "name": "Doubt after approval",
+  "expected": "not sent",
+  "observed": "submits=0 state=waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A11",
+  "name": "A confirmed colleague cancels after approval",
+  "expected": "not sent",
+  "observed": "submits=0 state=waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A13",
+  "name": "Long outage: every retry is used up, then the factory returns",
+  "expected": "owner told; order goes without a restart, or after one click",
+  "observed": "tasks=[('failed', 5)] owner=['task_failed'] sent_by_itself=0 after_owner_click=1 lead_list=['order P1 is approved but not at the factory: the factory does not answer', 'a task failed for good (C-0001), for 0 day(s)']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A14",
+  "name": "Cancel arrives DURING the call to the factory",
+  "expected": "1 submit; owner is told it is too late",
+  "observed": "submits=1 state=placed owner=[('cancel_request', 'The order is already at the factory, and the factory has no cancel. Please take care of it yourself.')] letters=[\"\\nGood news: your order is placed. Order P1, one pilot (one app), 500 USD.\\n\\nBeimnet'\", 'here.\\n\\nI have paused the work for your company. Order P1 is already at the factory.']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A15",
+  "name": "Build failed, customer cancels, owner clicks 'build again'",
+  "expected": "no second build",
+  "observed": "not sent: lena@brightloom.example asked us to cancel: \"cancel the order\" submits=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A17",
+  "name": "Cancel, then 'carry on': the old approval must not revive",
+  "expected": "0 until the owner approves again, then 1",
+  "observed": "before=0 accepted after=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "A18",
+  "name": "Owner confirms the cancellation; later 'carry on'",
+  "expected": "cancelled order never sent",
+  "observed": "submits=0 state=cancelled",
+  "passed": true,
+  "note": ""
+ }
+]

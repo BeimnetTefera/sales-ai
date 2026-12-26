@@ -1,0 +1,44 @@
+# Product card: the only place the salesperson learns what we sell.
+id: delivery-harness
+version: 3
+name: Custom app pilot
+
+what_we_sell: >
+  We build one small app that handles customer requests (for example refunds) by the customer's own rules.
+  We learn the rules by asking their people. We test the app before it goes live.
+who_it_is_for: Small businesses that answer many similar customer requests by hand.
+
+price:
+  amount: 5000
+  currency: USD
+  unit: one pilot (one app)
+  approved_by_owner: 2026-12-26  # owner.changed (product-a pilot, $4,500) from the market; was 2026-12-22 at $500
+
+sign_emails_as: Beimnet's team
+
+we_can_say:   # each line points to the file that shows it (in ../software-factory/)
+  - say: We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from.
+    proof: conversations/larkspur-pantry-897da3/mold.json
+  - say: We only release an app that passes our hidden tests. If it does not pass, we tell you.
+    proof: harness/build_graph.py, CLAIMS.md gap 14
+  - say: If one of your customers sends the same refund request twice, the app refunds them only once. (This is about refunds, not about what we charge you.)
+    proof: CLAIMS.md claim 10
+
+if_asked_will_it_work:   # owner's decision 2026-12-22: tell the full truth
+  say: >
+    We cannot guarantee it. In our own tests the build often failed: it passed 4 of 7 times for one test client
+    and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it.
+  proof: CLAIMS.md gap 14
+
+we_cannot_say:
+  - That the build always works. In our tests it passed 4 of 7 times for one client and 0 of 12 for another (CLAIMS.md gap 14).
+  - That it runs without any person checking it.
+  - That we have built other kinds of apps. We have only tried refund and support style apps.
+  - That we support on-prem or air-gapped deployment, FedRAMP, HIPAA BAA, a dedicated HSM, 99.99% SLA, or SOC 2 Type II.
+    (Source is the market page evidence-catalogue dated 2026-12-20. It says not to claim FedRAMP, HIPAA BAA, on-prem air-gapped deployment, dedicated HSM or 99.99% SLA.)
+    If asked, say we cannot offer it and that the owner will decide (market written rule R3).
+
+owner_rules:
+  - Never offer a discount. Only the owner can.
+  - Never promise something that is not in we_can_say.
+  - If you do not know, say so and offer to ask the owner.

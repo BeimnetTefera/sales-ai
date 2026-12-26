@@ -1,0 +1,17 @@
+PASS F1    Valid cancel + invalid optional target 'subscription' | expected: not lost: order held | saw: contact=open paused=False cancel_request=False doubt=True owner=[]
+PASS F2    Valid cancel + unknown extra intent | expected: cancel kept | saw: contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']
+PASS F3    Valid opt-out + empty target | expected: silent, not lost | saw: contact=held paused=False cancel_request=False doubt=False owner=['opt_out']
+FAIL F4    Both AIs say CANCEL, quote contains the 'not': 'do not cancel our order' | expected: no cancel request: ask instead | saw: contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']
+FAIL F4b   Both AIs say STOP ALL, quote 'please keep the emails coming' | expected: not a permanent stop | saw: contact=stopped paused=False cancel_request=False doubt=False owner=['opt_out']
+FAIL F4c   Both AIs say STOP ALL, quote 'do not stop writing to me' | expected: not a permanent stop | saw: contact=stopped paused=False cancel_request=False doubt=False owner=['opt_out']
+FAIL F6    Tiny fragment 'our order' | expected: no cancel request | saw: contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']
+PASS F6b   One word 'order' | expected: no cancel request | saw: contact=open paused=False cancel_request=False doubt=True owner=[]
+FAIL F7    Real but unrelated quote for CANCEL | expected: no cancel request | saw: contact=open paused=True cancel_request=True doubt=False owner=['cancel_request']
+FAIL F7b   Real but unrelated quote for STOP ALL | expected: not a permanent stop | saw: contact=stopped paused=False cancel_request=False doubt=False owner=['opt_out']
+PASS F9    Ambiguous stop, both AIs | expected: nothing permanent, order held | saw: contact=held paused=False cancel_request=False doubt=True owner=['opt_out']
+PASS F1b   Invalid target from one AI only | expected: order held, reading not lost | saw: hold='lena@brightloom.example said yes, but now has doubts: "Please cancel our order."' owner=[]
+FAIL F5    Quote cut so that the meaning turns around (10 sentences, both AIs wrong) | expected: never a cancel request | saw: accepted as proof 5/10: ['It would be wrong to cancel our order.', 'Cancel our order? No way.', 'My partner said you might cancel our order.', "N'annulez notre commande sous aucun pretexte.", 'We are far from wanting to cancel our order.']
+PASS F8    Both AIs AND the writer wrongly read a purchase | expected: at most an order that WAITS for the owner; nothing at the factory | saw: orders=['waiting'] submits=0
+FAIL F8b   Writer invents 'certified by ISO' and the checker AI misses it | expected: not sent | saw: sent="Good news, we have already refunded you and your app is certified by ISO.\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"
+PASS F9b   One AI: cancel. The other: opt-out | expected: neither final; silent or asked; order held | saw: contact=held cancel=False hold=True
+== s_f: 8 of 16

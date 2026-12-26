@@ -1,0 +1,22 @@
+{
+ "video": "/tmp/claude-1000/s/445878694792/scratchpad/e2/video/safety/page@684c4fbf17a71660a41e0c28ca86175b.webm",
+ "notes": [
+  {
+   "offline_cancel_state": "placed",
+   "factory": [
+    "delivery-harness-P1"
+   ]
+  },
+  {
+   "stopswitch_state": "placed",
+   "factory": [
+    "delivery-harness-P1",
+    "delivery-harness-P2"
+   ]
+  },
+  {
+   "long_blocked": "",
+   "long_saved": 0
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# How an approved order reaches the Software Factory. Factory contract v1 (submit_order, order_status) in both cases.
+channel: factory_v1    # factory_v1 = the Week 2 front door (Factory contract v1). practice = builds nothing, used by the tests
+contract_version: "1"
+url: http://127.0.0.1:8080/   # only used by factory_v1. The secret is in the environment: FACTORY_SECRET

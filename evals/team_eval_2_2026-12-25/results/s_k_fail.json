@@ -1,0 +1,10 @@
+[
+ {
+  "id": "K5",
+  "name": "8 customers, 12% of all AI calls fail (many worker failures)",
+  "expected": "nothing lost or answered twice; what was not answered is with the owner",
+  "observed": "retries=5 lost=[] unanswered=[] owner=[]",
+  "passed": true,
+  "note": ""
+ }
+]

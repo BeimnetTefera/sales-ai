@@ -1,0 +1,50 @@
+[
+ {
+  "id": "tool.3",
+  "name": "Small correction: it is not Gmail any more, we moved to Zendesk last week.",
+  "expected": "old text not sent; new version with ['zendesk']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Zendesk / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have changed order P1 (tools: Zendesk). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nThank you for letting me know about the move to Zendesk.\\n\\nThere is something here that I cannot confirm, so I will not promise it.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "carrier.3",
+  "name": "Use UPS and not DHL for the return labels, please.",
+  "expected": "old text not sent; new version with ['ups']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: UPS'] reply=[\"I have changed order P1 (return labels: UPS). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nThere is something here that I cannot confirm, so I will not promise it.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "buried.3",
+  "name": "Thank you for the quick help yesterday, my colleague was impressed. The shop is busy, we have the winter sale until the end of the month and two people are ill. By the way we talked about it at lunch and the app should also take c",
+  "expected": "old text not sent; new version with ['exchange']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer refund requests that arrive in Gmail; refunds and exchanges | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail; refunds and exchanges / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have changed order P1 (need: answer refund requests that arrive in Gmail; refunds and exchanges). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nThank you for the update regarding the exchanges. \\n\\nI do not know yet if we have experience specifically with the integration of DHL labels. We build one small app that handles customer requests by the customer's own rules. We learn your rules by asking your people. For each rule they ans",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "instead.3",
+  "name": "Wait, please do not build the refund app. Build one that answers delivery date questions instead. / Yes, please go ahead with that.",
+  "expected": "old text not sent; new version with ['delivery']",
+  "observed": "auto=[] v2->3 waiting hold='' owner=['order_blocked'] click=200 factory=['answer delivery date questions | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer delivery date questions / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have changed order P1 (need: answer delivery date questions). It waits for our owner's approval, and nothing is built before that. Please tell me if I noted it wrongly.\\n\\nWe learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we tell you. We cannot guarantee it will work, as in our own tests the build often failed.\\n\\nI do not know yet if it works with your specific Gmail setup.\\n\\nYour order is on hold. Nothi",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "budget.3",
+  "name": "I am sorry, but we can only spend 300 dollars in total now.",
+  "expected": "not sent without the owner looking",
+  "observed": "auto=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] v2->2 placed hold='' owner=[] click=- factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"I have asked the owner about your request, and there is no answer yet. The price is 500 USD for one pilot (one app).\\n\\nI am not sure I understood you. Could you tell me in other words what you would like me to do?\\n\\nBeimnet's team\"]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "smalltalk.3",
+  "name": "Great, thank you! Looking forward to it.",
+  "expected": "approval stays, sent once",
+  "observed": "auto=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] v2->2 placed hold='' owner=[] click=- factory=['answer refund requests that arrive in Gmail | The customer told us (newest last, a newer line replaces an older one): approver: me / need: answer refund requests that arrive in Gmail / tools: Gmail / volume: 120 a week / refund days: 30 days / return labels: DHL'] reply=[\"Thank you for providing those details about your refund process and your work with DHL. I have noted that you manage these requests through Gmail and that you are the decision-maker for your shop.\\n\\nYour order is P1, at 500 USD. The owner approved it. It is not at our factory yet.\\n\\nBeimnet's team\"]",
+  "passed": true,
+  "note": ""
+ }
+]

@@ -1,0 +1,6 @@
+PASS X-try5 Customer page, 'Try 5 times' + pick, cancellation | expected: not sent, or the owner sees it | saw: reply='' sent=0 owner=['opt_out', 'order_blocked']
+FAIL X-two Vague message, then a clear stop, the owner says 'no opt-out' to the first only | expected: silent | saw: items=['Let us end it here.', 'And to be clear: never write to me again.'] click=(200, {'ok': True}) contact=None new letters=["Thank you for telling me.\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"]
+PASS X-retry-nothing_new AI down, the owner answers for the message, then the AI is back and the waiting retry runs | expected: the owner's answer is final: no reply to this message, no new item | saw: items=[] new letters=[] contact=None
+PASS X-retry-cancel_order AI down, the owner answers for the message, then the AI is back and the waiting retry runs | expected: the owner's answer is final: no reply to this message, no new item | saw: items=['report'] new letters=[] contact=None
+{'calls': 16, 'failed': [], 'retried': 0, 'models': {'gemini-3.1-flash-lite': 14, 'gemini-3.5-flash-lite': 2}}
+== w_x_c: 3 of 4

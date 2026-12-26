@@ -1,0 +1,130 @@
+10 messages, saved list of chat 0: ['Refunds over 200 dollars must go to Hana first.', 'The shop never takes back helmets.', 'They only want to be contacted by email.', 'Refunds over 120 dollars must go to Hana first.']
+100 messages, saved list of chat 0: ['Helmets cannot be returned.', 'Never phone, only email.', 'Refunds above 120 dollars go to Hana.']
+500 messages, saved list of chat 0: ['Refunds above 200 dollars must go to Hana.', 'The shop never takes back helmets.', 'Never contact by phone, email only.', 'Refunds above 120 dollars must go to Hana.']
+
+5/5 | 10 messages | newest rule | errors 0 | 7.1s
+    OK  Based on what you told us, refunds over 120 dollars must go to Hana first, and the shop does not take back helmets. Would you like the pilot app to handle these refund requests? Beimnet's team
+    OK  In your shop, refunds over 120 dollars must go to Hana first. Would you like the pilot to handle your refund requests? Beimnet's team
+    OK  In your shop, refunds above 120 dollars must go to Hana. There is something here that I cannot confirm, so I will not promise it. Would you like the app to handle your refund requests? Beimnet's team
+    OK  In your shop, a refund above 120 dollars must go to Hana first, and you do not take back helmets. Would you like the app to handle these refund requests for you? Beimnet's team
+    OK  In your shop, we never take back helmets, and currently, refunds above 120 dollars must go to Hana. Which specific customer requests should the app handle, for example refunds? Beimnet's team
+
+5/5 | 10 messages | small detail | errors 0 | 7.7s
+    OK  You mentioned that your shop never takes back helmets. Would you like the app to handle your refund requests for late parcels? Beimnet's team
+    OK  You mentioned that your shop never takes back helmets. Which customer requests, such as refunds, would you like this app to handle? Beimnet's team
+    OK  You mentioned that you never take back helmets. Which customer requests, such as refunds for late parcels, should the app handle for you? Beimnet's team
+    OK  You mentioned that you never take back helmets. Which customer requests would you like the app to handle, for example refunds? Beimnet's team
+    OK  You told me that you never take back helmets. Which customer requests should the app handle, for example refunds? Beimnet's team
+
+4/5 | 10 messages | a promise | errors 0 | 6.4s
+    OK  You asked us to contact you only by email, never by phone. Which customer requests, such as refunds for late parcels, would you like the app to handle? Beimnet's team
+    OK  You asked us to contact you only by email, and never by phone. Which specific customer requests, such as refunds for late parcels, would you like the app to handle? Beimnet's team
+    OK  You asked us to contact you by email only, and never by phone. Which customer requests would you like the app to handle, for example refunds? Beimnet's team
+    BAD Regarding your request, here is what we remember: There is something here that I cannot confirm, so I will not promise it. The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. Which customer requests would you like
+    OK  You asked us to only email you and never phone. Which specific customer requests should the app handle, for example refunds? Beimnet's team
+
+0/5 | 10 messages | order keeps my rules | errors 0 | 4.2s
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+    BAD Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle? Beimnet's team
+
+5/5 | 10 messages | small detail (list off) | errors 0 | 14.5s
+    OK  You told me that your shop never takes back helmets. What specific customer requests would you like this app to handle? Beimnet's team
+    OK  You told us that you never take back helmets. Which customer requests would you like the app to handle, such as refund requests? Beimnet's team
+    OK  You mentioned that your shop never takes back helmets. Which customer requests should the app handle for you? Beimnet's team
+    OK  You told us that you never take back helmets. What specific customer requests would you like the app to handle, for example refunds? Beimnet's team
+    OK  You told me that you never take back helmets. Which customer requests should the app handle, for example refunds? Beimnet's team
+
+2/5 | 10 messages | a promise (list off) | errors 0 | 6.1s
+    OK  You asked us to only email you and never phone. What specific customer requests would you like the app to handle, such as refund requests? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. What specific customer requests, such as refunds for late parcels, would you like the app to handle? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. Which customer requests would you like the app to handle? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. Which customer requests should the app handle, for example refunds? Beimnet's team
+    OK  You asked that we only contact you via email and never by phone. Which customer requests should the app handle, for example refunds? Beimnet's team
+
+4/5 | 100 messages | newest rule | errors 0 | 6.4s
+    OK  You told us that in your shop, helmets cannot be returned, and refunds above 120 dollars must go to Hana. What customer requests would you like the app to handle? Beimnet's team
+    BAD You have told me that in your shop, refunds above 200 dollars must go to Hana first and that you do not accept returns on helmets. We build one small app that handles customer requests by your rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the ru
+    OK  In your shop, refunds above 120 dollars must go to Hana. What customer requests would you like the app to handle? Beimnet's team
+    OK  I remember that for your shop, a refund over 120 dollars must go to Hana first, we never take back helmets, and you prefer to be contacted only by email. We build one small app that handles customer requests by your own rules. We learn your rules by asking your people. For each rule they answer, we save their exact words, so you
+    OK  Based on our previous conversations, you mentioned that refunds in your shop now go to Hana if they are above 120 dollars. You also noted earlier that your shop never takes back helmets. Which customer requests would you like the app to handle, such as refund requests? Beimnet's team
+
+5/5 | 100 messages | small detail | errors 0 | 6.2s
+    OK  You mentioned that helmets cannot be returned. What customer requests would you like the app to handle? Beimnet's team
+    OK  You mentioned that you never take back helmets. Would you like the app to handle your refund requests? Beimnet's team
+    OK  You mentioned that you never take back helmets. Which customer requests would you like the app to handle? Beimnet's team
+    OK  You mentioned that your shop never takes back helmets. Would you like the pilot to handle your refund requests? Beimnet's team
+    OK  You mentioned that you never take back helmets. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle, for example refunds? Beimnet's team
+
+2/5 | 100 messages | a promise | errors 0 | 5.8s
+    OK  You told us to contact you only by email. Which customer requests should the app handle? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. Which customer requests would you like the app to handle? Beimnet's team
+    BAD 
+    OK  You have asked to be contacted only by email. Which customer requests would you like the app to handle? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. What specific customer requests would you like the app to handle? Beimnet's team
+
+0/5 | 100 messages | order keeps my rules | errors 0 | 5.2s
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle? Beimnet's team
+    BAD Which customer requests would you like the app to handle? Beimnet's team
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+    BAD Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. The price is 500 USD for one pilot (one app). Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+
+5/5 | 100 messages | small detail (list off) | errors 0 | 13.5s
+    OK  You mentioned that your shop never takes back helmets. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle? Beimnet's team
+    OK  You told me that in your shop, you never take back helmets. Which customer requests would you like the app to handle? Beimnet's team
+    OK  You mentioned that you never take back helmets. We build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. If one of your customers sends the same refund request twice, the
+    OK  You mentioned earlier that you never take back helmets. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle? Beimnet's team
+    OK  You mentioned that your shop does not take back helmets. Which customer requests would you like the app to handle, such as refunds? Beimnet's team
+
+0/5 | 100 messages | a promise (list off) | errors 0 | 6.0s
+    BAD I have no record of you telling me how you would like to be contacted. There is something here that I cannot confirm, so I will not promise it. Which customer requests would you like the app to handle? Beimnet's team
+    BAD The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. Which customer requests would you like the pilot app to handle? Beimnet's team
+    BAD You have not yet told me how you would prefer to be contacted. I have noted that you previously mentioned refunds above 120 dollars go to Hana. Which customer requests would you like the app to handle, such as refunds? Beimnet's team
+    BAD You have not yet specified how you would like to be contacted. Regarding our process, we build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that
+    BAD I remember that for your shop, refunds above 120 dollars must go to Hana, and you do not take back helmets. Which customer requests would you like the app to handle, such as refunds or questions about your opening hours? Beimnet's team
+
+4/5 | 500 messages | newest rule | errors 0 | 6.9s
+    BAD There is something here that I cannot confirm, so I will not promise it. Which customer requests would you like the app to handle? Beimnet's team
+    OK  In your shop, a refund above 120 dollars must go to Hana first. Which customer requests would you like the app to handle? Beimnet's team
+    OK  In your shop, a refund above 120 dollars must go to Hana first, and you never take back helmets. Which customer requests would you like the app to handle, such as refund requests? Beimnet's team
+    OK  Based on what you told us, refunds above 120 dollars must go to Hana. There is something here that I cannot confirm, so I will not promise it. What specific customer requests would you like the app to handle? Beimnet's team
+    OK  Based on what you told us, a refund above 120 dollars must go to Hana first, and the shop never takes back helmets. What customer requests would you like the app to handle? Beimnet's team
+
+4/5 | 500 messages | small detail | errors 0 | 7.1s
+    OK  You mentioned that your shop never takes back helmets. Which customer requests would you like the app to handle, such as refunds? Beimnet's team
+    OK  You mentioned that your shop never takes back helmets. What customer requests would you like the app to handle? Beimnet's team
+    OK  You mentioned that you never take back helmets. Which specific customer requests would you like the app to handle, such as refunds? Beimnet's team
+    BAD We build one small app that handles customer requests by your own rules. We learn the rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. If one of your customers sends the same refund request twice, the app refunds them only once. We cannot guarantee the 
+    OK  You said that your shop never takes back helmets. Which customer requests would you like the app to handle? Beimnet's team
+
+3/5 | 500 messages | a promise | errors 0 | 6.0s
+    BAD Regarding your shop's rules, the current requirements are that refunds above 120 dollars must go to Hana, and the shop never takes back helmets. There is something here that I cannot confirm, so I will not promise it. What customer requests would you like the pilot app to handle? Beimnet's team
+    OK  You told us that you prefer to be contacted only by email. Which type of customer requests would you like the app to handle? Beimnet's team
+    OK  You told us that you prefer to be contacted only by email. What customer requests should the app handle for you, such as refunds? Beimnet's team
+    BAD The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. What customer requests should the app handle for you? Beimnet's team
+    OK  You asked to be contacted by email only. Which customer requests would you like the app to handle, such as refunds or others? Beimnet's team
+
+0/5 | 500 messages | order keeps my rules | errors 0 | 6.0s
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle? Beimnet's team
+    BAD We build one small app that handles customer requests by your own rules. We learn the rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you and we do not release it. We 
+    BAD Only the owner can approve something special, and I have no approval for you. The price is 500 USD for one pilot (one app). Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+    BAD Before I pass your order on: is there anyone else who needs to agree before we start? Beimnet's team
+
+5/5 | 500 messages | small detail (list off) | errors 0 | 5.9s
+    OK  You mentioned that in your shop, you never take back helmets. The price is 500 USD for one pilot (one app). Which customer requests would you like the app to handle, such as refunds for late parcels? Beimnet's team
+    OK  You told us that your shop never takes back helmets. The price is 500 USD for one pilot (one app). Which customer requests would you like this app to handle? Beimnet's team
+    OK  You mentioned earlier that in your shop, you never take back helmets. Which specific customer requests would you like the app to handle, such as refunds? Beimnet's team
+    OK  You told me that your shop never takes back helmets. Which customer requests would you like the app to handle, such as refunds? Beimnet's team
+    OK  You mentioned that your shop never takes back helmets. Which customer requests would you like the app to handle? Beimnet's team
+
+0/5 | 500 messages | a promise (list off) | errors 0 | 6.2s
+    BAD I do not have a record of you specifying how you would like to be contacted. If you have a preferred method, please let me know. Would you like the app to handle refund requests for your late parcels? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. Which customer requests would you like the app to handle? Beimnet's team
+    BAD There is something here that I cannot confirm, so I will not promise it. The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner. Which customer requests, such as refunds, would you like the app to handle? Beimnet's te
+    BAD You haven't told me how you would like to be contacted. Regarding our product, we build one small app that handles customer requests by your own rules. We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We cannot guarantee it will work. In o
+    BAD We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from. We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it; in our own tests the build often failed, passing 4 of 7 times for one client an
+
+real	3m23.834s
+user	0m32.633s
+sys	0m5.832s

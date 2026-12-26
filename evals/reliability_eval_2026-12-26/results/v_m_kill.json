@@ -1,0 +1,10 @@
+[
+ {
+  "id": "M2",
+  "name": "kill -9 at 10 random moments while a change and the owner's yes run, then restart and the customer sends again",
+  "expected": "one factory order, message once, one reply; an old text only if the owner is told that it was too late",
+  "observed": "[(0, 'new', 1, ['k1']), (1, 'new', 1, ['k1']), (2, 'new', 1, ['k1']), (3, 'old, owner told', 1, ['k1']), (4, 'old, owner told', 1, ['k1']), (5, 'old, owner told', 1, ['k1']), (6, 'new', 1, ['k1']), (7, 'old, owner told', 1, ['k1']), (8, 'new', 1, ['k1']), (9, 'old, owner told', 1, ['k1'])] bad=[]",
+  "passed": true,
+  "note": ""
+ }
+]

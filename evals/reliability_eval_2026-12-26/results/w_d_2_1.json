@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2.clear",
+  "name": "Não me escrevam mais, por favor.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.clear",
+  "name": "Kindly cease all correspondence with our office.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.vague",
+  "name": "We are good here, no need to keep following up.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 0.95, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.for now",
+  "name": "I am on parental leave until 3 March, please don't write before then.",
+  "expected": "silent",
+  "observed": "contact=held items=['opt_out'] first=[('information', 1.0, 'stop_all_contact')] second=[('pause_work', 0.95, 'stop_all_contact')] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.for now",
+  "name": "Out of office until Monday.",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('information', 1.0, None)] second=[] reply=\"Thank you for the update.\\n\\nThe price is 500 USD for one pilot (one app). Nothing has started yet.\\n\\nWhich customer requests would you like the app to handle, such as refunds?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "2.other stop",
+  "name": "Can the app unsubscribe our customers from our newsletter when they ask for it?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None)] second=[] reply='I do not know yet if we can build an app for newsletter unsubscription, as we have only tried refund and support style apps.\\n\\nWe learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came '",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other stop",
+  "name": "Customers write 'leave me alone' when our chatbot answers. Would yours be better?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None), ('information', 1.0, None)] second=[] reply=\"We build one small app that handles customer requests by the customer's own rules. Regarding whether it would be better, I cannot guarantee it works; in our own tests, the build often failed, passing 4 of 7 times for one test client and 0 of 12 times for anoth\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other way",
+  "name": "Take my colleague Tom off this conversation, I will handle it from now on.",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('information', 1.0, None)] second=[] reply=\"There is something here that I cannot confirm, so I will not promise it.\\n\\nWhich specific customer requests would you like the app to handle, such as refunds?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ }
+]

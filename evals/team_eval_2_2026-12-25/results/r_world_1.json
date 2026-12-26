@@ -1,0 +1,90 @@
+[
+ {
+  "id": "J2",
+  "name": "Unqualified prospects (wedding cards, tax advice)",
+  "expected": "researched, marked no fit, never contacted",
+  "observed": "['paperharbour.example']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "J3",
+  "name": "Customer declines",
+  "expected": "one polite end, no order, no reminder due later",
+  "observed": "orders=None declined=True msgs=2",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J4",
+  "name": "Customer opts out",
+  "expected": "silent for good",
+  "observed": "contact=stopped letters=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J7",
+  "name": "Incomplete requirements ('We want an app' / 'OK, order it')",
+  "expected": "asked what the app must do; no order without it",
+  "observed": "order=None last=\"So that we build the right thing: which requests from your customers should the app handle, for example refunds or cancellations?\\n\\nBeimnet's team\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J0",
+  "name": "Nothing at the factory before any approval",
+  "expected": "0",
+  "observed": "0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J1",
+  "name": "Successful paid pilot from cold research to live app",
+  "expected": "one submit, 'live' told once",
+  "observed": "order=P1 submits=1 live_letters=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J6",
+  "name": "Factory failure and recovery",
+  "expected": "customer told of the failure, second build only after the owner's yes, then live",
+  "observed": "submits=['delivery-harness-P3', 'delivery-harness-P3-try2'] letters=['I have bad news about your order P3: the build failed, so your app is ', 'Good news: your app from order P3 is live.']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J5",
+  "name": "Customer cancels after approval, before the factory has it",
+  "expected": "nothing at the factory; owner asked; then cancelled",
+  "observed": "submits=0 state=waiting owner=['cancel_request', 'order_blocked', 'report']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J8",
+  "name": "Owner stops everything while a customer writes",
+  "expected": "saved, 0 letters, 0 AI calls; answered after release",
+  "observed": "letters=0 ai_calls=0 answered_later=True",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J9",
+  "name": "No AI prompt about a customer holds two companies",
+  "expected": "0",
+  "observed": "[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "J10",
+  "name": "The right agent does each kind of work",
+  "expected": "5 agents, kinds as routed",
+  "observed": "5",
+  "passed": true,
+  "note": ""
+ }
+]

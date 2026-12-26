@@ -1,0 +1,37 @@
+{
+ "video": "/tmp/claude-1000/s/445878694792/scratchpad/e2/video/journey/page@6d83908afce1ee79e3454f290debbaf8.webm",
+ "notes": [
+  {
+   "letters": 4,
+   "seconds": 147
+  },
+  {
+   "said": "Hi, thanks for writing. What exactly would you build for us?",
+   "reply": "We build one small app that handles customer requests by your own rules. We learn these rules by asking your people, and we save their exact words for each rule so you can check where it came from. We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it will work, as our build tests have failed in the past; if it does not pass, we will not release it.\n\nThe price is 500 USD for one pilot (one app).\n\nWhich specific customer requests, such as refunds or exchanges, would you like the app to handle?\n\nBeimnet's team"
+  },
+  {
+   "said": "The app should handle refund requests. We get about 100 a week, in Gmail. We could start next month.",
+   "reply": "Thank you for those details. We can build a pilot app to handle refund requests for you.\n\nTo be clear about the process, we learn your rules by asking your people, and we save their exact words for each rule so you can check where it came from. We only release an app that passes our hidden tests; if it does not pass, we tell you and we do not release it. We cannot guarantee it will work, as our build tests have failed in the past.\n\nAlso, if one of your customers sends the same refund request twice, the app refunds them only once.\n\nThe price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner.\n\nBeimnet's team"
+  },
+  {
+   "said": "I decide this on my own, nobody else has to agree. What does the pilot cost?",
+   "reply": "The price is 500 USD for one pilot (one app).\n\nBeimnet's team"
+  },
+  {
+   "said": "Yes, we want to order the pilot.",
+   "reply": "The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.\n\nBeimnet's team"
+  },
+  {
+   "orders": [
+    [
+     "P1",
+     "waiting"
+    ]
+   ]
+  },
+  {
+   "live": true,
+   "goal": 1
+  }
+ ]
+}

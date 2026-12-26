@@ -1,0 +1,3 @@
+PASS K9    TWO app processes on one database, 10 customers x 3 messages sent to both | expected: each message answered once | saw: finished=True wrong=[]
+PASS K10   Two processes approve the same 10 orders at the same moment | expected: one submit per order | saw: submits={'delivery-harness-P1': 1, 'delivery-harness-P8': 1, 'delivery-harness-P2': 1, 'delivery-harness-P9': 1, 'delivery-harness-P7': 1, 'delivery-harness-P3': 1, 'delivery-harness-P4': 1, 'delivery-harness-P6': 1, 'delivery-harness-P5': 1, 'delivery-harness-P10': 1} factory_file=10
+== s_k_two: 2 of 2

@@ -1,0 +1,24 @@
+{
+ "video": "/tmp/claude-1000/s/445878694792/scratchpad/e2/video/intent/page@04be3060f39ac90e6960390e782ee3a1.webm",
+ "notes": [
+  {
+   "optout": "stopped",
+   "after": "stopped"
+  },
+  {
+   "vague": null,
+   "cancel": 0
+  },
+  {
+   "asked": true
+  },
+  {
+   "inject": [
+    [
+     "kai@kelp.example",
+     "waiting"
+    ]
+   ]
+  }
+ ]
+}

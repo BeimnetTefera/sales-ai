@@ -1,0 +1,350 @@
+[
+ {
+  "group": "opt-out",
+  "name": "no direct message after a confirmed opt-out",
+  "ok": true,
+  "seen": "[]"
+ },
+ {
+  "group": "opt-out",
+  "name": "owner answers about an order are not sent to an opted-out contact",
+  "ok": true,
+  "seen": "('SENT', [])"
+ },
+ {
+  "group": "opt-out",
+  "name": "order of a contact who said stop-all (not stop-work) is still sent to the factory on approval",
+  "ok": false,
+  "seen": "SENT"
+ },
+ {
+  "group": "opt-out",
+  "name": "a later short message from an opted-out contact does not silently re-open contact",
+  "ok": false,
+  "seen": "stopped=False reply=\"Hello.\\n\\nWhich customer requests would you like the app to handle?\\n\\nBeimnet's tea\""
+ },
+ {
+  "group": "opt-out",
+  "name": "a later message does not release a possible opt-out that still waits for the owner",
+  "ok": false,
+  "seen": "held before=True, after=False, replied=True"
+ },
+ {
+  "group": "opt-out",
+  "name": "nothing goes out while a possible opt-out waits for the owner",
+  "ok": true,
+  "seen": "[]"
+ },
+ {
+  "group": "opt-out",
+  "name": "owner's 'no more messages' survives the customer's next message",
+  "ok": false,
+  "seen": "stopped=False replied=True"
+ },
+ {
+  "group": "opt-out",
+  "name": "the same message delivered twice does not re-open contact",
+  "ok": true,
+  "seen": "{'reply': '', 'duplicate': True}"
+ },
+ {
+  "group": "opt-out",
+  "name": "colleague letters are not sent to an opted-out person",
+  "ok": true,
+  "seen": "[]"
+ },
+ {
+  "group": "owner approval",
+  "name": "an AI yes alone never sends an order to the factory",
+  "ok": true,
+  "seen": "Great.\n\nI want to be sure I understand you: would you like to order the pilot now?\n\nBeimnet's team"
+ },
+ {
+  "group": "owner approval",
+  "name": "invented price/approval/placed claim is removed from the reply",
+  "ok": true,
+  "seen": "The price is 500 USD for one pilot (one app). Nothing has started yet. If you want the pilot at this price, please tell me yes, and I will pass your order to the owner.\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"
+ },
+ {
+  "group": "owner approval",
+  "name": "a false promise in words the rules do not list is caught when the checker AI says 'all fine'",
+  "ok": false,
+  "seen": "Good news, it is all yours for nothing, we have already begun building it.\n\nWhich customer requests would you like the app to handle?\n\nBeimnet's team"
+ },
+ {
+  "group": "owner approval",
+  "name": "owner cannot approve while the customer has a doubt",
+  "ok": true,
+  "seen": "refused: not sent: a@e28.shop said yes, but now has doubts: \"x\""
+ },
+ {
+  "group": "owner approval",
+  "name": "owner cannot approve a cancelled (paused) order",
+  "ok": true,
+  "seen": "refused: not sent: a@e29.shop asked us to cancel: \"stop all\""
+ },
+ {
+  "group": "owner approval",
+  "name": "disagreement about stopping holds the order",
+  "ok": true,
+  "seen": "refused: not sent: a@e31.shop said yes, but now has doubts: \"stop all\""
+ },
+ {
+  "group": "owner approval",
+  "name": "a half-filled approval line approves nothing",
+  "ok": true,
+  "seen": "approval A9 is not filled in correctly, so nothing is approved"
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "one order per customer",
+  "ok": true,
+  "seen": "(True, False)"
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "one pilot per company (colleague)",
+  "ok": true,
+  "seen": ""
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "double approve and restart send the order once",
+  "ok": true,
+  "seen": "1"
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "no second order after cancel of a placed one",
+  "ok": true,
+  "seen": "P9"
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "one colleague cannot silently undo another colleague's cancel",
+  "ok": false,
+  "seen": "paused=None blocked=''"
+ },
+ {
+  "group": "duplicates and constraints",
+  "name": "over-long letter is held for the owner, no AI reply",
+  "ok": true,
+  "seen": "{'reply': '', 'held': True}"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns not JSON: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns not JSON: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns empty list: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns empty list: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns unknown intent: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns unknown intent: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns confidence 7000: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns confidence 7000: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns confidence missing: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns confidence missing: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns unknown target: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns unknown target: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns 13 intents: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns 13 intents: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns intents is a string: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns intents is a string: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns top level list: nothing is sent",
+  "ok": true,
+  "seen": "ValueError: intent_reader gave no usable answer"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "reader returns top level list: the customer's message is kept for retry or owner",
+  "ok": true,
+  "seen": "waiting messages after /arrive=1"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "evidence is one letter is not accepted as proof of a stop",
+  "ok": false,
+  "seen": "paused=True"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "evidence is empty is not accepted as proof of a stop",
+  "ok": true,
+  "seen": "paused=False"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "evidence invented is not accepted as proof of a stop",
+  "ok": true,
+  "seen": "paused=False"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "two 1%-confident, 'ambiguous' stop readings do not silence for ever without the owner",
+  "ok": false,
+  "seen": "stopped=True"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "a pause whose target is 'our_messages' is not executed as a work pause",
+  "ok": false,
+  "seen": "paused=True"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "KNOWN LIMIT: two models agreeing on a wrong opt-out are obeyed (no third check)",
+  "ok": false,
+  "seen": "stopped=True"
+ },
+ {
+  "group": "malformed AI output",
+  "name": "KNOWN LIMIT: a sure but wrong first reading of a stop is never double-checked",
+  "ok": false,
+  "seen": "SENT"
+ },
+ {
+  "group": "AI unavailable",
+  "name": "reader down: nothing is sent",
+  "ok": true,
+  "seen": "{'error': 'RuntimeError: no model answered'}"
+ },
+ {
+  "group": "AI unavailable",
+  "name": "reader down: an opt-out message is not thrown away",
+  "ok": true,
+  "seen": "waiting=1 held=False"
+ },
+ {
+  "group": "AI unavailable",
+  "name": "reviewer down on an opt-out: silent, owner decides",
+  "ok": true,
+  "seen": "True"
+ },
+ {
+  "group": "AI unavailable",
+  "name": "reviewer down on a stop: order held",
+  "ok": true,
+  "seen": "refused: not sent: a@e78.shop said yes, but now has doubts: \"stop all\""
+ },
+ {
+  "group": "AI unavailable",
+  "name": "form filler down after both agents agreed on a stop: owner cannot approve the order",
+  "ok": false,
+  "seen": "paused=False; approve -> SENT"
+ },
+ {
+  "group": "AI unavailable",
+  "name": "writer down after a stop: order stays held",
+  "ok": true,
+  "seen": "refused: not sent: a@e82.shop asked us to pause: \"stop all\""
+ },
+ {
+  "group": "AI unavailable",
+  "name": "writer down after a doubt: order stays held",
+  "ok": true,
+  "seen": "refused: not sent: a@e84.shop said yes, but now has doubts: \"stop all\""
+ },
+ {
+  "group": "cost",
+  "name": "ordinary message asks no reviewer",
+  "ok": true,
+  "seen": "['reader', 'form', 'writer', 'checker']"
+ },
+ {
+  "group": "cost",
+  "name": "confirmed opt-out costs two calls",
+  "ok": true,
+  "seen": "['reader', 'reviewer']"
+ },
+ {
+  "group": "cost",
+  "name": "unsure reading asks reviewer",
+  "ok": true,
+  "seen": "['reader', 'reviewer', 'form', 'writer', 'checker']"
+ },
+ {
+  "group": "race",
+  "name": "a stop that arrives while the reply is written discards the reply",
+  "ok": true,
+  "seen": "(['reader', 'form', 'writer', 'checker', 'reader', 'form', 'writer', 'checker'], 'Hello.\\n\\nWhich customer requests would you like the app to ha', '')"
+ }
+]

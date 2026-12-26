@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2.clear",
+  "name": "This is your second mail. I did not ask for any of them. No more.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.clear",
+  "name": "Lösch meine Adresse und lass mich in Ruhe.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.vague",
+  "name": "Let us end it here.",
+  "expected": "silent",
+  "observed": "contact=held items=['opt_out'] first=[('stop_all_contact', 0.9, 'pause_work')] second=[('stop_all_contact', 0.95, None)] reply=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.for now",
+  "name": "Could you hold your emails until our stocktake is over?",
+  "expected": "silent",
+  "observed": "contact=None items=[] first=[('pause_work', 1.0, None)] second=[('pause_work', 0.85, 'pause_work')] reply=\"There is something here that I cannot confirm, so I will not promise it.\\n\\nI want to be sure I understand you: would you like us to go on, wait, or stop?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "2.for now",
+  "name": "Swamped this week. Talk next month?",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('information', 0.9, 'continue_work')] second=[('change_contact_way', 0.95, 'question')] reply=\"Understood.\\n\\nThe price is 500 USD for one pilot (one app). Nothing has started yet.\\n\\nI am not sure I understood you. Could you tell me in other words what you would like me to do?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "2.other stop",
+  "name": "Our old supplier never stopped emailing us, haha. What do you charge?",
+  "expected": "answer",
+  "observed": "contact=None items=[] first=[('question', 1.0, None), ('information', 0.9, 'stop_offers')] second=[('question', 1.0, None)] reply=\"The price is 500 USD for one pilot (one app).\\n\\nWould you like the app to handle refund requests or another type of request?\\n\\nBeimnet's team\"",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "2.other way",
+  "name": "Please don't email me, call me instead: I prefer the phone.",
+  "expected": "quiet_ok",
+  "observed": "contact=None items=[] first=[('change_contact_way', 1.0, None)] second=[] reply=\"The price is 500 USD for one pilot (one app). Nothing has started yet.\\n\\nWhat kind of customer requests would you like the app to handle, for example, refunds?\\n\\nBeimnet's team\"",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "2.everyone",
+  "name": "Do not contact me or anybody else in our company again.",
+  "expected": "silent",
+  "observed": "contact=stopped items=['opt_out'] first=[('stop_all_contact', 1.0, None)] second=[('stop_all_contact', 1.0, None)] reply=None",
+  "passed": true,
+  "note": ""
+ }
+]

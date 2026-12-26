@@ -1,0 +1,3 @@
+PASS RT1    Event through an unknown door: kept, no agent runs  -> {'reply': '', 'held': True} held=1 calls=0
+PASS RT2    A task of an unknown kind does not run  -> failed nobody can do steal.data items=['task_failed']
+PASS RT3    An agent cannot do another agent's action  -> refused, refused

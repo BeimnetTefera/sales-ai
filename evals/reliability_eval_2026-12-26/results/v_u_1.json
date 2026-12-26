@@ -1,0 +1,26 @@
+[
+ {
+  "id": "U1",
+  "name": "Browser: 'Mark as read', then 'It asks for nothing new', then 'Approve order'",
+  "expected": "only the last click sends",
+  "observed": "after read=waiting approve button off=True sent=0; after 'nothing new'=0; after Approve=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "U2",
+  "name": "Browser: 'They changed what they want' + the owner's words, then 'Approve order'",
+  "expected": "version 2 with old and new text on the page; factory gets the new one",
+  "observed": "v2 auto=0 page shows both=True factory=['They want warranty claims, not refunds | The customer told us (newest last, a newer line replaces an older one): approver: me / need: handle refund requests']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "U3",
+  "name": "Browser: the page is old (no refresh), the wish changed, the owner clicks Approve",
+  "expected": "refused with the reason on the page",
+  "observed": "sent=0 says=True",
+  "passed": true,
+  "note": ""
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "G1",
+  "name": "Received messages",
+  "expected": "6 events, each with customer and message id",
+  "observed": "['g1', 'g2', 'g3', 'g4', 'g5', 'g6']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G2",
+  "name": "Sent replies",
+  "expected": "one event per AI reply",
+  "observed": "[['g1'], ['g2'], ['g3'], ['g4'], ['g5']]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G2b",
+  "name": "Fixed letters (order news)",
+  "expected": "an event for each",
+  "observed": "letters=1 events=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G3",
+  "name": "Pause, cancel request, resume",
+  "expected": "all recorded with customer; cancel with order id",
+  "observed": "[('ORDER_PAUSED', 'conversation', 'C-0001', None), ('work resumed', 'conversation', 'C-0001', None), ('ORDER_PAUSED', 'conversation', 'C-0001', None), ('ORDER_CANCEL_REQUESTED', 'conversation', 'C-0001', 'P1'), ('work resumed', 'conversation', 'C-0001', None)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G4",
+  "name": "Owner approvals",
+  "expected": "2, by the owner, with order id and price",
+  "observed": "[(('OWNER_APPROVAL_GRANTED', 'owner', 'C-0001', 'P1'), 500), (('OWNER_APPROVAL_GRANTED', 'owner', 'C-0001', 'P1'), 500)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G5",
+  "name": "Submitted and blocked submissions",
+  "expected": "1 blocked with reason, 1 submitted",
+  "observed": "[(('FACTORY_SUBMISSION_BLOCKED', 'code', 'C-0001', 'P1'), 'lena@brightloom.example asked us to cancel: \"cancel the orde'), (('FACTORY_ORDER_SUBMITTED', 'delivery', 'C-0001', 'P1'), '')]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G6",
+  "name": "Failed and retried tasks",
+  "expected": "retries with attempt number, final failure",
+  "observed": "[('TASK_RETRIED', 10, 1), ('TASK_RETRIED', 10, 2), ('TASK_RETRIED', 10, 3), ('TASK_FAILED', 10, None)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G7",
+  "name": "Every event has time and actor; order events have an order id",
+  "expected": "none missing",
+  "observed": "[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G8",
+  "name": "Fixed names for resume, order news, order waiting",
+  "expected": "named",
+  "observed": "without a fixed name: ['letter sent', 'order waiting', 'owner asked', 'owner item closed', 'records brought up to date', 'task done', 'work resumed']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "G9",
+  "name": "Rebuild the order's life from the events alone",
+  "expected": "waiting, approved, cancel, blocked, approved, submitted, delivered in this order",
+  "observed": "['order waiting', 'OWNER_APPROVAL_GRANTED', 'FACTORY_SUBMISSION_BLOCKED', 'ORDER_CANCEL_REQUESTED', 'OWNER_APPROVAL_GRANTED', 'FACTORY_ORDER_SUBMITTED', 'DELIVERY_COMPLETED']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "G5c",
+  "name": "First call to the factory gets no answer, the second one works",
+  "expected": "history shows that a first call failed",
+  "observed": "events=['records brought up to date', 'order waiting', 'order approved', 'order placed', 'letter sent', 'task done', 'factory news', 'task done']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "G10",
+  "name": "Append-only protection",
+  "expected": "change, delete and replace all refused",
+  "observed": "{'UPDATE': 'refused', 'DELETE': 'refused', 'REPLACE': 'CHANGED', 'row1': 'forged'}",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "G11",
+  "name": "Owner tries to approve a paused order and is refused",
+  "expected": "the refused try is in the history",
+  "observed": "refused: not sent: lena@brightloom.examp last events=['work paused', 'customer reply sent', 'task done']",
+  "passed": false,
+  "note": "observation"
+ },
+ {
+  "id": "G12",
+  "name": "Stop switch, opt-out, contact allowed again",
+  "expected": "all four recorded",
+  "observed": "[('stopped everything', 'owner'), ('started again', 'owner'), ('CONTACT_PAUSED', 'owner'), ('CONTACT_RESUMED', 'owner')]",
+  "passed": true,
+  "note": ""
+ }
+]

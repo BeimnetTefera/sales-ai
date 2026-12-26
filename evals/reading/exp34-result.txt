@@ -1,0 +1,15 @@
+C: worked 10/10, details 100/100, missed {}, seconds [4, 4, 5, 4, 2, 4, 2, 8, 16, 3]
+   contradictions, out of 5: {'unclear: only contact me by email / call me on my phone': 5, 'changed: 14 days / 30 days': 5, 'unclear: build it for us / do not want you to build': 5} 
+   other pairs it flagged: {} 
+   errors: []
+E: worked 10/10, details 95/100, missed {'bank number mistake': 5}, seconds [7, 7, 8, 7, 8, 11, 7, 21, 8, 7]
+   contradictions, out of 5: {'unclear: only contact me by email / call me on my phone': 5, 'changed: 14 days / 30 days': 5, 'unclear: build it for us / do not want you to build': 5} 
+   other pairs it flagged: {} 
+   errors: []
+removed c-omar2 ['Broken chairs cost 18\u202f€ each.']
+removed c-sara1 ['They could spend maybe 400\u202feuros this quarter.']
+{'gemini-3.8-flash': 20}
+
+real	0m36.025s
+user	0m1.032s
+sys	0m0.420s

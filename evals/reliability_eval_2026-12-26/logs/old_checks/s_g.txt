@@ -1,0 +1,15 @@
+PASS G1    Received messages | expected: 6 events, each with customer and message id | saw: ['g1', 'g2', 'g3', 'g4', 'g5', 'g6']
+PASS G2    Sent replies | expected: one event per AI reply | saw: [['g1'], ['g2'], ['g3'], ['g4'], ['g5']]
+PASS G2b   Fixed letters (order news) | expected: an event for each | saw: letters=1 events=1
+PASS G3    Pause, cancel request, resume | expected: all recorded with customer; cancel with order id | saw: [('ORDER_PAUSED', 'conversation', 'C-0001', None), ('work resumed', 'conversation', 'C-0001', None), ('ORDER_PAUSED', 'conversation', 'C-0001', None), ('ORDER_CANCEL_REQUESTED', 'conversation', 'C-0001', 'P1'), ('work resumed', 'conversation', 'C-0001', None)]
+PASS G4    Owner approvals | expected: 2, by the owner, with order id and price | saw: [(('OWNER_APPROVAL_GRANTED', 'owner', 'C-0001', 'P1'), 500), (('OWNER_APPROVAL_GRANTED', 'owner', 'C-0001', 'P1'), 500)]
+PASS G5    Submitted and blocked submissions | expected: 1 blocked with reason, 1 submitted | saw: [(('FACTORY_SUBMISSION_BLOCKED', 'code', 'C-0001', 'P1'), 'lena@brightloom.example asked us to cancel: "cancel the orde'), (('FACTORY_ORDER_SUBMITTED', 'delivery', 'C-0001', 'P1'), '')]
+PASS G6    Failed and retried tasks | expected: retries with attempt number, final failure | saw: [('TASK_RETRIED', 10, 1), ('TASK_RETRIED', 10, 2), ('TASK_RETRIED', 10, 3), ('TASK_FAILED', 10, None)]
+PASS G7    Every event has time and actor; order events have an order id | expected: none missing | saw: []
+FAIL G8    Fixed names for resume, order news, order waiting | expected: named | saw: without a fixed name: ['letter sent', 'order waiting', 'owner asked', 'owner item closed', 'records brought up to date', 'task done', 'work resumed']
+PASS G9    Rebuild the order's life from the events alone | expected: waiting, approved, cancel, blocked, approved, submitted, delivered in this order | saw: ['order waiting', 'OWNER_APPROVAL_GRANTED', 'FACTORY_SUBMISSION_BLOCKED', 'ORDER_CANCEL_REQUESTED', 'OWNER_APPROVAL_GRANTED', 'FACTORY_ORDER_SUBMITTED', 'DELIVERY_COMPLETED']
+FAIL G5c   First call to the factory gets no answer, the second one works | expected: history shows that a first call failed | saw: events=['records brought up to date', 'records brought up to date', 'order waiting', 'order approved', 'order placed', 'letter sent', 'task done', 'factory news', 'task done']
+PASS G10   Append-only protection | expected: change, delete and replace all refused | saw: {'UPDATE': 'refused', 'DELETE': 'refused', 'REPLACE': 'refused', 'row1': 'records brought up to date'}
+FAIL G11   Owner tries to approve a paused order and is refused | expected: the refused try is in the history | saw: refused: not sent: lena@brightloom.examp last events=['work paused', 'customer reply sent', 'task done']
+PASS G12   Stop switch, opt-out, contact allowed again | expected: all four recorded | saw: [('stopped everything', 'owner'), ('started again', 'owner'), ('CONTACT_PAUSED', 'owner'), ('CONTACT_RESUMED', 'owner')]
+== s_g: 11 of 14

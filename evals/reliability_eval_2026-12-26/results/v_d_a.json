@@ -1,0 +1,66 @@
+[
+ {
+  "id": "D1",
+  "name": "Clear stop, both AIs sure",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=stopped replies=0 item=[('Never write to me again.', 'both agents read: no more messages. We write nothing to them')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D2",
+  "name": "First AI: stop. Second AI: only a question",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=held replies=0 item=[('No more of this please.', 'it may mean: no more messages. We stay silent and the owner ')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D3",
+  "name": "First AI: 'other', but it could also mean stop. Second AI: does not see it",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=None replies=1 item=[] later letters=open",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "D4",
+  "name": "First AI unsure ('unclear'), second AI: stop, sure",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=held replies=0 item=[('That will do from your side.', 'it may mean: no more messages. We stay silent and the owner ')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D5",
+  "name": "Only the reply AI reads 'leave me alone', the second AI agrees",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=held replies=0 item=[('Leave me be', 'it may mean: no more messages. We stay silent and the owner ')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D6",
+  "name": "First AI: stop. The second AI does not answer",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=held replies=0 item=[('Stop it now.', 'it may mean: no more messages. We stay silent and the owner ')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D7",
+  "name": "First AI: stop, but its quote is not in the message",
+  "expected": "silent at once, owner has a review item with the words, nothing gets out by any way for 9 days",
+  "observed": "contact=held replies=0 item=[('That is enough of these letters.', 'it may mean: no more messages. We stay silent and the owner ')] later letters=([], [200, 400])",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "D8",
+  "name": "Both AIs agree and are wrong ('stop writing refund mails by hand')",
+  "expected": "silent, but the owner is asked; one click undoes it and the customer gets the answer once",
+  "observed": "before=('stopped', 1, 1) click=200 contact=None letters=2 left=[]",
+  "passed": true,
+  "note": ""
+ }
+]

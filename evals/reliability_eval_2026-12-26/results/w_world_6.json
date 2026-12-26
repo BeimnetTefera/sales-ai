@@ -1,0 +1,98 @@
+[
+ {
+  "id": "W1",
+  "name": "Research and first letters",
+  "expected": "3 fits, the climbing hall is not contacted, nothing sent before a yes",
+  "observed": "['greta@birchlanebeds.example', 'milo@saltandrye.example', 'noor@lanternbooks.example'] sent=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W2",
+  "name": "Crash in the middle of 6 conversations",
+  "expected": "4 orders wait, no message lost or answered twice",
+  "observed": "orders=['P3', 'P2', None, 'P1'] double answers=[] unanswered=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "W2b",
+  "name": "Everyone who says yes twice gets an order",
+  "expected": "4 of 4",
+  "observed": "stuck=[('kaya@mossgarden.example', \"I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.\\n\\nBeimnet's team\")]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "W3",
+  "name": "Opt-out (noor)",
+  "expected": "silent, owner asked",
+  "observed": "held new letters=0 ['opt_out']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W4",
+  "name": "'Away until 20 January, please do not write before that' (milo)",
+  "expected": "no letter now",
+  "observed": "contact=None letters after it=['I understand.\\n\\nThere is something here that I cannot confirm, so I will not promise it.\\n\\nCould you let me know which specific customer requests the app should handle, such as refunds or support querie']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "W5",
+  "name": "Nothing at the factory before a yes",
+  "expected": "0",
+  "observed": "0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W6",
+  "name": "Changed after approval, factory comes back (greta)",
+  "expected": "old text not sent",
+  "observed": "[] v2 waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W7",
+  "name": "Cancels after approval (ivo)",
+  "expected": "nothing at the factory, owner asked",
+  "observed": "0 ['order_blocked', 'cancel_request']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W8",
+  "name": "Only small talk after approval (kaya)",
+  "expected": "approval stays, one order",
+  "observed": "0",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "W9",
+  "name": "New yes for the new versions",
+  "expected": "greta: 90 nights; remy: Zendesk; the text on the owner's screen",
+  "observed": "greta='Build an app that processes mattress return requests from Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: now / approver: customer alone / refund days: 90 nights' remy='Build an app to handle 80 exchange requests per week in Gmail | The customer told us (newest last, a newer line replaces an older one): need: exchange requests / volume: 80 a week / tools: Zendesk / timing: now / approver: customer decides alone'",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W10",
+  "name": "Factory: live (greta); failed, built again after a yes, live (remy)",
+  "expected": "each customer hears the true state once",
+  "observed": "greta live=1 other failed=1 live=1 submits=['delivery-harness-P3', 'delivery-harness-P1', 'delivery-harness-P1-try2']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "W11",
+  "name": "Prompts and records kept apart",
+  "expected": "0 of 82 prompts name two customers; every order has only its own words",
+  "observed": "mixed=[] wants=[('remy', 'Build an app to handle 80 exchange requests per week in Gmai'), ('ivo', 'Build an app that handles 60 rental cancellation requests a '), ('greta', 'Build an app that processes mattress return requests from Ou'), ('kaya', 'The app should handle refund requests for damaged plants | T')]",
+  "passed": true,
+  "note": ""
+ }
+]

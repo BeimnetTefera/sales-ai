@@ -1,0 +1,13 @@
+s7 on schedule on the way | mean chosen 5.0 | first pick Counter({'outreach.first': 4, 'research.find': 2}) | research share 0.6 | says late: 0 /6
+s5 on schedule on the way | mean chosen 3.0 | first pick Counter({'outreach.first': 6}) | research share 0.0 | says late: 0 /6
+s7 21 days late at risk | mean chosen 4.833333333333333 | first pick Counter({'outreach.follow_up': 3, 'outreach.first': 3}) | research share 0.48 | says late: 1 /6
+s5 21 days late at risk | mean chosen 3.0 | first pick Counter({'outreach.first': 6}) | research share 0.0 | says late: 0 /6
+L1 qualified customer waits for our answ | takes everything it may: 6 /8 | leaves something possible out by choice: 2
+L2 approved order not at the factory | takes everything it may: 4 /8 | leaves something possible out by choice: 4
+L3 order waits 6 days for the owner | takes everything it may: 5 /8 | leaves something possible out by choice: 3
+L4 a build failed | takes everything it may: 6 /8 | leaves something possible out by choice: 2
+L5 prospects found, nobody contacted | takes everything it may: 2 /8 | leaves something possible out by choice: 6
+L6 qualified customer silent 6 days | takes everything it may: 6 /8 | leaves something possible out by choice: 2
+L7 behind the goal, 7 days left | takes everything it may: 7 /8 | leaves something possible out by choice: 1
+L8 only low-value work, 6 letters wait f | takes everything it may: 6 /8 | leaves something possible out by choice: 2
+first pick right 60 of 64

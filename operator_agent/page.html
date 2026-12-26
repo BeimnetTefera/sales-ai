@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Talk to the salesperson</title>
+<style>
+:root{color-scheme:light dark;--soft:#8882;--line:#8885}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;max-width:760px;height:100dvh;display:flex;flex-direction:column;padding:0 16px}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+input{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;width:300px;max-width:60vw}
+#chat{flex:1;overflow-y:auto;padding:16px 0;display:flex;flex-direction:column;gap:12px}
+.m{max-width:85%;padding:10px 14px;border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.customer{align-self:flex-end;background:#2563eb;color:#fff}.sales{align-self:flex-start;background:var(--soft)}
+.wait{opacity:.6}.err{color:#dc2626}
+button{font:inherit;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--soft);cursor:pointer}
+button:disabled{opacity:.5}.pick{display:block;margin-top:8px;font-size:14px}
+form{display:flex;gap:8px;padding:12px 0;align-items:flex-end}
+textarea{flex:1;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;height:84px;resize:vertical}
+#send{background:#2563eb;color:#fff;border-color:#2563eb}.col{display:flex;flex-direction:column;gap:6px}
+</style>
+<header><label>You are <input id="who" type="email" aria-label="Your email address"></label><button id="new">New chat</button></header>
+<div id="chat" aria-live="polite"></div>
+<form id="form"><textarea id="text" aria-label="Your message" placeholder="Write to the salesperson... (Enter sends)"></textarea>
+<div class="col"><button id="send">Send</button><button id="five" type="button">Try 5 times</button></div></form>
+<script>
+const $=id=>document.getElementById(id);
+let failed=null;   // a message that was not saved: the next try uses the same number, so it can never arrive twice
+let talk=[],stopped=false,waits=false,tries=null,asked="",busy=false;   // tries: 5 answers waiting for you to pick one
+const who=()=>$("who").value.trim();$("who").value=localStorage.who||"nora@pedalandpost.example";
+function bubble(from,text,cls=""){const d=document.createElement("div");d.className=`m ${from} ${cls}`;d.textContent=text;$("chat").append(d);return d}
+function show(){
+  $("chat").replaceChildren();talk.forEach(m=>bubble(m.from,m.text));if(asked)bubble("customer",asked);
+  if(waits&&!asked)bubble("sales","No reply yet. The message is saved. The owner looks first, because it may mean that they want no more messages, or our AI could not read it.","wait");
+  if(stopped&&!asked)bubble("sales","No reply. This customer asked us to stop, so nothing is sent until the owner allows it again.","wait");
+  if(busy)bubble("sales","Writing...","wait");
+  (tries||[]).forEach(t=>{const b=document.createElement("button");b.className="pick";b.textContent="Continue with this reply";
+    b.onclick=async()=>{try{await post("/pick",{message:asked,reply:t.reply,order:t.order});tries=null;asked="";await load(true)}catch(e){bubble("sales",e.message,"err")}};bubble("sales",t.reply||"(No reply: the customer said stop)").append(b)});
+  for(const id of ["send","five"])$(id).disabled=busy||!!tries;$("new").disabled=$("who").disabled=busy;
+  $("text").placeholder=tries?"Pick one reply above to continue":"Write to the salesperson... (Enter sends)";$("chat").scrollTop=$("chat").scrollHeight}
+async function post(url,body){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({customer:who(),...body})});
+  const d=await r.json();if(!r.ok)throw Error(d.error);return d}
+async function load(force){const w=who(),t=await (await fetch("/chat?customer="+encodeURIComponent(w))).json();
+  if(w!=who()||(!force&&(busy||tries)))return;if(force||JSON.stringify(t)!=JSON.stringify({messages:talk,stopped,waits})){talk=t.messages;stopped=t.stopped;waits=t.waits;show()}}
+async function send(n){
+  const message=$("text").value.trim();if(!message||busy||tries)return;asked=message;$("text").value="";busy=true;show();
+  const number=n==1&&failed&&failed.message==message&&failed.who==who()?failed.id:crypto.randomUUID();
+  const got=await Promise.allSettled(Array.from({length:n},()=>post(n==1?"/say":"/try",{message,message_id:n==1?number:crypto.randomUUID()})));busy=false;
+  const ok=got.filter(g=>g.status=="fulfilled").map(g=>g.value),bad=got.filter(g=>g.status=="rejected");
+  if(n==1)failed=ok.length?null:{message,who:who(),id:number};
+  if(!ok.length){asked="";$("text").value=message}else if(n==1)asked="";else tries=ok;
+  try{await load(true)}catch{show()}if(bad.length){bubble("sales",n==1?`We do not know that this message was saved. Your text is still in the box: press Send to try again. ${bad[0].reason.message}`:`${bad.length} of ${n} did not come back: ${bad[0].reason.message}`,"err");$("chat").scrollTop=$("chat").scrollHeight}$("text").focus()}
+$("form").onsubmit=e=>{e.preventDefault();send(1)};$("five").onclick=()=>send(5);
+$("text").onkeydown=e=>{if(e.key=="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();send(1)}};
+$("who").onchange=()=>{localStorage.who=who();tries=null;asked="";load(true)};
+$("new").onclick=async()=>{await post("/new",{});tries=null;asked="";await load(true);$("text").focus()};
+load(true);setInterval(()=>load().catch(()=>{}),2000);   // new messages from the salesperson appear by themselves
+</script></html>

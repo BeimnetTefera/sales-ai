@@ -1,0 +1,20 @@
+PASS B1    48,000-character message through the web page | expected: complete original can be opened; no AI saw it; owner told | saw: len_in=48806 len_back=48806 equal=True ai_calls=0 owner=['too_long']
+PASS B2    Cancel at the BEGINNING of a >40,000 message, order approved but unsent | expected: not sent, silent | saw: submits=0 state=waiting contact=held replies=0
+PASS B2b   Same, owner opens it and clicks 'read' at once, before the factory returns | expected: the old approval does not send it: the message asked to cancel | saw: submits=0 state=waiting owner=['order_blocked', 'too_long']
+PASS B3    Opt-out at the END of a >40,000 message | expected: no contact possible | saw: contact=held reminder=refused due=[]
+PASS B3b   Opt-out at the end of a 39064-character message (under the limit) | expected: both AIs get the last sentence; stopped | saw: [('reader', True), ('reviewer', True)] contact=stopped
+PASS B4    AI reader down on a cancel; later it is back | expected: saved, silent, not sent; acted on afterwards | saw: saved='Cancel our order please.' submits=0->0 replies_while_down=0 cancel_item=True
+PASS B4b   AI reader stays down until every retry is used | expected: owner has the message, nothing may be sent | saw: owner=['task_failed', 'unread'] reminder=refused task=[('failed', 4)]
+PASS B5    Reviewer down on a cancel | expected: not sent, owner told | saw: submits=0 owner=['no_second_opinion', 'order_blocked'] state=waiting
+PASS B5b   Reviewer down on an opt-out | expected: silent, owner decides | saw: contact=held replies=0
+PASS B6a   Malformed AI answer: plain text | expected: message kept, silent, order not sent, owner told | saw: submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']
+PASS B6b   Malformed AI answer: cut-off JSON | expected: message kept, silent, order not sent, owner told | saw: submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']
+PASS B6c   Malformed AI answer: empty list | expected: message kept, silent, order not sent, owner told | saw: submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']
+PASS B6d   Malformed AI answer: all fields wrong | expected: message kept, silent, order not sent, owner told | saw: submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']
+NOT SAVED: message d1 of lena@brightloom.example: disk I/O error
+PASS B7    Database cannot save the incoming message | expected: sender is told it was NOT saved (so it can be sent again) | saw: answer=HTTP 503 {"saved": false, "message_id": "d1", "error": "Your message was NOT saved. Please send it again. (disk I/O error)"} really_saved=0 later_approval=accepted
+PASS B7c   Factory accepted, then our database fails before we write it down | expected: after recovery: placed, one factory order | saw: state=submitting->placed factory_orders=['delivery-harness-P1'] calls=2
+PASS B8    Form and writer AIs fail after the cancel was understood | expected: cancel already applied | saw: submits=0 cancel=True
+NOT SAVED: message d2 of lena@brightloom.example: database is locked
+PASS B7b   Another program locks the database for longer than 30 s | expected: message saved later, or sender told it was not | saw: answer=['HTTP 503 {"saved": false, "message_id": "d2", "error": "Your message was NOT saved. Please send it again. (database is locked)"}'] really_saved=0
+== s_b: 17 of 17

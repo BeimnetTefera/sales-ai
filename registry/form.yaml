@@ -1,0 +1,11 @@
+# What we need to know about a company. The code picks the next empty box, the AI only words the question.
+# ask: a number = its turn. before_order = asked once, when they say yes. never = we save it if they say it, we do not ask.
+# A rule of their shop ("refund days", "gift cards") gets its own box, "rule: <name>", when a customer mentions it. Sales never asks for those.
+max_tries: 2   # after this many questions without an answer the box is "open", and the owner sees it
+boxes:
+  need: {ask: 1, means: "which customer requests the app should handle, for example refunds (just 'an app' or 'a product' is not an answer)", again: "So that we build the right thing: which requests from your customers should the app handle, for example refunds or cancellations?", question: "Which customer requests would you like the app to handle?"}
+  volume: {ask: 2, means: how many of these requests they get in a day or week, question: "About how many of these requests do you get in a week?"}
+  tools: {ask: 3, means: where the requests arrive (which mailbox or tool), question: "Where do these requests arrive today, for example in Gmail or Outlook?"}
+  timing: {ask: 4, means: when they would like to start, question: "When would you like to start?"}
+  budget: {ask: never, means: what they can spend}
+  approver: {ask: before_order, means: whether anyone else must agree before they can buy, question: "Before I pass your order on: is there anyone else who needs to agree before we start?", again: "Just to be sure: can you decide this alone?"}

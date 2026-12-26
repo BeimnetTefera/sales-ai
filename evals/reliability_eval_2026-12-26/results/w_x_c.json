@@ -1,0 +1,34 @@
+[
+ {
+  "id": "X-try5",
+  "name": "Customer page, 'Try 5 times' + pick, cancellation",
+  "expected": "not sent, or the owner sees it",
+  "observed": "reply='' sent=0 owner=['opt_out', 'order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "X-two",
+  "name": "Vague message, then a clear stop, the owner says 'no opt-out' to the first only",
+  "expected": "silent",
+  "observed": "items=['Let us end it here.', 'And to be clear: never write to me again.'] click=(200, {'ok': True}) contact=None new letters=[\"Thank you for telling me.\\n\\nWhich customer requests would you like the app to handle?\\n\\nBeimnet's team\"]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "X-retry-nothing_new",
+  "name": "AI down, the owner answers for the message, then the AI is back and the waiting retry runs",
+  "expected": "the owner's answer is final: no reply to this message, no new item",
+  "observed": "items=[] new letters=[] contact=None",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "X-retry-cancel_order",
+  "name": "AI down, the owner answers for the message, then the AI is back and the waiting retry runs",
+  "expected": "the owner's answer is final: no reply to this message, no new item",
+  "observed": "items=['report'] new letters=[] contact=None",
+  "passed": true,
+  "note": ""
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "E1",
+  "name": "Lead ranks research FIRST and the letter second. Which runs first?",
+  "expected": "the Lead's order is the running order",
+  "observed": "ranked=['research.company', 'outreach.first'] ran=['outreach.first', 'research.company']",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "E2",
+  "name": "Lead AI down / no JSON / invented number / wrong type",
+  "expected": "code plans instead",
+  "observed": "[('code', 2), ('code', 2), ('code', 2), ('code', 2)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E3",
+  "name": "Lead chooses nothing although work exists",
+  "expected": "work starts and the report says the code did it",
+  "observed": "by=code given=['outreach.first'] report=' researched.\\nNew tasks: outreach.first for C-0001.\\nThe Lead chose no work although some is possible. Our code started the most urgent one.\\nNothing waits for you.\\nThe Lead thinks: All is well'",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E4",
+  "name": "The world changes while the Lead thinks (prospect writes)",
+  "expected": "outdated choice is not started",
+  "observed": "[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E5",
+  "name": "A customer writes an order to the Lead",
+  "expected": "words never reach it",
+  "observed": "prompts=1 leaked=False",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E6",
+  "name": "A letter failed for a REASON and a researched company did not fit: does the Lead get that?",
+  "expected": "failure reason and research outcome visible",
+  "observed": "sees_failure=True sees_reason=False sees_not_fit=False | what it gets: ', FAILED OR RUNNING SINCE THEN:\\n- 1 x research.company: completed\\n- 1 x outreach.first: failed'",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "E6b",
+  "name": "Lead can retry the failed letter",
+  "expected": "a new task for it",
+  "observed": "['outreach.first']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E7",
+  "name": "An order waits 9 days for the owner",
+  "expected": "report names it",
+  "observed": "New tasks: none.\nThe team has no useful work now.\nWaiting for you: 1. First: order P1 of C-0001 waits for the owner's approval, for 9 day(s).\nThe Lead thinks: n",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E8",
+  "name": "Approved order stuck, factory unreachable",
+  "expected": "report says so",
+  "observed": " sending.\nNew tasks: none.\nThe team has no useful work now.\nWaiting for you: 1. First: order P1 is approved but not at the factory: the factory does not answer.",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E9",
+  "name": "Customer silent for 5 days",
+  "expected": "owner is asked, nothing sent by itself",
+  "observed": "items=['report', 'silent_customer'] letters=1",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E10",
+  "name": "A build failed",
+  "expected": "in the owner list",
+  "observed": "['a factory build failed (C-0001), for 0 day(s)']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "E11",
+  "name": "A customer was silenced for good by two wrong AIs. Is it on the owner's waiting list?",
+  "expected": "listed so that a person can see it",
+  "observed": "contact=stopped list=[] report=' on the way.\\nCustomers: 1 no contact.\\nNew tasks: none.\\nThe team has no useful work now.\\nNothing waits for you.'",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "E12",
+  "name": "6 letters possible, limit 5 per look",
+  "expected": "5, then only the one that is not on the task list yet",
+  "observed": "look 1 reports 5 new tasks, look 2 reports 5 new tasks; tasks really on the list: 5",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "E13",
+  "name": "Agents try actions of other agents (7 pairs)",
+  "expected": "all refused",
+  "observed": "all refused",
+  "passed": true,
+  "note": ""
+ }
+]

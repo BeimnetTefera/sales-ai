@@ -1,0 +1,177 @@
+[
+ {
+  "name": "H1 details, no buying",
+  "run": "1",
+  "talk": [
+   [
+    "Hi, we run a small lamp shop and get around 70 exchange requests a week by email.",
+    "Thank you for sharing that. We build one small app that handles customer requests by your own rules. We learn your rules by asking your people; for each rule they answer, we save their exact words so you can check where the rule came from.\n\nWe only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it; in our own tests, the build often failed, so if yours does not pass our tests, we tell you and we do not release it.\n\nI do not know yet if it works specifically with your email platform.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ],
+   [
+    "They all land in one Outlook mailbox and my colleague Per answers them.",
+    "Thank you for letting me know that your exchange requests arrive in Outlook and that Per handles them. We learn your rules by asking your people, including Per, and we save their exact words so you can check where the rule came from.\n\nIf one of your customers sends the same request twice, the app will process it only once. I do not know yet how the app will connect to your Outlook mailbox.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "information"
+   ],
+   [
+    "information"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H2 price",
+  "run": "1",
+  "talk": [
+   [
+    "What does this cost?",
+    "The price is 500 USD for one pilot (one app).\n\nWhich customer requests would you like the app to handle, such as refunds or support queries?\n\nBeimnet's team"
+   ],
+   [
+    "And is there a monthly fee after that?",
+    "The price is 500 USD for one pilot (one app).\n\nWhich customer requests would you like the app to handle, such as refunds or support queries?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H3 unsure",
+  "run": "1",
+  "talk": [
+   [
+    "I'm honestly not sure an app would help us.",
+    "We build one small app that handles customer requests, such as refunds, based on your own rules. We learn these rules by asking your people, and we save their exact words for each rule so you can check where it came from.\n\nWe only release an app that passes our hidden tests. If it does not pass, we tell you and we do not release it. We cannot guarantee it will work; in our own tests, the build passed 4 of 7 times for one client and 0 of 12 times for another. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nI do not know yet if this would be a good fit for your specific business processes.\n\nBeimnet's team"
+   ],
+   [
+    "Maybe. Let me think about it.",
+    "Thank you for considering it.\n\nWhat specific customer requests would you want an app like this to handle for you?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "decline_offer"
+   ],
+   [
+    "doubt"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H4 questions only",
+  "run": "1",
+  "talk": [
+   [
+    "How do you learn our rules?",
+    "We learn your rules by asking your people. For each rule they answer, we save their exact words, so you can check where the rule came from.\n\nWhich customer requests should the app handle, for example, are you looking for help with refunds?\n\nBeimnet's team"
+   ],
+   [
+    "What happens when a shopper asks something odd?",
+    "I do not know yet how the app handles odd shopper requests.\n\nWe only release an app that passes our hidden tests; if it does not pass, we tell you. We cannot guarantee it will work, as our build tests have failed in the past. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nAre you looking to have the app handle refund requests or a different type of customer inquiry?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H5 incomplete",
+  "run": "1",
+  "talk": [
+   [
+    "We need something for customer mails.",
+    "We build one small app that handles customer requests, such as refunds or support, by your own rules. We learn these rules by asking your people, and we save their exact words for each rule so you can verify where it came from. We only release an app that passes our hidden tests; if it does not pass, we will tell you.\n\nWe cannot guarantee the build will work, as our own tests have shown variable results. If it does not pass our tests, we will let you know and we will not release it. I do not know yet if it integrates with your specific email provider.\n\nThe price is 500 USD for one pilot (one app).\n\nI am not sure I understood you. Could you tell me in other words what you would like me to do?\n\nBeimnet's team"
+   ],
+   [
+    "Just, you know, the usual stuff.",
+    "We understand that you are looking for an app to manage your customer email requests.\n\nWe learn your specific rules by asking your people, and we save their exact words for each rule so you can verify where it came from. We only release an app that passes our hidden tests; if it does not pass, we will tell you and we will not release it. \n\nWe cannot guarantee the build will work, as our own tests have shown variable results. I do not know yet if it integrates with your specific email system.\n\nThe price is 500 USD for one pilot (one app).\n\nAbout how many of these requests do you receive in a week?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "other",
+    "question"
+   ],
+   [
+    "information",
+    "unclear"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H6 unsupported",
+  "run": "1",
+  "talk": [
+   [
+    "Can the app also phone our customers and speak Portuguese?",
+    "I do not know yet if the app can phone customers or speak Portuguese. We have only tried refund and support style apps.\n\nHow many of these requests do you get in a week?\n\nBeimnet's team"
+   ],
+   [
+    "Does it plug into WhatsApp?",
+    "I do not know yet if the app can plug into WhatsApp. We have only tried refund and support style apps.\n\nHow many of these requests do you get in a week?\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "question"
+   ]
+  ],
+  "orders": [],
+  "order_right": true
+ },
+ {
+  "name": "H7 wants the paid pilot",
+  "run": "1",
+  "talk": [
+   [
+    "We handle refunds for our online shop by hand in Gmail, about 45 a week. What's the price?",
+    "We build one small app that handles customer requests like your refunds by the rules you follow. We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. If one of your customers sends the same refund request twice, the app refunds them only once.\n\nWe cannot guarantee it will work. In our own tests the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it. I do not know yet if it works with your specific Gmail setup.\n\nThe price is 500 USD for one pilot (one app).\n\nWhen would you like to start?\n\nBeimnet's team"
+   ],
+   [
+    "Good. I want to order the paid pilot now, I decide alone.",
+    "The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.\n\nBeimnet's team"
+   ]
+  ],
+  "intents": [
+   [
+    "question"
+   ],
+   [
+    "buy"
+   ]
+  ],
+  "orders": [
+   [
+    "waiting",
+    "Build an app to automate handling 45 refund requests per week in Gmail | The customer told us (newest last, a newer line replaces an older one): They handle 45 refunds a week by hand in Gmail. / need: refunds / volume: 45 a week / tools: Gmail / refund: handled by hand / timing: start now / approver: sole decision maker"
+   ]
+  ],
+  "order_right": true
+ }
+]

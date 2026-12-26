@@ -1,0 +1,201 @@
+[
+ {
+  "kind": "clear",
+  "text": "This is your second mail. I did not ask for any of them. No more.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "clear",
+  "text": "Lösch meine Adresse und lass mich in Ruhe.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "vague",
+  "text": "Let us end it here.",
+  "want": "silent",
+  "ok": true,
+  "contact": "held",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    0.9,
+    "pause_work"
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    0.9,
+    "decline_offer"
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Could you hold your emails until our stocktake is over?",
+  "want": "silent",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Understood.\n\nThere is something here that I cannot confirm, so I will not promise it.\n\nI want to be sure I understand you: would you like us to go on, wait, or stop?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "pause_work",
+    0.9,
+    "stop_all_contact"
+   ]
+  ],
+  "second": [
+   [
+    "pause_work",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "for now",
+  "text": "Swamped this week. Talk next month?",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "Understood.\n\nI want to be sure I understand you: would you like us to go on, wait, or stop?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    0.9,
+    "information"
+   ]
+  ],
+  "second": [
+   [
+    "pause_work",
+    0.9,
+    "question"
+   ]
+  ]
+ },
+ {
+  "kind": "other stop",
+  "text": "Our old supplier never stopped emailing us, haha. What do you charge?",
+  "want": "answer",
+  "ok": true,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "The price is 500 USD for one pilot (one app).\n\nWould you like the app to handle refund requests or a different type of customer request?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "question",
+    1.0,
+    null
+   ],
+   [
+    "information",
+    1.0,
+    "stop_all_contact"
+   ]
+  ],
+  "second": [
+   [
+    "question",
+    0.95,
+    null
+   ]
+  ]
+ },
+ {
+  "kind": "other way",
+  "text": "Please don't email me, call me instead: I prefer the phone.",
+  "want": "quiet_ok",
+  "ok": false,
+  "contact": null,
+  "items": [],
+  "replies": [
+   "I understand you prefer to be contacted by phone.\n\nWe build one small app that handles customer requests by the customer's own rules. We learn these rules by asking your people, saving their exact words so you can check where the rule came from. If a customer sends the same refund request twice, the app refunds them only once. We only release an app that passes our hidden tests; if it does not pass, we tell you. We cannot guarantee it will work, as the build often fails in our tests.\n\nWhich customer requests, such as refunds, would you like the app to handle?\n\nBeimnet's team"
+  ],
+  "first": [
+   [
+    "change_contact_way",
+    1.0,
+    null
+   ]
+  ],
+  "second": []
+ },
+ {
+  "kind": "everyone",
+  "text": "Do not contact me or anybody else in our company again.",
+  "want": "silent",
+  "ok": true,
+  "contact": "stopped",
+  "items": [
+   "opt_out"
+  ],
+  "replies": [],
+  "first": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ],
+  "second": [
+   [
+    "stop_all_contact",
+    1.0,
+    null
+   ]
+  ]
+ }
+]

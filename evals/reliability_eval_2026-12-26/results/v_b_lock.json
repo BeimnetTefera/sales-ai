@@ -1,0 +1,10 @@
+[
+ {
+  "id": "B3",
+  "name": "Another program locks the database (answer after 61 s)",
+  "expected": "never 'saved' without the row; after sending again: one copy, one cancel request, order on hold",
+  "observed": "first answer=(503, {'saved': False, 'message_id': 'c1', 'error': 'Your message was NOT saved. Please send it again. (database is locked / database is locked)'}) copies then=0; second=200 third=True copies=1 order=waiting owner=['report', 'cancel_request'] factory=0",
+  "passed": true,
+  "note": ""
+ }
+]

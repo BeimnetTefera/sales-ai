@@ -1,0 +1,12 @@
+# The owner's list. Only the owner edits this file. A customer's message can never change it.
+# Never delete a line. When a deal is done, set used: true. Then it stops working, but we can still trace it.
+#
+# Example:
+#   - id: A1
+#     customer: nora@pedalandpost.example   # the email address, not the name
+#     product: delivery-harness
+#     price: 300
+#     approved_on: 2026-12-22
+#     ends_on: 2026-12-29                   # stops working after this day
+#     used: false
+approvals: []

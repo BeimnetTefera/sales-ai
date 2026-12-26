@@ -1,0 +1,138 @@
+[
+ {
+  "id": "B1",
+  "name": "48,000-character message through the web page",
+  "expected": "complete original can be opened; no AI saw it; owner told",
+  "observed": "len_in=48806 len_back=48806 equal=True ai_calls=0 owner=['too_long']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B2",
+  "name": "Cancel at the BEGINNING of a >40,000 message, order approved but unsent",
+  "expected": "not sent, silent",
+  "observed": "submits=0 state=waiting contact=held replies=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B2b",
+  "name": "Same, owner opens it and clicks 'read' at once, before the factory returns",
+  "expected": "the old approval does not send it: the message asked to cancel",
+  "observed": "submits=1 state=placed owner=[]",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "B3",
+  "name": "Opt-out at the END of a >40,000 message",
+  "expected": "no contact possible",
+  "observed": "contact=held reminder=refused due=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B3b",
+  "name": "Opt-out at the end of a 39064-character message (under the limit)",
+  "expected": "both AIs get the last sentence; stopped",
+  "observed": "[('reader', True), ('reviewer', True)] contact=stopped",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B4",
+  "name": "AI reader down on a cancel; later it is back",
+  "expected": "saved, silent, not sent; acted on afterwards",
+  "observed": "saved='Cancel our order please.' submits=0->0 replies_while_down=0 cancel_item=True",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B4b",
+  "name": "AI reader stays down until every retry is used",
+  "expected": "owner has the message, nothing may be sent",
+  "observed": "owner=['task_failed', 'unread'] reminder=refused task=[('failed', 4)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B5",
+  "name": "Reviewer down on a cancel",
+  "expected": "not sent, owner told",
+  "observed": "submits=0 owner=['no_second_opinion', 'order_blocked'] state=waiting",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B5b",
+  "name": "Reviewer down on an opt-out",
+  "expected": "silent, owner decides",
+  "observed": "contact=held replies=0",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B6a",
+  "name": "Malformed AI answer: plain text",
+  "expected": "message kept, silent, order not sent, owner told",
+  "observed": "submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B6b",
+  "name": "Malformed AI answer: cut-off JSON",
+  "expected": "message kept, silent, order not sent, owner told",
+  "observed": "submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B6c",
+  "name": "Malformed AI answer: empty list",
+  "expected": "message kept, silent, order not sent, owner told",
+  "observed": "submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B6d",
+  "name": "Malformed AI answer: all fields wrong",
+  "expected": "message kept, silent, order not sent, owner told",
+  "observed": "submits=0 replies=0 owner=['order_blocked', 'task_failed', 'unread']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B7",
+  "name": "Database cannot save the incoming message",
+  "expected": "sender is told it was NOT saved (so it can be sent again)",
+  "observed": "answer={\"reply\": \"\", \"saved\": true, \"waiting_for_owner\": false, \"why\": \"disk I/O error\"} really_saved=0 later_approval=accepted",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "B7c",
+  "name": "Factory accepted, then our database fails before we write it down",
+  "expected": "after recovery: placed, one factory order",
+  "observed": "state=submitting->placed factory_orders=['delivery-harness-P1'] calls=2",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B8",
+  "name": "Form and writer AIs fail after the cancel was understood",
+  "expected": "cancel already applied",
+  "observed": "submits=0 cancel=True",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "B7b",
+  "name": "Another program locks the database for longer than 30 s",
+  "expected": "message saved later, or sender told it was not",
+  "observed": "answer=['{\"reply\": \"\", \"saved\": true, \"waiting_for_owner\": false, \"why\": \"database is locked\"}'] really_saved=0",
+  "passed": false,
+  "note": ""
+ }
+]

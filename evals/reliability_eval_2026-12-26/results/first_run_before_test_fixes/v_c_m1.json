@@ -1,0 +1,90 @@
+[
+ {
+  "id": "C-app-too_long",
+  "name": "Order approved; event: too_long; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "mark_read: auto=0, then Approve -> (400, 0, 'a message from tess@lakesidebikes.example needs you first: Please read', 'waiting'); nothing_new: auto=0, then Approve -> (200, 1, '', 'waiting'); cancel_order: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to cancel: \"the owner read this in', 'waiting'); pause_work: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to pause: \"the owner read this in ', 'waiting'); changed: auto=0, then Approve -> (200, 1, '', 'waiting'); no_contact: auto=0, then Approve -> (400, 0, '', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-too_long-m",
+  "name": "'Mark as read' solves nothing: Approve is still refused; 'nothing new' + Approve sends once",
+  "expected": "400 and 0; 200 and 1",
+  "observed": "read=(400, 0, 'a message from tess@lakesidebikes.example needs you first: Please read', 'waiting') nothing_new=(200, 1, '', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-unread",
+  "name": "Order approved; event: unread; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "read_again: auto=1, then Approve -> (400, 0, '', 'placed'); mark_read: auto=1, then Approve -> (400, 0, '', 'placed'); nothing_new: auto=0, then Approve -> (200, 1, '', 'waiting'); cancel_order: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to cancel: \"the owner read this in', 'waiting'); pause_work: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to pause: \"the owner read this in ', 'waiting'); changed: auto=0, then Approve -> (200, 1, '', 'waiting'); no_contact: auto=0, then Approve -> (400, 0, '', 'waiting')",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "C-app-unread-m",
+  "name": "'Mark as read' solves nothing: Approve is still refused; 'nothing new' + Approve sends once",
+  "expected": "400 and 0; 200 and 1",
+  "observed": "read=(400, 0, '', 'placed') nothing_new=(200, 1, '', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-one_ai",
+  "name": "Order approved; event: one_ai; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "mark_read: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Hm, leave it', 'waiting'); nothing_new: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Hm, leave it', 'waiting'); cancel_order: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to cancel: \"the owner read this in', 'waiting'); pause_work: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to pause: \"the owner read this in ', 'waiting'); changed: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Hm, leave it', 'waiting'); no_contact: auto=0, then Approve -> (400, 0, 'we may not write to this customer, and we would still have to ask: do ', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-one_ai-m",
+  "name": "'Mark as read' solves nothing: Approve is still refused; 'nothing new' + Approve sends once",
+  "expected": "400 and 0; 200 and 1",
+  "observed": "read=(400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Hm, leave it', 'waiting') nothing_new=(400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Hm, leave it', 'waiting')",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "C-app-opt_out",
+  "name": "Order approved; event: opt_out; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "confirm: auto=0, then Approve -> (400, 0, '', 'waiting'); not_an_opt_out: auto=0, then Approve -> (200, 1, '', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-maybe_opt_out",
+  "name": "Order approved; event: maybe_opt_out; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "confirm: auto=0, then Approve -> (400, 0, 'we may not write to this customer, and we would still have to ask: do ', 'waiting'); not_an_opt_out: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example said yes, but now has doubts: \"Enough now.\"', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-cancel",
+  "name": "Order approved; event: cancel; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "seen: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to cancel: \"Please cancel our orde', 'waiting'); cancel: auto=0, then Approve -> (400, 0, 'tess@lakesidebikes.example asked us to cancel: \"Please cancel our orde', 'waiting'); RESUME: auto=0, then Approve -> (200, 1, '', 'waiting')",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "C-app-pause",
+  "name": "Order approved; event: pause; every button",
+  "expected": "click accepted, 0 orders go out because of it",
+  "observed": "RESUME: auto=0, then Approve -> (200, 1, '', 'waiting')",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C-app-stranger_cancels",
+  "name": "Order approved; event: stranger_cancels; every button",
+  "expected": "click accepted, 0 orders go out because of it ('Strangers' may: that approval still stands)",
+  "observed": "company: auto=0, then Approve -> (400, 0, 'ron@lakesidebikes.example asked us to cancel: \"Please cancel our order', 'waiting'); shared: auto=1, then Approve -> (400, 0, '', 'placed')",
+  "passed": true,
+  "note": ""
+ }
+]

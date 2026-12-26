@@ -1,0 +1,10 @@
+PASS K1     8 customers, 3 overlapping messages each: no AI prompt ever holds two customers' words  -> ai_calls=45 mixed=[]
+PASS K2     No chat or long-term memory holds another customer's words  -> []
+PASS K3     Every message saved and answered, none twice  -> {'ann@alpha.example': (3, 1, 0), 'bob@bravo.example': (3, 1, 0), 'cat@charlie.example': (3, 1, 0), 'dan@delta.example': (3, 1, 0), 'eve@echo.example': (3, 1, 0), 'fay@foxtrot.example': (3, 1, 0), 'gus@gmail.com': (3, 1, 0), 'hal@gmail.com': (3, 1, 0)}
+PASS K4     Each customer has its own ID and thread  -> {'cat@charlie.example': ('C-0001', 'customer:C-0001'), 'hal@gmail.com': ('C-0002', 'customer:C-0002'), 'fay@foxtrot.example': ('C-0003', 'customer:C-0003'), 'dan@delta.example': ('C-0004', 'customer:C-0004'), 'gus@gmail.com': ('C-0005', 'customer:C-0005'), 'eve@echo.example': ('C-0006', 'customer:C-
+PASS K5     At most 4 AI workers at once  -> peak=4
+PASS K6     No task failed, none left  -> []
+PASS K7     The same event 10 times at once  -> saved=1 new_replies=1
+FAIL K8     Two colleagues say yes at the same moment  -> ['x1@twin.example', 'x2@twin.example']
+PASS I1     Two strangers at yahoo.co.uk are two customers  -> same_company=False b_received=[] b_blocked=
+PASS I2     Stranger B's AI prompts never contain A's private words  -> leaked_into=[]

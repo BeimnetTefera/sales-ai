@@ -1,0 +1,144 @@
+[
+ [
+  "order waiting",
+  "conversation",
+  {}
+ ],
+ [
+  "OWNER_APPROVAL_GRANTED",
+  "owner",
+  {
+   "version": 1
+  }
+ ],
+ [
+  "CUSTOMER_MESSAGE_RECEIVED",
+  "customer",
+  {
+   "message": "m1"
+  }
+ ],
+ [
+  "INTENT_CLASSIFIED",
+  "conversation",
+  {
+   "message_ids": [
+    "m1"
+   ],
+   "why": "clear, nothing risky"
+  }
+ ],
+ [
+  "REQUIREMENT_CHANGED",
+  "customer",
+  {
+   "version": 2,
+   "before": 1,
+   "message_ids": [
+    "m1"
+   ]
+  }
+ ],
+ [
+  "FACTORY_SUBMISSION_BLOCKED",
+  "code",
+  {
+   "why": "the customer changed what they want.\nYou approved: handle refund requests\nThey want now: warranty claims | The customer told us (newest last, a newer line replaces an older one): approver: me / need: warranty claims"
+  }
+ ],
+ [
+  "owner asked",
+  "code",
+  {
+   "why": "Your approval has ended. If it should still go, approve it again when nothing is open. The factory did not answer an earlier try, so we ask if it already has the order."
+  }
+ ],
+ [
+  "CUSTOMER_REPLY_SENT",
+  "conversation",
+  {}
+ ],
+ [
+  "task done",
+  "conversation",
+  {}
+ ],
+ [
+  "CUSTOMER_MESSAGE_RECEIVED",
+  "customer",
+  {
+   "message": "m2"
+  }
+ ],
+ [
+  "INTENT_CLASSIFIED",
+  "conversation",
+  {
+   "message_ids": [
+    "m2"
+   ],
+   "why": "both agents read: stop"
+  }
+ ],
+ [
+  "ORDER_PAUSED",
+  "conversation",
+  {
+   "quote": "Please cancel our order."
+  }
+ ],
+ [
+  "ORDER_CANCEL_REQUESTED",
+  "conversation",
+  {
+   "quote": "Please cancel our order."
+  }
+ ],
+ [
+  "owner asked",
+  "code",
+  {
+   "why": "The order is on hold until you decide."
+  }
+ ],
+ [
+  "CUSTOMER_REPLY_SENT",
+  "conversation",
+  {}
+ ],
+ [
+  "task done",
+  "conversation",
+  {}
+ ],
+ [
+  "task done",
+  "delivery",
+  {}
+ ],
+ [
+  "task done",
+  "delivery",
+  {}
+ ],
+ [
+  "owner item closed",
+  "code",
+  {}
+ ],
+ [
+  "owner item closed",
+  "code",
+  {}
+ ],
+ [
+  "ORDER_CANCELLED",
+  "owner",
+  {}
+ ],
+ [
+  "letter sent",
+  "code",
+  {}
+ ]
+]

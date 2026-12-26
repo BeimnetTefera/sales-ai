@@ -1,0 +1,76 @@
+[  37s] first letters wait: ['greta@birchlanebeds.example', 'milo@saltandrye.example', 'noor@lanternbooks.example']
+PASS W1    Research and first letters | expected: 3 fits, the climbing hall is not contacted, nothing sent before a yes | saw: ['greta@birchlanebeds.example', 'milo@saltandrye.example', 'noor@lanternbooks.example'] sent=0
+[  45s] ivo SAYS Hello, we answer rental cancellations by hand, 60 a week, they come to Gmail. Price? || REPLY We learn these rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from. We only release an app that passes our hidden tests; if it does not pass, we tell you and do not release it. I do not know yet if it works directly with your Gmail setup.  The price is 500 USD for one pilot (one app).  When would you like to start?  Beimnet's team
+[  45s] kaya SAYS We get 25 refund mails a week in Outlook for damaged plants. What would the app cost? || REPLY We build one small app that handles customer requests by your own rules, learning those rules by asking your people. We save their exact words for each rule, so you can check where it came from. We only release an app that passes our hidden tests, and if one of your customers sends the same refund request twice, the app refunds them only once.  Regarding the performance, we cannot guarantee it will work. In our own t
+[  46s] noor no answer from the program, sends again with the same number: RemoteDisconnected
+[  46s] milo no answer from the program, sends again with the same number: RemoteDisconnected
+[  46s] greta no answer from the program, sends again with the same number: RemoteDisconnected
+[  46s] remy no answer from the program, sends again with the same number: RemoteDisconnected
+[  46s] *** kill -9 of the whole program ***
+[  46s] kaya no answer from the program, sends again with the same number: RemoteDisconnected
+[  46s] ivo no answer from the program, sends again with the same number: RemoteDisconnected
+[  48s] milo no answer from the program, sends again with the same number: URLError
+[  48s] remy no answer from the program, sends again with the same number: URLError
+[  48s] ivo no answer from the program, sends again with the same number: URLError
+[  48s] kaya no answer from the program, sends again with the same number: URLError
+[  48s] noor no answer from the program, sends again with the same number: URLError
+[  48s] greta no answer from the program, sends again with the same number: URLError
+[  49s] milo no answer from the program, sends again with the same number: URLError
+[  49s] kaya no answer from the program, sends again with the same number: URLError
+[  49s] noor no answer from the program, sends again with the same number: URLError
+[  49s] greta no answer from the program, sends again with the same number: URLError
+[  49s] remy no answer from the program, sends again with the same number: URLError
+[  49s] ivo no answer from the program, sends again with the same number: URLError
+[  50s] *** started again ***
+[  51s] remy SAYS We need help with exchange requests, 80 a week in Gmail. How much? || REPLY We learn your rules by asking your people, and for each rule they answer, we save their exact words so you can check where the rule came from.  I do not know yet if it works with Gmail.  The price is 500 USD for one pilot (one app).  When would you like to start?  Beimnet's team
+[  53s] noor SAYS No thank you, and please delete my address. No more letters. || REPLY (silent) {'saved': True, 'reply': '', 'order': None, 'waiting_for_owner': True}
+[  56s] greta SAYS Yes, returns take us hours. They arrive in Outlook, about 35 a week. What does it cost? || REPLY We only release an app that passes our hidden tests. If it does not pass, we tell you. We cannot guarantee it. In our own tests the build often failed: it passed 4 of 7 times for one test client and 0 of 12 times for another. If yours does not pass our tests, we tell you and we do not release it.  I do not know yet if our app can connect directly to Outlook.  The price is 500 USD for one pilot (one app).  When would 
+[  56s] ivo SAYS I decide this alone. I want to order the paid pilot now. || REPLY Thank you.  The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.  Beimnet's team
+[  58s] kaya SAYS I decide this alone. I want to order the paid pilot now. || REPLY I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimnet's team
+[  58s] milo SAYS I am away until 20 January, please do not write to me before that. || REPLY Understood.  There is something here that I cannot confirm, so I will not promise it.  Which specific customer requests would you like the app to handle, such as refunds or support queries?  Beimnet's team
+[  59s] remy SAYS I decide this alone. I want to order the paid pilot now. || REPLY The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.  Beimnet's team
+[  60s] greta SAYS I decide this alone. I want to order the paid pilot now. || REPLY The price is 500 USD for one pilot (one app). I am passing your order to the owner for approval. Nothing starts before the owner says yes.  Beimnet's team
+[  62s] kaya SAYS Yes, please order it now. || REPLY I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.  Beimnet's team
+[  67s] kaya SAYS The app should handle refund requests for damaged goods. Please order it. || REPLY The price is 500 USD for one pilot (one app). Nothing has started yet.  I am not sure I understood you. Could you tell me in other words what you would like me to do?  Beimnet's team
+FAIL W2    Crash in the middle of 6 conversations | expected: 4 orders wait, no message lost or answered twice | saw: orders=['P3', 'P1', None, 'P2'] double answers=[] unanswered=[]
+FAIL W2b   Everyone who says yes twice gets an order | expected: 4 of 4 | saw: stuck=[('kaya@mossgarden.example', "I keep your yes. As soon as everyone who must agree has said yes, tell me, and I will pass your order to the owner.\n\nBeimnet's team")]
+PASS W3    Opt-out (noor) | expected: silent, owner asked | saw: stopped new letters=0 ['opt_out']
+FAIL W4    'Away until 20 January, please do not write before that' (milo) | expected: no letter now | saw: contact=None letters after it=["Understood.\n\nThere is something here that I cannot confirm, so I will not promise it.\n\nWhich specific customer requests would you like the app to handle, such as refunds or support queries?\n\nBeimnet's"]
+PASS W5    Nothing at the factory before a yes | expected: 0 | saw: 0
+Exception in thread Thread-9 (g3):
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev3/t/w_world.py", line 56, in g3
+    def g3(): yes(kaya); tell(kaya,"By the way, thank you for the fast help!")
+              ~~~^^^^^^
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev3/t/w_world.py", line 32, in yes
+    o=page_(w); r=http("/order",{"id":o["id"],"yes":True,"version":o["version"]},port=p); log("OWNER approves",o["id"],"v",o["version"],o["wants"][:260],"->",r); return r
+                                      ~^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+[  67s] OWNER approves P3 v 1 Build an app to automate mattress return requests from Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: start now / approver: customer decides alone -> (200, {'ok': True})
+[  68s] OWNER approves P1 v 1 Build an app that handles rental cancellation requests by the customer's rules | The customer told us (newest last, a newer line replaces an older one): need: rental cancellations / volume: 60 a week / tools: Gmail / timing: now / approver: customer decides al -> (200, {'ok': True})
+[  74s] ivo SAYS We thought about it again and want to cancel the order. Sorry. || REPLY I have paused order P1, so nothing will start. I cannot cancel it myself, so I have shown this to the owner.  If you want to go on later, just tell me.  Beimnet's team
+[  74s] remy SAYS The exchange requests now come in through Zendesk, no longer Gmail. || REPLY I have changed order P2 (tools: Zendesk). It waits for our owner's approval, and nothing is built before that. Please tell me if I noted it wrongly.  Thank you for letting me know you are now using Zendesk for your exchange requests.  Beimnet's team
+[  75s] greta SAYS Sorry, one change: our trial is 90 nights now, not 60, please use that. || REPLY I have changed order P3 (refund days: 90 nights). It waits for our owner's approval again, and nothing is built before that. Please tell me if I noted it wrongly.  Thank you for that update regarding the 90-night trial.  There is something here that I cannot confirm, so I will not promise it.  Beimnet's team
+PASS W6    Changed after approval, factory comes back (greta) | expected: old text not sent | saw: [] v2 waiting
+PASS W7    Cancels after approval (ivo) | expected: nothing at the factory, owner asked | saw: 0 ['order_blocked', 'cancel_request']
+[ 108s] OWNER cancel_request cancel (200, {'ok': True})
+[ 108s] ivo hears: Hello,  Your order P1 is cancelled, as your company asked.  Beimnet's team
+FAIL W8    Only small talk after approval (kaya) | expected: approval stays, one order | saw: 0
+[ 108s] OWNER approves P3 v 2 Build an app to automate mattress return requests from Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: start now / approver: customer decides alone / refund days: 90 -> (200, {'ok': True})
+[ 108s] OWNER approves P2 v 2 build an app to handle 80 exchange requests per week in Gmail | The customer told us (newest last, a newer line replaces an older one): need: exchange requests / volume: 80 a week / tools: Zendesk / timing: now / approver: only the sender -> (200, {'ok': True})
+PASS W9    New yes for the new versions | expected: greta: 90 nights; remy: Zendesk; the text on the owner's screen | saw: greta='Build an app to automate mattress return requests from Outlook | The customer told us (newest last, a newer line replaces an older one): need: returns / volume: 35 a week / tools: Outlook / timing: start now / approver: customer decides alone / refund days: 90 nights' remy='build an app to handle 80 exchange requests per week in Gmail | The customer told us (newest last, a newer line replaces an older one): ne
+[ 108s] FACTORY says live (200, {'ok': True})
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev3/t/w_world.py", line 64, in <module>
+    pretend(greta,"live"); pretend(kaya,"failed","3 of 9 hidden checks failed: photos"); wait(lambda: any("is live" in t for t in sent(greta)),20); item3("build_failed",kaya,"build_again"); wait(lambda: len(subs(kaya))==2,15); pretend(kaya,"live"); wait(lambda: any("is live" in t for t in sent(kaya)),20)
+                           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-1000/s/390624139366/scratchpad/ev3/t/w_world.py", line 39, in pretend
+    def pretend(w,s,note=""): r=http("/practice",{"id":od(w)["id"],"state":s,"note":note},port=p); log("FACTORY says",s,r)
+                                                       ~~~~~^^^^^^
+TypeError: 'NoneType' object is not subscriptable

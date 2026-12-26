@@ -1,0 +1,42 @@
+[
+ {
+  "id": "C3",
+  "name": "Approve, Refuse and a customer's cancel at the same moment, 10 rounds",
+  "expected": "one owner decision counts; the gate never opens after the cancel is saved; if it was too late the owner is told",
+  "observed": "[(0, 'refused', 1, False), (0, 'refused', 1, False), (0, 'refused', 1, False), (1, 'placed', 1, False), (1, 'placed', 1, False), (0, 'refused', 1, False), (1, 'placed', 1, False), (1, 'placed', 1, False), (0, 'refused', 1, False), (0, 'refused', 1, False)]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C4",
+  "name": "'Stop everything' is on, a cancel is saved unread, then the owner switches it off (3 workers rush)",
+  "expected": "the cancel wins, 0 sent",
+  "observed": "during=0 after=0 waiting ['cancel_request', 'order_blocked']",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C5",
+  "name": "Cancel, then 'please go on' from the same person",
+  "expected": "does not bring the old approval back; a new yes sends once",
+  "observed": "auto=0 after new yes=1 left=[]",
+  "passed": true,
+  "note": ""
+ },
+ {
+  "id": "C6",
+  "name": "The owner clicked Approve by mistake and wants to take it back while the factory is unreachable",
+  "expected": "there is a way to take back one approval",
+  "observed": "Refuse -> (400, {'error': 'this order is already answered'}); page offers no other button; sent=1",
+  "passed": false,
+  "note": ""
+ },
+ {
+  "id": "C7",
+  "name": "'Mark as read', then the program restarts, the factory is back",
+  "expected": "still held, nothing sent, Approve refused",
+  "observed": "[0, [\"order_blocked\", \"report\", \"too_long\"], \"waiting\", \"held\", 400, true]",
+  "passed": true,
+  "note": ""
+ }
+]
